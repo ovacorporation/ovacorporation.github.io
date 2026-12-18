@@ -126,7 +126,52 @@
     slot.appendChild(sel);
   }
 
+  /* ---------- 3. Navigation, floating contact, back to top ---------- */
+  function buildUI() {
+    var nav = document.querySelector('.nav'), links = nav && nav.querySelector('.links');
+    if (nav && links && !nav.querySelector('.menu-btn')) {
+      var mb = document.createElement('button');
+      mb.type = 'button'; mb.className = 'menu-btn'; mb.setAttribute('aria-expanded', 'false'); mb.textContent = '☰ Menu';
+      mb.addEventListener('click', function () {
+        var o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o ? 'true' : 'false'); mb.textContent = o ? '✕ Close' : '☰ Menu';
+      });
+      nav.insertBefore(mb, links);
+      links.addEventListener('click', function (e) { if (e.target.tagName === 'A') { nav.classList.remove('open'); mb.textContent = '☰ Menu'; } });
+      var here = location.pathname.replace(/index\.html$/, '');
+      links.querySelectorAll('a').forEach(function (a) {
+        var p = a.getAttribute('href'); if (p && p.indexOf('#') === -1 && (p === here || (p !== '/' && here.indexOf(p.replace(/index\.html$/, '')) === 0))) a.setAttribute('aria-current', 'page');
+      });
+    }
+    if (!document.querySelector('.fab')) {
+      var fab = document.createElement('div'); fab.className = 'fab';
+      fab.innerHTML =
+        '<div class="fab-panel" id="fab-panel" role="dialog" aria-label="Contact us">' +
+          '<p>How can we help?</p>' +
+          '<a href="/contact.html#form"><span aria-hidden="true">📝</span><span>Send a message<small>Short form, reply in 1–2 days</small></span></a>' +
+          '<a href="/start-project.html#request"><span aria-hidden="true">🚀</span><span>Start a project<small>Game, app, website or design</small></span></a>' +
+          '<a class="notranslate-wrap" href="mailto:ova.corporation1@gmail.com"><span aria-hidden="true">✉️</span><span>Email us<small class="notranslate" translate="no">ova.corporation1@gmail.com</small></span></a>' +
+          '<a href="/ideas/generator.html"><span aria-hidden="true">💡</span><span>Get an idea<small>Free idea generator</small></span></a>' +
+        '</div>' +
+        '<button type="button" class="fab-btn" aria-expanded="false" aria-controls="fab-panel"><span aria-hidden="true">💬</span><span class="t">Contact us</span></button>';
+      document.body.appendChild(fab);
+      var fb = fab.querySelector('.fab-btn');
+      fb.addEventListener('click', function (e) {
+        e.stopPropagation(); var o = fab.classList.toggle('open'); fb.setAttribute('aria-expanded', o ? 'true' : 'false');
+      });
+      document.addEventListener('click', function (e) { if (!fab.contains(e.target)) { fab.classList.remove('open'); fb.setAttribute('aria-expanded', 'false'); } });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fab.classList.remove('open'); });
+    }
+    if (!document.querySelector('.to-top')) {
+      var tt = document.createElement('button'); tt.type = 'button'; tt.className = 'to-top'; tt.setAttribute('aria-label', 'Back to top'); tt.textContent = '↑';
+      tt.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+      document.body.appendChild(tt);
+      var onScroll = function () { tt.classList.toggle('show', window.scrollY > 600); };
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    }
+  }
+
   function start() {
+    buildUI();
     buildPicker();
     if (current && current !== 'en') {
       document.documentElement.setAttribute('data-translated', current);
