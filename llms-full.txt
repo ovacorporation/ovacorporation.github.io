@@ -1,8 +1,8 @@
 # Ova Corporation — full site content
 
-> Ova Corporation is a software and game development studio. It designs, builds and publishes mobile games, mobile apps (Android and iOS), websites, backends, UI/UX and graphics for clients worldwide. Website: https://ovacorporation.com/ . Contact: ova.corporation1@gmail.com or https://ovacorporation.com/contact.html . Start a project: https://ovacorporation.com/start-project.html . The site is available in every language (automatic translation).
+> Ova Corporation is a full-service software development studio. It designs, builds, launches and promotes mobile apps (Android and iOS), websites and web apps, online stores, backends and APIs, AI features and automations, custom and desktop software, and games, plus UI/UX, graphics, SEO and app store optimization, for clients worldwide. Website: https://ovacorporation.com/ . Contact: ova.corporation1@gmail.com or https://ovacorporation.com/contact.html . Start a project: https://ovacorporation.com/start-project.html . The site is available in every language (automatic translation).
 
-## Published games
+## Our own products (live on Google Play)
 - Hopaboo: Bunny Runner (Android, Google Play: https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo)
 - Hopaboo 3D: Bunny Runner (Android, Google Play: https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d)
 - Lampo: Cozy Block Puzzle (Android, Google Play: https://play.google.com/store/apps/details?id=com.ovacorporation.lampo)
@@ -23,6 +23,22 @@ Websites, dashboards and the APIs that power leaderboards, accounts and live fea
 ### UI/UX & graphics
 URL: https://ovacorporation.com/services/ui-ux-graphics.html
 Interfaces, icons, 3D models and store artwork that make a product feel great.
+
+### Online stores & e-commerce
+URL: https://ovacorporation.com/services/ecommerce.html
+Online stores that load fast and sell: product catalogues, carts, payments, shipping and the admin tools to run it all.
+
+### AI & automation
+URL: https://ovacorporation.com/services/ai-automation.html
+Add AI to your product or business: assistants, chatbots, smart search, content generation and automations that save hours every week.
+
+### SEO, promotion & app store optimization
+URL: https://ovacorporation.com/services/seo-promotion.html
+Get found: search engine optimization, AI search visibility, app store optimization, launch campaigns and analytics.
+
+### Custom & desktop software
+URL: https://ovacorporation.com/services/custom-software.html
+Software made for exactly how you work: internal tools, desktop apps, integrations and the maintenance to keep them running.
 
 ## Process
 - Idea: Every great product starts with a clear idea: who it is for, what problem it solves and why people will love it. (https://ovacorporation.com/process/idea.html)

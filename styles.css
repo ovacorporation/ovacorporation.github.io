@@ -281,3 +281,10 @@ a,button,select,summary,input[type=checkbox],input[type=radio]{touch-action:mani
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media (forced-colors:active){.fab-btn,.cta{border:2px solid ButtonText}}
 @media (max-width:440px){.code pre{font-size:.74rem;padding:14px 14px 18px}}
+.work-intro{max-width:760px;color:var(--muted,#6b6b66);margin:-6px 0 18px}
+.item .tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.item .tags span{font-size:.74rem;font-weight:600;background:var(--soft,#f1f0ec);border-radius:999px;padding:4px 10px;color:var(--ink)}
+.grid.svc8{grid-template-columns:repeat(3,1fr)}
+@media (max-width:980px){.grid.svc8{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.grid.svc8{grid-template-columns:1fr}}
+.grid.svc8 .svc:last-child{grid-column:auto}

@@ -1,12 +1,16 @@
 # Ova Corporation
 
-> Software and game development studio. We design, build and publish mobile games, mobile apps, websites and backends (Godot, Android, iOS, web). Makers of Hopaboo: Bunny Runner, Hopaboo 3D: Bunny Runner and Lampo: Cozy Block Puzzle on Google Play. Contact: ova.corporation1@gmail.com
+> Full-service software development studio. We design, build, launch and promote mobile apps (Android, iOS), websites and web apps, online stores, backends and APIs, AI features and automations, custom and desktop software, and games — plus UI/UX, graphics, SEO and app store optimization. Makers of Hopaboo: Bunny Runner, Hopaboo 3D: Bunny Runner and Lampo: Cozy Block Puzzle on Google Play. Contact: ova.corporation1@gmail.com
 
 ## Services
 - [Game development](https://ovacorporation.com/services/game-development.html): 2D and 3D mobile games built with Godot: gameplay, graphics, monetization and online features — from first prototype to Google Play and the App Store.
 - [Mobile apps](https://ovacorporation.com/services/mobile-apps.html): Fast, polished Android and iOS apps, from first prototype to store release and ongoing updates.
 - [Web & backend](https://ovacorporation.com/services/web-backend.html): Websites, dashboards and the APIs that power leaderboards, accounts and live features.
 - [UI/UX & graphics](https://ovacorporation.com/services/ui-ux-graphics.html): Interfaces, icons, 3D models and store artwork that make a product feel great.
+- [Online stores & e-commerce](https://ovacorporation.com/services/ecommerce.html): Online stores that load fast and sell: product catalogues, carts, payments, shipping and the admin tools to run it all.
+- [AI & automation](https://ovacorporation.com/services/ai-automation.html): Add AI to your product or business: assistants, chatbots, smart search, content generation and automations that save hours every week.
+- [SEO, promotion & app store optimization](https://ovacorporation.com/services/seo-promotion.html): Get found: search engine optimization, AI search visibility, app store optimization, launch campaigns and analytics.
+- [Custom & desktop software](https://ovacorporation.com/services/custom-software.html): Software made for exactly how you work: internal tools, desktop apps, integrations and the maintenance to keep them running.
 - [Start a project](https://ovacorporation.com/start-project.html): request form for games, apps, websites and design
 
 ## Ideas
