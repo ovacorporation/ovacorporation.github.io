@@ -122,3 +122,39 @@ h1 em{font-style:normal;color:var(--accent)}
   .links a{padding:6px 9px;font-size:.88rem}
   .code pre{font-size:.8rem}
 }
+
+/* Contact page */
+.choose{max-width:1148px;margin:14px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pick{display:block;text-decoration:none;background:var(--card);border-radius:var(--radius);padding:26px;transition:transform .2s}
+.pick:hover{transform:translateY(-3px)}
+.pick .ic{font-size:1.6rem;display:inline-grid;place-items:center;width:52px;height:52px;border-radius:14px;background:var(--soft)}
+.pick h2{margin:14px 0 6px;font-size:1.3rem}
+.pick p{margin:0 0 14px;color:var(--muted)}
+.pick .go{font-weight:700;color:#c2510b}
+.pick.dark{background:var(--accent);color:var(--accent-ink)}
+.pick.dark p{color:#fff;opacity:.9}.pick.dark .go{color:#fff}.pick.dark .ic{background:#ffffff33}
+.contact-wrap{max-width:1148px;margin:14px auto 40px;display:grid;grid-template-columns:1.6fr 1fr;gap:14px;align-items:start}
+.panel{background:var(--card);border-radius:28px;padding:34px 36px;scroll-margin-top:16px}
+.panel h2{margin:0 0 18px;font-size:1.5rem;letter-spacing:-.01em}
+.panel.dark{background:var(--ink);color:#fff}
+.cform{display:grid;gap:16px}
+.cform .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cform label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
+.cform input,.cform select,.cform textarea{font:inherit;font-weight:400;width:100%;padding:12px 14px;border:1px solid #d6d6d2;border-radius:12px;background:var(--soft);color:var(--ink)}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:none;border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px #ff7a1a33}
+.cform textarea{resize:vertical;min-height:140px}
+.cform label[hidden]{display:none}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.cform .note{margin:0;font-size:.85rem;color:var(--muted)}
+.cform .note a{color:#c2510b}
+.cform button{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
+.addr{font-size:1.25rem;font-weight:800;word-break:break-all;color:var(--accent);margin:4px 0 20px}
+.panel .ctas button{cursor:pointer;font:inherit;font-weight:700}
+.panel .small{margin:20px 0 0;font-size:.88rem;opacity:.75}
+.thanks h2{margin:0 0 8px;font-size:clamp(1.5rem,3vw,2.2rem)}
+.ctas.center{justify-content:center}
+@media (max-width:900px){
+  .choose,.contact-wrap{grid-template-columns:1fr;margin-left:16px;margin-right:16px}
+  .panel{padding:26px 22px}
+  .cform .row{grid-template-columns:1fr}
+}
