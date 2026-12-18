@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap">
-<link rel="stylesheet" href="styles.css?v=20261218b">
+<link rel="stylesheet" href="styles.css?v=20261218c">
 </head>
 <body>
 <nav class="nav">
@@ -52,8 +52,8 @@
   <section id="form" class="panel">
     <h2>Send us a message</h2>
     <form class="cform" action="https://formsubmit.co/ova.corporation1@gmail.com" method="POST">
-      <input type="hidden" name="_subject" id="f-subject" value="New message from ovacorporation.github.io">
-      <input type="hidden" name="_next" value="https://ovacorporation.github.io/thanks.html">
+      <input type="hidden" name="_subject" id="f-subject" value="New message from ovacorporation.com">
+      <input type="hidden" name="_next" value="https://ovacorporation.com/thanks.html">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_captcha" value="false">
       <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -119,7 +119,7 @@
   function update(){
     var t=topic.value, isGame=(t==='games'||t==='delete');
     gw.hidden=!isGame; nw.hidden=(t!=='delete');
-    subj.value=(labels[t]||'Message')+' – ovacorporation.github.io';
+    subj.value=(labels[t]||'Message')+' – ovacorporation.com';
     mailto.href='mailto:ova.corporation1@gmail.com'+(t?'?subject='+encodeURIComponent(labels[t]):'');
   }
   topic.addEventListener('change',update);
@@ -135,7 +135,7 @@
 <script>
 /* Auto-update: when a new site version is published, every open tab reloads itself with fresh files */
 (function(){
-  var V='20261218b';
+  var V='20261218c';
   function busy(){var f=document.querySelectorAll('form input:not([type=hidden]), form textarea');for(var i=0;i<f.length;i++){if(f[i].value&&f[i].name!=='_honey')return true;}return false;}
   function check(){
     fetch('/version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){
