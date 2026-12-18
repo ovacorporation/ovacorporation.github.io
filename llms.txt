@@ -1,0 +1,125 @@
+# Ova Corporation
+
+> Software and game development studio. We design, build and publish mobile games, mobile apps, websites and backends (Godot, Android, iOS, web). Makers of Hopaboo: Bunny Runner, Hopaboo 3D: Bunny Runner and Lampo: Cozy Block Puzzle on Google Play. Contact: ova.corporation1@gmail.com
+
+## Services
+- [Game development](https://ovacorporation.com/services/game-development.html): 2D and 3D mobile games built with Godot: gameplay, graphics, monetization and online features — from first prototype to Google Play and the App Store.
+- [Mobile apps](https://ovacorporation.com/services/mobile-apps.html): Fast, polished Android and iOS apps, from first prototype to store release and ongoing updates.
+- [Web & backend](https://ovacorporation.com/services/web-backend.html): Websites, dashboards and the APIs that power leaderboards, accounts and live features.
+- [UI/UX & graphics](https://ovacorporation.com/services/ui-ux-graphics.html): Interfaces, icons, 3D models and store artwork that make a product feel great.
+- [Start a project](https://ovacorporation.com/start-project.html): request form for games, apps, websites and design
+
+## Ideas
+- [Idea generator](https://ovacorporation.com/ideas/generator.html): free generator of game, app and website ideas
+- [All idea topics](https://ovacorporation.com/ideas/)
+- [Endless runner games](https://ovacorporation.com/ideas/endless-runner-games.html): Endless runners are easy to learn and hard to put down: one thumb, rising speed and the eternal “one more run”. They are perfect for short mobile sessions and work in both 2D and 3D.
+- [Block puzzle games](https://ovacorporation.com/ideas/block-puzzle-games.html): Block puzzles mix calm thinking with satisfying line clears. They suit every age, play well offline and keep players coming back with daily challenges.
+- [Match-3 games](https://ovacorporation.com/ideas/match-3-games.html): Match-3 is one of the most played genres in the world. A fresh theme, a clear meta-layer and well-paced levels are what make one stand out.
+- [Idle & clicker games](https://ovacorporation.com/ideas/idle-clicker-games.html): Idle games reward players even when they are away. The fun is in watching numbers grow, unlocking upgrades and making smart long-term choices.
+- [Tycoon & management games](https://ovacorporation.com/ideas/tycoon-games.html): Tycoon games let players build something big and watch it run. Clear goals, visible progress and many small decisions make them deeply satisfying.
+- [Platformer games](https://ovacorporation.com/ideas/platformer-games.html): Platformers are about precise movement and clever level design. A strong core move — a double jump, a grapple, a time trick — can carry a whole game.
+- [Tower defense games](https://ovacorporation.com/ideas/tower-defense-games.html): Tower defense blends planning and action. Players love finding the perfect combo of towers and watching a strategy hold under pressure.
+- [Racing games](https://ovacorporation.com/ideas/racing-games.html): Racing games live on speed, feel and replayability. Arcade handling, short tracks and ghost races make them great on mobile.
+- [Word games](https://ovacorporation.com/ideas/word-games.html): Word games build vocabulary and are loved by players of all ages. They are excellent for daily habits and work in many languages.
+- [Trivia & quiz games](https://ovacorporation.com/ideas/trivia-quiz-games.html): Quiz games are social, educational and easy to update with new content. They work well for friends, classrooms and live events.
+- [Hyper-casual games](https://ovacorporation.com/ideas/hyper-casual-games.html): Hyper-casual games are one-tap experiences that anyone understands in three seconds. They are quick to prototype and ideal for testing ideas.
+- [Card games](https://ovacorporation.com/ideas/card-games.html): Card games combine strategy and luck. Digital versions can add animations, online play and collections that physical cards cannot.
+- [Board games](https://ovacorporation.com/ideas/board-games.html): Digital board games bring friends and families together across distances. Classic rules, clear visuals and good AI make them timeless.
+- [Roguelike games](https://ovacorporation.com/ideas/roguelike-games.html): Roguelikes offer a new adventure every run. Random levels, meaningful choices and permanent unlocks keep players returning for years.
+- [RPG games](https://ovacorporation.com/ideas/rpg-games.html): Role-playing games let players grow a hero, make choices and live a story. Even small RPGs can feel huge with the right world-building.
+- [Strategy games](https://ovacorporation.com/ideas/strategy-games.html): Strategy games reward planning and smart decisions. From quick tactical battles to long empire building, they create deep, lasting engagement.
+- [Simulation games](https://ovacorporation.com/ideas/simulation-games.html): Simulation games recreate real activities in a fun, relaxing way. Players enjoy learning how things work and doing jobs they rarely try in real life.
+- [Farming games](https://ovacorporation.com/ideas/farming-games.html): Farming games are calm, colourful and rewarding. Planting, harvesting and decorating create a cosy loop players return to every day.
+- [City builder games](https://ovacorporation.com/ideas/city-builder-games.html): City builders let players design living places from scratch. Zoning, traffic and happiness create interesting puzzles with no single right answer.
+- [Sports games](https://ovacorporation.com/ideas/sports-games.html): Sports games turn real competition into quick, satisfying matches. Simple controls and short games make them ideal on phones.
+- [Fighting games](https://ovacorporation.com/ideas/fighting-games.html): Fighting games are all about timing and mastery. Touch-friendly controls and characters with clear personalities are the key on mobile.
+- [Top-down shooter games](https://ovacorporation.com/ideas/shooter-games.html): Top-down and twin-stick shooters are fast and easy to pick up. They suit mobile well and allow huge variety with weapons and enemies.
+- [Horror games](https://ovacorporation.com/ideas/horror-games.html): Horror games use sound, light and tension to create unforgettable moments. Small, focused stories work best.
+- [Adventure & point-and-click games](https://ovacorporation.com/ideas/adventure-games.html): Adventure games tell stories through exploration and puzzles. Strong characters and clever puzzles create memorable experiences.
+- [Visual novel games](https://ovacorporation.com/ideas/visual-novel-games.html): Visual novels are interactive stories driven by choices. Good writing, art and meaningful decisions are what players remember.
+- [Rhythm & music games](https://ovacorporation.com/ideas/rhythm-music-games.html): Rhythm games turn music into gameplay. Original songs, satisfying feedback and fair timing make players want to perfect every track.
+- [Educational games for kids](https://ovacorporation.com/ideas/educational-kids-games.html): Educational games make learning feel like play. Short activities, positive feedback and safe design are essential for children.
+- [Physics puzzle games](https://ovacorporation.com/ideas/physics-puzzle-games.html): Physics puzzles let players experiment. Every level is a small sandbox where creativity and physics combine.
+- [Merge games](https://ovacorporation.com/ideas/merge-games.html): Merge games combine simple matching with long-term progression. Players love discovering what each merge creates.
+- [Survival games](https://ovacorporation.com/ideas/survival-games.html): Survival games challenge players to manage resources and stay alive. Crafting and exploration give them depth and freedom.
+- [Sandbox games](https://ovacorporation.com/ideas/sandbox-games.html): Sandbox games give players tools and freedom. Creativity becomes the content, and players share what they build.
+- [Party multiplayer games](https://ovacorporation.com/ideas/party-multiplayer-games.html): Party games are made for laughter with friends. Short rounds, simple rules and silly moments are what matter most.
+- [Battle arena games](https://ovacorporation.com/ideas/battle-arena-games.html): Small battle arenas bring competitive action into short matches. Fair matchmaking and readable action are key.
+- [Fishing games](https://ovacorporation.com/ideas/fishing-games.html): Fishing games are relaxing and rewarding. Collecting rare fish and upgrading gear keeps players engaged.
+- [Cooking games](https://ovacorporation.com/ideas/cooking-games.html): Cooking games combine time management with tasty visuals. Players love serving customers and unlocking new recipes.
+- [Pet care games](https://ovacorporation.com/ideas/pet-care-games.html): Pet games let players care for a virtual friend. Daily routines, customisation and cute animations build strong attachment.
+- [Escape room games](https://ovacorporation.com/ideas/escape-room-games.html): Escape rooms are puzzle collections inside one atmosphere. Clever logic and satisfying “aha” moments drive them.
+- [Hidden object games](https://ovacorporation.com/ideas/hidden-object-games.html): Hidden object games are calm, detailed and story-driven. Beautiful scenes and fair puzzles make them very popular.
+- [Logic puzzle games (sudoku & more)](https://ovacorporation.com/ideas/logic-puzzle-games.html): Logic puzzles like sudoku, nonograms and kakuro are timeless. Clean design and endless puzzles make them daily habits.
+- [Arcade games](https://ovacorporation.com/ideas/arcade-games.html): Arcade games are short, intense and endlessly replayable. A single clever mechanic, high scores and instant restarts are all they need.
+- [Fitness tracker apps](https://ovacorporation.com/ideas/fitness-tracker-apps.html): Fitness apps help people move more and see their progress. Simple logging, motivating goals and good charts are the core.
+- [Habit tracker apps](https://ovacorporation.com/ideas/habit-tracker-apps.html): Habit trackers turn small daily actions into lasting change. Clear streaks, gentle reminders and privacy matter most.
+- [Budget & expense apps](https://ovacorporation.com/ideas/budget-expense-apps.html): Budget apps help people understand where their money goes. Fast entry and clear categories make them useful every day.
+- [To-do & productivity apps](https://ovacorporation.com/ideas/todo-productivity-apps.html): Productivity apps help people plan their day and finish what matters. Speed and simplicity beat long feature lists.
+- [Notes & journaling apps](https://ovacorporation.com/ideas/notes-apps.html): Notes and journaling apps capture thoughts before they are lost. Speed, search and privacy are what users value.
+- [Language learning apps](https://ovacorporation.com/ideas/language-learning-apps.html): Language apps make daily practice fun. Short lessons, speaking practice and real-life phrases keep learners going.
+- [Flashcard apps](https://ovacorporation.com/ideas/flashcard-apps.html): Flashcard apps use spaced repetition to help people remember. They are ideal for exams, languages and professional learning.
+- [Meditation & wellbeing apps](https://ovacorporation.com/ideas/meditation-apps.html): Wellbeing apps help people slow down, breathe and sleep better. Calm design and quality audio are essential.
+- [Recipe & meal planner apps](https://ovacorporation.com/ideas/recipe-meal-planner-apps.html): Recipe apps help people decide what to cook and shop smarter. Meal plans and shopping lists save time every week.
+- [Food delivery apps](https://ovacorporation.com/ideas/food-delivery-apps.html): Food delivery apps connect restaurants, couriers and customers. Clear menus, live tracking and smooth payments are essential.
+- [Booking & appointment apps](https://ovacorporation.com/ideas/booking-appointment-apps.html): Booking apps let customers reserve a time in seconds. They reduce phone calls and no-shows for small businesses.
+- [Ride & taxi apps](https://ovacorporation.com/ideas/ride-taxi-apps.html): Ride apps match passengers with drivers in real time. Maps, pricing and safety features are at the heart of the product.
+- [Marketplace apps](https://ovacorporation.com/ideas/marketplace-apps.html): Marketplaces connect buyers and sellers. Trust, search and simple listing creation decide their success.
+- [Social & community apps](https://ovacorporation.com/ideas/social-community-apps.html): Community apps bring people with shared interests together. Good moderation and meaningful features keep communities healthy.
+- [Chat & messaging apps](https://ovacorporation.com/ideas/chat-messaging-apps.html): Messaging apps need speed, reliability and privacy. Niche chat apps can serve teams, schools or communities better than general ones.
+- [Event & ticket apps](https://ovacorporation.com/ideas/event-ticket-apps.html): Event apps sell tickets, guide guests and keep everyone informed. QR codes and schedules are their backbone.
+- [Travel planner apps](https://ovacorporation.com/ideas/travel-planner-apps.html): Travel apps help people plan, organize and enjoy trips. Offline access and clear itineraries are essential.
+- [Weather apps](https://ovacorporation.com/ideas/weather-apps.html): Weather apps are opened daily. A clear design, useful alerts and niche features can make one stand out.
+- [News & reader apps](https://ovacorporation.com/ideas/news-reader-apps.html): Reader apps help people follow what matters to them. Curation and a clean reading experience are key.
+- [Podcast & audio apps](https://ovacorporation.com/ideas/podcast-audio-apps.html): Audio apps let people learn and relax while doing other things. Good playback and downloads are essential.
+- [Photo editor apps](https://ovacorporation.com/ideas/photo-editor-apps.html): Photo apps help people make memories look great. Fast filters, smart tools and easy sharing are what users want.
+- [Video editor apps](https://ovacorporation.com/ideas/video-editor-apps.html): Video editing on phones is now everyday. Templates and simple tools let anyone create good content.
+- [QR & scanner apps](https://ovacorporation.com/ideas/qr-scanner-apps.html): Scanner apps turn the camera into a tool. Speed, accuracy and useful actions after scanning make them valuable.
+- [Parking apps](https://ovacorporation.com/ideas/parking-apps.html): Parking apps save time and stress in cities. Finding, paying and remembering a spot are the core features.
+- [Real estate apps](https://ovacorporation.com/ideas/real-estate-apps.html): Real estate apps help people find homes and agents manage listings. Good search and photos are essential.
+- [Job board apps](https://ovacorporation.com/ideas/job-board-apps.html): Job apps connect candidates and employers. Matching and fast applications decide their usefulness.
+- [E-learning & course apps](https://ovacorporation.com/ideas/e-learning-course-apps.html): Course apps let experts teach and learners study anywhere. Video, quizzes and progress tracking form the core.
+- [Kids education apps](https://ovacorporation.com/ideas/kids-education-apps.html): Apps for kids must be safe, simple and joyful. Learning through play works best.
+- [Healthcare & telemedicine apps](https://ovacorporation.com/ideas/healthcare-apps.html): Health apps support patients and clinics. Privacy, reliability and accessibility are essential.
+- [Medication reminder apps](https://ovacorporation.com/ideas/medication-reminder-apps.html): Reminder apps help people take medicine on time. Reliability and simple design are essential, especially for seniors.
+- [Loyalty & rewards apps](https://ovacorporation.com/ideas/loyalty-rewards-apps.html): Loyalty apps bring customers back. Digital stamps, points and offers are simple but powerful.
+- [Restaurant ordering apps](https://ovacorporation.com/ideas/restaurant-ordering-apps.html): Restaurant apps let guests order and pay easily. They speed up service and increase orders.
+- [Gym & class booking apps](https://ovacorporation.com/ideas/gym-class-booking-apps.html): Gym apps manage memberships and classes. Booking, check-in and progress keep members engaged.
+- [Car rental apps](https://ovacorporation.com/ideas/car-rental-apps.html): Rental apps make renting quick and transparent. Availability, booking and digital contracts are the core.
+- [Pet service apps](https://ovacorporation.com/ideas/pet-service-apps.html): Pet service apps connect owners with walkers, groomers and vets. Trust and scheduling are key.
+- [Business websites](https://ovacorporation.com/ideas/business-websites.html): A business website is the digital front door of a company. It should load fast, explain clearly and turn visitors into customers.
+- [Portfolio websites](https://ovacorporation.com/ideas/portfolio-websites.html): A portfolio shows your work better than any CV. Visual design and clarity are everything.
+- [E-commerce stores](https://ovacorporation.com/ideas/e-commerce-stores.html): Online stores sell 24/7. Good product pages, smooth checkout and trust signals drive sales.
+- [Landing pages](https://ovacorporation.com/ideas/landing-pages.html): Landing pages focus on one goal: a sign-up, a sale or a download. Clear message and fast loading matter most.
+- [Blogs & CMS websites](https://ovacorporation.com/ideas/blog-cms-websites.html): Blogs build audience and search traffic over time. Easy publishing and good structure are key.
+- [SaaS dashboards](https://ovacorporation.com/ideas/saas-dashboards.html): SaaS products solve one problem very well for many customers. Dashboards make data and actions easy.
+- [Admin panels](https://ovacorporation.com/ideas/admin-panels.html): Admin panels let teams manage data behind apps and websites. Clarity and permissions are essential.
+- [REST APIs](https://ovacorporation.com/ideas/rest-apis.html): APIs connect apps, websites and services. Clean design, documentation and security make them reliable.
+- [Leaderboard backends](https://ovacorporation.com/ideas/leaderboard-backends.html): Leaderboards add competition to games. They need speed, fairness and protection against cheating.
+- [User accounts & authentication](https://ovacorporation.com/ideas/user-accounts-auth.html): Accounts let users save progress and access services everywhere. Security and simplicity must go together.
+- [Payment integrations](https://ovacorporation.com/ideas/payment-integrations.html): Payments must be smooth and safe. Integrations with stores and payment providers turn products into businesses.
+- [Booking systems](https://ovacorporation.com/ideas/booking-systems.html): Booking systems manage time and resources. They prevent double bookings and save hours of admin work.
+- [CRM systems](https://ovacorporation.com/ideas/crm-systems.html): A CRM keeps customer relationships organized. Simple, focused CRMs often work better than huge ones.
+- [Inventory systems](https://ovacorporation.com/ideas/inventory-systems.html): Inventory systems track stock and prevent losses. Barcode scanning and alerts make them practical.
+- [Analytics dashboards](https://ovacorporation.com/ideas/analytics-dashboards.html): Dashboards turn data into decisions. Clear charts and the right numbers matter more than many charts.
+- [Multiplayer backends](https://ovacorporation.com/ideas/multiplayer-backends.html): Multiplayer backends make real-time play possible. Latency, scaling and fairness are the challenges.
+- [Push notification services](https://ovacorporation.com/ideas/push-notification-services.html): Push notifications bring users back at the right moment. Relevance and timing make the difference.
+- [Chatbot integrations](https://ovacorporation.com/ideas/chatbot-integrations.html): Chatbots answer questions instantly and around the clock. Clear scope and good fallbacks make them useful.
+- [AI-powered features](https://ovacorporation.com/ideas/ai-powered-features.html): AI can add smart features to almost any product: summaries, suggestions, search and more. The best uses solve real problems.
+- [School management systems](https://ovacorporation.com/ideas/school-management-systems.html): School systems connect teachers, parents and students. Grades, attendance and communication in one place.
+- [Restaurant websites](https://ovacorporation.com/ideas/restaurant-websites.html): Restaurant websites must show the menu, location and booking fast. Great photos help too.
+- [Real-time chat backends](https://ovacorporation.com/ideas/real-time-chat-backends.html): Chat backends deliver messages instantly and reliably. They must scale and protect users.
+- [Documentation websites](https://ovacorporation.com/ideas/documentation-websites.html): Documentation sites help users help themselves. Good search and structure reduce support costs.
+- [Membership websites](https://ovacorporation.com/ideas/membership-websites.html): Membership sites offer content or community to paying members. Access control and payments are central.
+- [Online forms & surveys](https://ovacorporation.com/ideas/online-forms-surveys.html): Forms and surveys collect information quickly. Good design increases completion and data quality.
+
+## Process
+- [Idea](https://ovacorporation.com/process/idea.html): Every great product starts with a clear idea: who it is for, what problem it solves and why people will love it.
+- [Prototype](https://ovacorporation.com/process/prototype.html): A playable or clickable version, built fast, to test what works before investing in the full product.
+- [Build](https://ovacorporation.com/process/build.html): Clean code, careful design and real-device testing turn the prototype into a product people can rely on.
+- [Launch & grow](https://ovacorporation.com/process/launch.html): Store release, analytics and continuous updates keep the product growing after launch day.
+
+## Legal
+- [Privacy Policy](https://ovacorporation.com/privacy.html)
+- [Terms of Use](https://ovacorporation.com/terms.html)
+- [Delete your data](https://ovacorporation.com/delete-data.html)
