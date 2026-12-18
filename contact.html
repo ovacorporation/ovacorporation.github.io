@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact – Ova Corporation</title>
+<meta name="description" content="Contact Ova Corporation: send us a message with the form or write to us from your own email app.">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="./" aria-label="Ova Corporation home">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="./#services">Services</a><a href="./#work">Work</a><a href="privacy.html">Privacy</a><a class="navcta" href="contact.html" aria-current="page">Contact</a></div>
+</nav>
+
+<header class="doc-head">
+  <p class="kicker">Contact</p>
+  <h1>Let’s talk.</h1>
+  <p class="meta">Pick how you want to reach us. We usually reply within 1–2 working days.</p>
+</header>
+
+<div class="choose">
+  <a class="pick" href="#form">
+    <span class="ic" aria-hidden="true">📝</span>
+    <h2>Send a message</h2>
+    <p>Fill in a short form here on the site. It reaches our inbox right away.</p>
+    <span class="go">Use the form ↓</span>
+  </a>
+  <a class="pick dark" href="#email">
+    <span class="ic" aria-hidden="true">✉️</span>
+    <h2>Use your email app</h2>
+    <p>Prefer Gmail, Outlook or your phone’s mail app? Write to us directly.</p>
+    <span class="go">Show our email ↓</span>
+  </a>
+</div>
+
+<main class="contact-wrap">
+  <section id="form" class="panel">
+    <h2>Send us a message</h2>
+    <form class="cform" action="https://formsubmit.co/ova.corporation1@gmail.com" method="POST">
+      <input type="hidden" name="_subject" id="f-subject" value="New message from ovacorporation.github.io">
+      <input type="hidden" name="_next" value="https://ovacorporation.github.io/thanks.html">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div class="row">
+        <label>Your name<input type="text" name="name" required maxlength="100" autocomplete="name" placeholder="e.g. Maria Popescu"></label>
+        <label>Your email<input type="email" name="email" required maxlength="150" autocomplete="email" placeholder="you@example.com"></label>
+      </div>
+
+      <label>What are you looking for?
+        <select name="topic" id="f-topic" required>
+          <option value="" disabled selected>Choose one…</option>
+          <option value="project">A new project (game, app or website)</option>
+          <option value="games">A question about our games</option>
+          <option value="delete">Data deletion request</option>
+          <option value="business">Business or partnership</option>
+          <option value="other">Something else</option>
+        </select>
+      </label>
+
+      <label id="game-wrap" hidden>Which game?
+        <select name="game" id="f-game">
+          <option value="">—</option>
+          <option>Hopaboo: Bunny Runner</option>
+          <option>Hopaboo 3D: Bunny Runner</option>
+          <option>Lampo: Cozy Block Puzzle</option>
+        </select>
+      </label>
+
+      <label id="nick-wrap" hidden>Your in‑game nickname<input type="text" name="nickname" maxlength="60" placeholder="The nickname you use in the game"></label>
+
+      <label>Your message<textarea name="message" required rows="6" maxlength="5000" placeholder="Tell us what you need…"></textarea></label>
+
+      <p class="note">By sending, you agree that we use your name and email only to reply to you. The form is delivered by FormSubmit. See our <a href="privacy.html#contact-form">Privacy Policy</a>.</p>
+      <button class="cta" type="submit">Send message</button>
+    </form>
+  </section>
+
+  <aside id="email" class="panel dark">
+    <h2>Write from your email app</h2>
+    <p>Send your message to:</p>
+    <p class="addr" id="addr">ova.corporation1@gmail.com</p>
+    <div class="ctas">
+      <a class="cta" id="mailto" href="mailto:ova.corporation1@gmail.com">Open my email app</a>
+      <button class="cta ghost" type="button" id="copy">Copy address</button>
+    </div>
+    <p class="small">Tip: for data deletion, put “Data deletion request” in the subject and add your nickname and the game name.</p>
+  </aside>
+</main>
+
+<footer class="foot">
+  <div class="fb">Ova Corporation</div>
+  <div class="fl"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-data.html">Delete your data</a><a href="contact.html">Contact</a></div>
+  <p>© 2026 Ova Corporation. All rights reserved.</p>
+</footer>
+
+<script>
+(function(){
+  var topic=document.getElementById('f-topic'), subj=document.getElementById('f-subject'),
+      gw=document.getElementById('game-wrap'), nw=document.getElementById('nick-wrap'),
+      mailto=document.getElementById('mailto');
+  var labels={project:'New project',games:'Question about our games',delete:'Data deletion request',business:'Business / partnership',other:'Message'};
+  function update(){
+    var t=topic.value, isGame=(t==='games'||t==='delete');
+    gw.hidden=!isGame; nw.hidden=(t!=='delete');
+    subj.value=(labels[t]||'Message')+' – ovacorporation.github.io';
+    mailto.href='mailto:ova.corporation1@gmail.com'+(t?'?subject='+encodeURIComponent(labels[t]):'');
+  }
+  topic.addEventListener('change',update);
+  var q=new URLSearchParams(location.search).get('topic');
+  if(q && labels[q]){ topic.value=q; update(); }
+  document.getElementById('copy').addEventListener('click',function(){
+    var b=this, a='ova.corporation1@gmail.com';
+    (navigator.clipboard?navigator.clipboard.writeText(a):Promise.reject()).then(function(){b.textContent='Copied ✓';},function(){b.textContent=a;});
+    setTimeout(function(){b.textContent='Copy address';},2500);
+  });
+})();
+</script>
+</body>
+</html>
