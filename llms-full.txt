@@ -1,0 +1,1339 @@
+# Ova Corporation — full site content
+
+> Ova Corporation is a software and game development studio. It designs, builds and publishes mobile games, mobile apps (Android and iOS), websites, backends, UI/UX and graphics for clients worldwide. Website: https://ovacorporation.com/ . Contact: ova.corporation1@gmail.com or https://ovacorporation.com/contact.html . Start a project: https://ovacorporation.com/start-project.html . The site is available in every language (automatic translation).
+
+## Published games
+- Hopaboo: Bunny Runner (Android, Google Play: https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo)
+- Hopaboo 3D: Bunny Runner (Android, Google Play: https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d)
+- Lampo: Cozy Block Puzzle (Android, Google Play: https://play.google.com/store/apps/details?id=com.ovacorporation.lampo)
+
+## Services
+### Game development
+URL: https://ovacorporation.com/services/game-development.html
+2D and 3D mobile games built with Godot: gameplay, graphics, monetization and online features — from first prototype to Google Play and the App Store.
+
+### Mobile apps
+URL: https://ovacorporation.com/services/mobile-apps.html
+Fast, polished Android and iOS apps, from first prototype to store release and ongoing updates.
+
+### Web & backend
+URL: https://ovacorporation.com/services/web-backend.html
+Websites, dashboards and the APIs that power leaderboards, accounts and live features.
+
+### UI/UX & graphics
+URL: https://ovacorporation.com/services/ui-ux-graphics.html
+Interfaces, icons, 3D models and store artwork that make a product feel great.
+
+## Process
+- Idea: Every great product starts with a clear idea: who it is for, what problem it solves and why people will love it. (https://ovacorporation.com/process/idea.html)
+- Prototype: A playable or clickable version, built fast, to test what works before investing in the full product. (https://ovacorporation.com/process/prototype.html)
+- Build: Clean code, careful design and real-device testing turn the prototype into a product people can rely on. (https://ovacorporation.com/process/build.html)
+- Launch & grow: Store release, analytics and continuous updates keep the product growing after launch day. (https://ovacorporation.com/process/launch.html)
+
+## FAQ
+- Cost: a small prototype can start under €1,000; after a request Ova Corporation sends a clear estimate.
+- Time: prototypes 1–3 weeks, a first release usually 1–3 months.
+- Ownership: the client owns the code and assets once the project is paid.
+- Clients: worldwide, remote, in English and Romanian.
+
+## Idea library
+
+### Endless runner games
+URL: https://ovacorporation.com/ideas/endless-runner-games.html
+Endless runners are easy to learn and hard to put down: one thumb, rising speed and the eternal “one more run”. They are perfect for short mobile sessions and work in both 2D and 3D.
+Ideas:
+- Night Courier: A bike messenger dashes across rooftops at night; deliveries add time, missed jumps cost packages.
+- Glacier Slide: A penguin surfs down an endless ice valley, switching lanes to collect fish and dodge seals.
+- Paper Plane Drift: Steer a paper plane through a windy city; open windows give boosts, rain makes it heavy.
+- Lava Lab Escape: A tiny robot runs from rising lava inside a volcano lab, unlocking gadgets between runs.
+- Market Mayhem: A kid with a shopping cart sprints through a busy market, grabbing items from a changing list.
+- Ghost Train: Run along the roof of a haunted train; carriages change theme every 500 metres.
+Key features: Swipe or tap controls tuned for one hand; Procedural track built from hand-made chunks; Daily missions and streaks; Unlockable characters and trails; Online leaderboards and friend races
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Block puzzle games
+URL: https://ovacorporation.com/ideas/block-puzzle-games.html
+Block puzzles mix calm thinking with satisfying line clears. They suit every age, play well offline and keep players coming back with daily challenges.
+Ideas:
+- Cozy Garden Blocks: Each cleared line grows flowers in a small garden that players decorate over time.
+- Star Map: Clear blocks to reveal constellations; each night sky is a hand-made level.
+- Two-Player Duel: Two players share one board on the same phone and steal each other’s lines.
+- Gravity Shift: Every few turns the board rotates and blocks fall the other way.
+- Recipe Blocks: Shapes are ingredients; clearing the right colours cooks dishes for customers.
+- Museum Restorer: Fill gaps in ancient mosaics; perfect fills unlock facts about real art.
+Key features: Smooth drag-and-drop with snapping; Endless mode plus hand-made levels; Undo and hint system; Themes and block skins; Offline play with cloud save
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Match-3 games
+URL: https://ovacorporation.com/ideas/match-3-games.html
+Match-3 is one of the most played genres in the world. A fresh theme, a clear meta-layer and well-paced levels are what make one stand out.
+Ideas:
+- Bakery Rush: Match pastries to fill customer orders and expand a small bakery into a café chain.
+- Ocean Cleanup: Matches remove plastic from coral reefs that slowly come back to life.
+- Castle Rebuild: Each level earns stones to rebuild a ruined castle room by room.
+- Monster Mash: Matching colours powers up cute monsters that battle a boss each chapter.
+- Space Garden: Grow alien plants on a tiny planet by matching seeds and water drops.
+- Detective Matches: Levels reveal clues in a cosy mystery story told between puzzles.
+Key features: Hundreds of levels with a level editor; Boosters and special tile combos; Story or renovation meta-game; Lives, events and seasonal content; Rewarded ads and in-app purchases
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Idle & clicker games
+URL: https://ovacorporation.com/ideas/idle-clicker-games.html
+Idle games reward players even when they are away. The fun is in watching numbers grow, unlocking upgrades and making smart long-term choices.
+Ideas:
+- Lemonade Empire: Start with one stand and grow into a global drinks company with factories and ships.
+- Space Miner Idle: Automate drones that mine asteroids while you research faster engines.
+- Bee Kingdom: Grow a hive, breed rare bees and sell honey to a fantasy market.
+- Idle Wizard School: Train students who cast spells automatically and earn mana for the academy.
+- Pixel Farm Tycoon: Plant, harvest and automate a farm that keeps working offline.
+- Coffee Planet: Turn a tiny planet into a coffee-growing world with weather upgrades.
+Key features: Offline earnings with a welcome-back summary; Prestige and rebirth system; Big-number formatting and balancing; Automation managers and upgrades; Events and limited-time boosts
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Tycoon & management games
+URL: https://ovacorporation.com/ideas/tycoon-games.html
+Tycoon games let players build something big and watch it run. Clear goals, visible progress and many small decisions make them deeply satisfying.
+Ideas:
+- Theme Park Builder: Design rides, paths and food stands; happy visitors pay for new attractions.
+- Hotel Manager: Run a seaside hotel, hire staff and upgrade rooms to five stars.
+- Train Line Tycoon: Lay tracks between towns and schedule trains to move people and cargo.
+- Zoo Keeper: Build habitats, care for animals and keep visitors and animals happy.
+- Pizza Chain: Open pizzerias across a city and balance prices, staff and delivery times.
+- Airport Boss: Manage gates, runways and shops at a growing airport.
+Key features: Grid or free placement building; Simulated visitors or customers; Economy with upgrades and research; Goals, ratings and achievements; Save system and sandbox mode
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Platformer games
+URL: https://ovacorporation.com/ideas/platformer-games.html
+Platformers are about precise movement and clever level design. A strong core move — a double jump, a grapple, a time trick — can carry a whole game.
+Ideas:
+- Shadow Swap: Switch between your character and its shadow to reach places neither can alone.
+- Bounce Bunny: Every surface has a different bounce; master them to climb a giant tree.
+- Clockwork Climber: Rewind time for a few seconds to undo a bad jump.
+- Paint Runner: Paint platforms in colours: red is sticky, blue is slippery, yellow is bouncy.
+- Tiny Knight: A knight the size of a mouse crosses a huge kitchen full of dangers.
+- Wind Walker: Change the wind direction to carry you across gaps.
+Key features: Tight, responsive controls; Hand-crafted levels with secrets; Checkpoints and speed-run timer; Touch and controller support; Level select with star ratings
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Tower defense games
+URL: https://ovacorporation.com/ideas/tower-defense-games.html
+Tower defense blends planning and action. Players love finding the perfect combo of towers and watching a strategy hold under pressure.
+Ideas:
+- Garden Guard: Plants defend a vegetable patch from waves of hungry insects.
+- Space Station Siege: Build turrets inside a station’s corridors while aliens break in.
+- Kitchen Defense: Kitchen tools stop an army of escaping food.
+- Castle Cards: Draw towers from a deck each wave instead of buying them.
+- Weather Wizards: Towers control rain, wind and lightning that interact with each other.
+- Maze Maker: Players build the path itself and enemies follow the longest route.
+Key features: Wave design with varied enemies; Tower upgrades and synergies; Hero units or active skills; Endless and challenge modes; Speed-up and replay controls
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Racing games
+URL: https://ovacorporation.com/ideas/racing-games.html
+Racing games live on speed, feel and replayability. Arcade handling, short tracks and ghost races make them great on mobile.
+Ideas:
+- Rooftop Racers: Tiny cars race across city rooftops with ramps between buildings.
+- Kart Kitchen: Karts race through a giant kitchen, using spoons as ramps.
+- Ice Drift: Drift on frozen lakes where the ice cracks if you stay too long.
+- Paper Rally: Cars made of paper race on a desk full of school supplies.
+- Desert Hover: Hover bikes race between dunes during a sandstorm.
+- Ghost Laps: Race against your own best lap and friends’ ghosts.
+Key features: Arcade or simulation handling; Tilt, touch and controller input; Car customisation; Time trials and ghost replays; Online or local multiplayer
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Word games
+URL: https://ovacorporation.com/ideas/word-games.html
+Word games build vocabulary and are loved by players of all ages. They are excellent for daily habits and work in many languages.
+Ideas:
+- Word Garden: Each found word grows a flower; long words grow trees.
+- Letter Chef: Combine letters like ingredients to cook words for picky customers.
+- Crossword Journey: Small crosswords unlock a travel story across countries.
+- Word Duel: Two players race to make words from the same letter set.
+- Daily Five: One five-letter word per day with shareable results.
+- Spell Tower: Words build a tower; longer words build faster than the rising water.
+Key features: Dictionaries in multiple languages; Daily puzzle and streaks; Hints and shuffle tools; Shareable result cards; Offline play
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Trivia & quiz games
+URL: https://ovacorporation.com/ideas/trivia-quiz-games.html
+Quiz games are social, educational and easy to update with new content. They work well for friends, classrooms and live events.
+Ideas:
+- Planet Quiz: Questions about one country at a time, with a passport that fills with stamps.
+- Family Quiz Night: Pass-the-phone party quiz with age-adjusted questions.
+- History Timeline: Place events in the right order on a timeline.
+- Movie Frames: Guess the film from simple icon clues.
+- Science Duel: Live one-on-one science questions with power-ups.
+- Local Legends: Quizzes about a city, made for tourism offices.
+Key features: Question database and categories; Timers, lifelines and streaks; Multiplayer and leaderboards; Content tools to add questions; Multi-language support
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Hyper-casual games
+URL: https://ovacorporation.com/ideas/hyper-casual-games.html
+Hyper-casual games are one-tap experiences that anyone understands in three seconds. They are quick to prototype and ideal for testing ideas.
+Ideas:
+- Stack the Cake: Tap to drop cake layers; misaligned parts are sliced off.
+- Rope Cut Rescue: Cut ropes in the right order to save a falling cat.
+- Color Gate: Change your ball’s colour to pass through matching gates.
+- Paint the Road: Swipe to roll paint over every tile of a maze.
+- Balloon Pop Path: Draw a line for a needle to pop all balloons.
+- Jump the Fence: Hold to charge, release to jump fences of random height.
+Key features: One-tap or swipe control; Instant restart; Short levels with growing difficulty; Ad-based monetization; Fast prototyping and A/B tests
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Card games
+URL: https://ovacorporation.com/ideas/card-games.html
+Card games combine strategy and luck. Digital versions can add animations, online play and collections that physical cards cannot.
+Ideas:
+- Dragon Deck: A deck-building adventure where each card is a dragon with a special ability.
+- Pirate Poker Lite: Simplified poker on a pirate ship with treasure instead of chips.
+- Garden Solitaire: Solitaire variations that grow a garden as you win.
+- Spell Duel: Two-player duels where spells combine into stronger effects.
+- Classic Cards Collection: Popular national card games in one app with rules for each country.
+- Memory Match Kids: A memory game with animals and sounds for young children.
+Key features: Rules engine for card games; AI opponents at several levels; Online and pass-and-play modes; Card collection and deck builder; Smooth card animations
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Board games
+URL: https://ovacorporation.com/ideas/board-games.html
+Digital board games bring friends and families together across distances. Classic rules, clear visuals and good AI make them timeless.
+Ideas:
+- Family Classics: Chess, checkers and backgammon in one polished app.
+- Island Traders: A trading board game about building ports on islands.
+- Snake Ladders Plus: The classic with power-up squares and themed boards.
+- Mini Strategy: A 15-minute strategy board game for two players.
+- Treasure Hunt Board: Roll dice, explore tiles and find hidden treasure.
+- Learn & Play Board: A board game that teaches maths for primary school.
+Key features: Accurate rules and move validation; AI opponents; Online multiplayer and invites; Local pass-and-play; Tutorials for new players
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Roguelike games
+URL: https://ovacorporation.com/ideas/roguelike-games.html
+Roguelikes offer a new adventure every run. Random levels, meaningful choices and permanent unlocks keep players returning for years.
+Ideas:
+- Dungeon Bakery: A baker explores dungeons for rare ingredients; recipes are your upgrades.
+- Astro Rogue: Explore random planets with a ship that loses parts and gains new ones.
+- Card Crawl: A dungeon where every room is a choice between three cards.
+- Tiny Necromancer: Raise defeated enemies as allies in random crypts.
+- Time Loop Tower: Climb a tower that resets; knowledge is your progress.
+- Cat Dungeon: A brave cat explores random basements for lost toys.
+Key features: Procedural level generation; Item synergies and builds; Permanent meta-progression; Seeds and daily runs; Balanced difficulty curve
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### RPG games
+URL: https://ovacorporation.com/ideas/rpg-games.html
+Role-playing games let players grow a hero, make choices and live a story. Even small RPGs can feel huge with the right world-building.
+Ideas:
+- Village Hero: A small open world where helping villagers changes the town.
+- Pocket Quest: Bite-size RPG adventures designed for 5-minute sessions.
+- Monster Tamers: Befriend and train creatures to explore a magical island.
+- Star Knights: A sci-fi RPG with turn-based battles on space stations.
+- Mythic Roads: An RPG based on folk legends from around the world.
+- Guild Manager RPG: Recruit heroes, send them on quests and manage the guild.
+Key features: Character stats and progression; Turn-based or action combat; Quests, dialogue and choices; Inventory and equipment; Save slots and cloud saves
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Strategy games
+URL: https://ovacorporation.com/ideas/strategy-games.html
+Strategy games reward planning and smart decisions. From quick tactical battles to long empire building, they create deep, lasting engagement.
+Ideas:
+- Tiny Empires: Grow a small kingdom on a hex map in 20-minute matches.
+- Tactics Squad: Turn-based squad battles on small, dense maps.
+- Space Colonies: Colonise planets and manage resources between them.
+- River Kingdoms: Control rivers to trade, defend and grow cities.
+- Auto Battler Arena: Build a team and watch it fight automatically.
+- Siege Planner: Plan a castle siege, then watch your plan play out.
+Key features: Turn-based or real-time systems; AI opponents with personalities; Maps and scenarios; Multiplayer matches; Clear UI for complex information
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Simulation games
+URL: https://ovacorporation.com/ideas/simulation-games.html
+Simulation games recreate real activities in a fun, relaxing way. Players enjoy learning how things work and doing jobs they rarely try in real life.
+Ideas:
+- Bus Driver City: Drive routes, pick up passengers and keep to the timetable.
+- Car Mechanic Shop: Diagnose and repair cars piece by piece.
+- Airport Controller: Guide planes safely in and out of a busy airport.
+- Beekeeper Sim: Care for hives through the seasons.
+- Florist Shop: Grow flowers and arrange bouquets for customers.
+- House Flipper Lite: Renovate small houses and sell them for profit.
+Key features: Realistic but friendly mechanics; Progression through jobs or levels; Upgrades and tools; Relaxing sandbox mode; Tutorials and tips
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Farming games
+URL: https://ovacorporation.com/ideas/farming-games.html
+Farming games are calm, colourful and rewarding. Planting, harvesting and decorating create a cosy loop players return to every day.
+Ideas:
+- Cloud Farm: A farm on floating islands connected by bridges.
+- Underwater Farm: Grow sea plants and raise fish in a coral village.
+- Grandma’s Orchard: Restore an old orchard and cook family recipes.
+- Mushroom Valley: Grow magical mushrooms with different effects.
+- Tiny Balcony Garden: Grow vegetables on a city balcony, inspired by real gardening.
+- Farm Co-op: Friends share a farm and trade crops online.
+Key features: Crops, animals and seasons; Crafting and cooking; Decoration and customisation; Daily tasks and events; Social trading or visits
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### City builder games
+URL: https://ovacorporation.com/ideas/city-builder-games.html
+City builders let players design living places from scratch. Zoning, traffic and happiness create interesting puzzles with no single right answer.
+Ideas:
+- Island Town: Build a small island town where every tile matters.
+- Green City: A city builder focused on clean energy and parks.
+- Medieval Village: Grow a village into a walled town across seasons.
+- Mars Base: Build a colony on Mars with oxygen and supply limits.
+- Cozy Street: Design a single street with shops and neighbours.
+- Canal City: A city built on water with boats instead of roads.
+Key features: Zoning or building placement; Resources and economy; Citizens with needs; Disasters or challenges; Sandbox and scenario modes
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Sports games
+URL: https://ovacorporation.com/ideas/sports-games.html
+Sports games turn real competition into quick, satisfying matches. Simple controls and short games make them ideal on phones.
+Ideas:
+- Flick Football: Score goals with a single flick in 30-second matches.
+- Mini Tennis: Swipe to hit; timing decides the shot.
+- Basketball Tricks: Trick shots in strange places, from rooftops to boats.
+- Penalty Hero: Take and save penalties in a tournament.
+- Bowling Party: Bowling with silly pins and themed lanes.
+- Golf Islands: Mini-golf courses on floating islands.
+Key features: Physics-based gameplay; Tournaments and leagues; Local and online multiplayer; Team or player customisation; Replays and highlights
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Fighting games
+URL: https://ovacorporation.com/ideas/fighting-games.html
+Fighting games are all about timing and mastery. Touch-friendly controls and characters with clear personalities are the key on mobile.
+Ideas:
+- Pillow Fighters: A family-friendly fighting game with pillows and pyjamas.
+- Animal Arena: Cartoon animals with unique special moves.
+- Robot Rumble: Build a robot from parts and fight online.
+- Swipe Samurai: Swipe directions to attack, parry and dodge.
+- Kitchen Brawl: Chefs fight with pans and ingredients.
+- Myth Masters: Heroes from world mythology face off.
+Key features: Responsive touch combat; Combos and special moves; Character roster; Online matches and ranks; Training mode
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Top-down shooter games
+URL: https://ovacorporation.com/ideas/shooter-games.html
+Top-down and twin-stick shooters are fast and easy to pick up. They suit mobile well and allow huge variety with weapons and enemies.
+Ideas:
+- Bubble Blaster: Shoot bubbles at invading jelly monsters.
+- Space Arena: Survive waves in a small arena with upgrades between waves.
+- Water Gun Wars: Summer water battles in a backyard.
+- Bullet Garden: Enemies are weeds; weapons are garden tools.
+- Neon Survivors: Auto-shooting survival with hundreds of enemies.
+- Retro Asteroids: A modern take on classic space rock shooting.
+Key features: Twin-stick or auto-aim controls; Weapons and upgrades; Enemy waves and bosses; Survival and level modes; Performance for many objects
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Horror games
+URL: https://ovacorporation.com/ideas/horror-games.html
+Horror games use sound, light and tension to create unforgettable moments. Small, focused stories work best.
+Ideas:
+- Night Shift: Survive five nights as a museum guard.
+- The Last Bus: A strange bus ride where each stop gets weirder.
+- Lighthouse: Keep the light on while something climbs the stairs.
+- Doll House: Explore a dollhouse that changes when you look away.
+- Signal Lost: Repair radio towers in a dark forest.
+- Cosy Spooky: A light, funny horror game for younger players.
+Key features: Atmospheric lighting and sound; Short chapters; Puzzles and hiding mechanics; Multiple endings; Content warnings and comfort options
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Adventure & point-and-click games
+URL: https://ovacorporation.com/ideas/adventure-games.html
+Adventure games tell stories through exploration and puzzles. Strong characters and clever puzzles create memorable experiences.
+Ideas:
+- Lost Luggage: Track a suitcase across the world solving puzzles.
+- Lighthouse Keeper: Solve the mystery of a missing keeper.
+- Robot Repair: A small robot fixes a broken city.
+- Time Café: Visit the same café in different centuries.
+- Island Secrets: Explore an island and talk to quirky locals.
+- Detective Cat: A cat detective solves neighbourhood cases.
+Key features: Point-and-click or tap exploration; Inventory puzzles; Dialogue and characters; Hint system; Chapter-based story
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Visual novel games
+URL: https://ovacorporation.com/ideas/visual-novel-games.html
+Visual novels are interactive stories driven by choices. Good writing, art and meaningful decisions are what players remember.
+Ideas:
+- Summer Camp Stories: Friendship stories at a summer camp with multiple endings.
+- Space Diplomat: Negotiate between alien species.
+- Café Mysteries: Solve small mysteries while running a café.
+- History Choices: Live through historical events and make decisions.
+- School Club: Join different clubs and shape your school year.
+- Detective Notebook: Collect clues and accuse the right suspect.
+Key features: Branching dialogue system; Character art and expressions; Save points and chapter select; Multiple endings; Localization-ready text
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Rhythm & music games
+URL: https://ovacorporation.com/ideas/rhythm-music-games.html
+Rhythm games turn music into gameplay. Original songs, satisfying feedback and fair timing make players want to perfect every track.
+Ideas:
+- Drum Garden: Tap drums to make flowers bloom in rhythm.
+- Beat Runner: A runner where obstacles follow the music.
+- DJ Pocket: Mix tracks and keep the crowd dancing.
+- Piano Steps: Learn simple piano songs by tapping falling notes.
+- Dance Battle: Swipe arrows to dance against rivals.
+- Sound Painter: Create music by painting colours.
+Key features: Accurate audio timing; Track editor or charts; Difficulty levels; Original or licensed music; Calibration for devices
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Educational games for kids
+URL: https://ovacorporation.com/ideas/educational-kids-games.html
+Educational games make learning feel like play. Short activities, positive feedback and safe design are essential for children.
+Ideas:
+- Number Forest: Count animals and solve sums to help forest friends.
+- Letter Train: Build words by loading letters onto a train.
+- Tiny Scientist: Simple experiments with colours, water and magnets.
+- World Explorer: Learn countries, flags and animals on a globe.
+- Shape Builder: Build houses from geometric shapes.
+- Clock Adventure: Learn to read the clock through daily routines.
+Key features: Age-appropriate content; No ads or kid-safe ads; Parent area and progress reports; Voice-over and audio instructions; Offline use
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Physics puzzle games
+URL: https://ovacorporation.com/ideas/physics-puzzle-games.html
+Physics puzzles let players experiment. Every level is a small sandbox where creativity and physics combine.
+Ideas:
+- Bridge Builder: Build bridges that carry vehicles across gaps.
+- Domino Chain: Place dominoes to trigger a chain reaction.
+- Water Flow: Guide water to plants using pipes and walls.
+- Balloon Lift: Attach balloons to lift objects to the goal.
+- Marble Run: Build tracks for marbles to reach the cup.
+- Catapult Castle: Launch objects to knock down towers.
+Key features: Reliable physics simulation; Creative multiple solutions; Level editor and sharing; Star ratings per level; Replays of solutions
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Merge games
+URL: https://ovacorporation.com/ideas/merge-games.html
+Merge games combine simple matching with long-term progression. Players love discovering what each merge creates.
+Ideas:
+- Merge Mansion Garden: Merge tools and plants to restore a garden.
+- Dragon Eggs: Merge eggs to hatch rarer dragons.
+- Food Truck Merge: Merge ingredients to serve customers.
+- Space Merge: Merge parts to build rockets.
+- Toy Workshop: Merge toy parts to fill Santa’s orders.
+- Merge Kingdom: Merge buildings to grow a kingdom.
+Key features: Merge board with item chains; Orders and goals; Energy or move systems; Decoration meta-game; Events and collections
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Survival games
+URL: https://ovacorporation.com/ideas/survival-games.html
+Survival games challenge players to manage resources and stay alive. Crafting and exploration give them depth and freedom.
+Ideas:
+- Raft Island: Survive on a raft and expand it with ocean debris.
+- Arctic Base: Keep a polar research base running through the winter.
+- Tiny Survivors: Shrunken people survive in a backyard.
+- Desert Caravan: Lead a caravan across a desert.
+- Space Wreck: Survive on a damaged spaceship.
+- Forest Camp: A cosy survival game about camping.
+Key features: Hunger, health and resources; Crafting and building; Day-night cycle; Exploration and events; Save and difficulty options
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Sandbox games
+URL: https://ovacorporation.com/ideas/sandbox-games.html
+Sandbox games give players tools and freedom. Creativity becomes the content, and players share what they build.
+Ideas:
+- Voxel Village: Build anything with blocks in a peaceful world.
+- Physics Playground: Combine objects and watch what happens.
+- Pixel Painter World: Paint a world pixel by pixel and explore it.
+- Toy Box: Build scenes with toys and record stories.
+- Planet Shaper: Shape terrain and climate on a small planet.
+- Machine Maker: Build machines with gears and motors.
+Key features: Building and editing tools; Save and share creations; Physics or simulation; Creative and challenge modes; Moderation for shared content
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Party multiplayer games
+URL: https://ovacorporation.com/ideas/party-multiplayer-games.html
+Party games are made for laughter with friends. Short rounds, simple rules and silly moments are what matter most.
+Ideas:
+- Phone Pass Party: Mini-games played by passing one phone around.
+- Draw & Guess: Draw prompts while friends guess.
+- Bluff Master: Answer funny questions and spot the bluffer.
+- Reaction Race: Who taps first when the screen changes?
+- Team Charades: Act out words with a timer.
+- Couch Kart: Local split-screen racing on a tablet.
+Key features: Quick round-based games; Local and online play; Room codes to join; Family-friendly content; Scoreboards and awards
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Battle arena games
+URL: https://ovacorporation.com/ideas/battle-arena-games.html
+Small battle arenas bring competitive action into short matches. Fair matchmaking and readable action are key.
+Ideas:
+- Snowball Royale: Last kid standing in a snowball fight.
+- Bumper Arena: Bumper cars push each other off platforms.
+- Wizard Duel Arena: Spell battles in small arenas.
+- Paintball Islands: Team paintball with island maps.
+- Robot Brawl: Robots fight in a shrinking arena.
+- Balloon Battle: Pop others’ balloons while protecting yours.
+Key features: Fast matchmaking; Short matches; Fair, skill-based gameplay; Cosmetic unlocks; Server-backed multiplayer
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Fishing games
+URL: https://ovacorporation.com/ideas/fishing-games.html
+Fishing games are relaxing and rewarding. Collecting rare fish and upgrading gear keeps players engaged.
+Ideas:
+- Lake Life: Fish in different lakes and decorate a cabin.
+- Deep Sea Explorer: Fish deeper and discover strange creatures.
+- Ice Fishing: Drill holes on frozen lakes in winter.
+- Fishing Village: Grow a fishing village with your catches.
+- Aquarium Collector: Catch fish and build an aquarium.
+- Fish Tournament: Compete in timed fishing tournaments.
+Key features: Fishing mechanics with tension; Fish collection book; Gear upgrades; Locations and weather; Tournaments
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Cooking games
+URL: https://ovacorporation.com/ideas/cooking-games.html
+Cooking games combine time management with tasty visuals. Players love serving customers and unlocking new recipes.
+Ideas:
+- Street Food World: Cook street food from different countries.
+- Bakery Story: Bake cakes and decorate them for orders.
+- Ramen Rush: Serve ramen fast during lunch rush.
+- Grandma’s Kitchen: Learn real family recipes step by step.
+- Food Truck Tour: Drive a food truck to different cities.
+- Restaurant Chain: Expand from one kitchen to many.
+Key features: Time management gameplay; Recipes and ingredients; Upgrades for kitchen; Customer satisfaction; Levels and events
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Pet care games
+URL: https://ovacorporation.com/ideas/pet-care-games.html
+Pet games let players care for a virtual friend. Daily routines, customisation and cute animations build strong attachment.
+Ideas:
+- Puppy Days: Raise a puppy from small to grown-up.
+- Cat Café: Run a café where cats live.
+- Dragon Pet: Hatch and raise a baby dragon.
+- Pet Hospital: Treat animals in a vet clinic.
+- Hamster Home: Build tunnels and rooms for hamsters.
+- Virtual Aquarium: Care for fish and decorate tanks.
+Key features: Care routines and needs; Customisation and outfits; Mini-games; Daily rewards; Notifications for care
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Escape room games
+URL: https://ovacorporation.com/ideas/escape-room-games.html
+Escape rooms are puzzle collections inside one atmosphere. Clever logic and satisfying “aha” moments drive them.
+Ideas:
+- Locked Library: Escape a library using books and codes.
+- Submarine Escape: Get out of a sinking submarine.
+- Time Machine Room: Puzzles across different eras.
+- Magician’s Study: Escape a magician’s secret room.
+- Space Pod: Escape a space pod before oxygen runs out.
+- Detective Office: Find the hidden exit in a detective’s office.
+Key features: Room-based puzzles; Inventory and combining items; Hint system; Timers or relaxed mode; Multiple chapters
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Hidden object games
+URL: https://ovacorporation.com/ideas/hidden-object-games.html
+Hidden object games are calm, detailed and story-driven. Beautiful scenes and fair puzzles make them very popular.
+Ideas:
+- Mystery Manor: Find objects to uncover a family mystery.
+- Travel Snapshots: Hidden objects in famous cities.
+- Antique Shop: Restore an antique shop item by item.
+- Seasons Garden: A garden that changes with seasons.
+- Lost Toys: Find toys in a messy kids’ room.
+- Ocean Wreck: Explore shipwrecks for treasures.
+Key features: Detailed illustrated scenes; Zoom and hint tools; Story chapters; Mini-puzzles; Collections
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Logic puzzle games (sudoku & more)
+URL: https://ovacorporation.com/ideas/logic-puzzle-games.html
+Logic puzzles like sudoku, nonograms and kakuro are timeless. Clean design and endless puzzles make them daily habits.
+Ideas:
+- Sudoku Daily: Daily sudoku with themes and streaks.
+- Picture Logic: Nonograms that reveal pixel art.
+- Number Bridges: Connect islands with bridges by numbers.
+- Killer Sudoku: Sudoku with sum cages.
+- Logic Grid Mysteries: Classic logic grid puzzles with stories.
+- Kakuro Garden: Kakuro puzzles that grow plants.
+Key features: Puzzle generator and solver; Difficulty levels; Notes and auto-check; Daily puzzles; Statistics
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Arcade games
+URL: https://ovacorporation.com/ideas/arcade-games.html
+Arcade games are short, intense and endlessly replayable. A single clever mechanic, high scores and instant restarts are all they need.
+Ideas:
+- Neon Snake: A modern snake game where the arena changes shape every level.
+- Brick Breaker Garden: Break bricks to free trapped flowers.
+- Space Dodge: Dodge meteors with tiny tilts of the phone.
+- Coin Pusher Castle: A coin pusher game with castle upgrades.
+- Whack-a-Mole Farm: Protect a farm from cheeky moles.
+- Retro Pinball: Pinball tables inspired by classic arcades.
+Key features: Instant restart and short runs; High scores and leaderboards; Retro or neon art styles; Precise touch or tilt controls; Daily challenges
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Fitness tracker apps
+URL: https://ovacorporation.com/ideas/fitness-tracker-apps.html
+Fitness apps help people move more and see their progress. Simple logging, motivating goals and good charts are the core.
+Ideas:
+- Stair Climber: Counts floors climbed and turns them into famous mountains.
+- 10-Minute Home Workouts: Short guided workouts with no equipment.
+- Walk With Friends: Shared step goals for small groups.
+- Senior Fit: Gentle exercises with large buttons and voice guidance.
+- Run Club Local: Local running groups with routes and meetups.
+- Posture Coach: Reminders and exercises for desk workers.
+Key features: Activity logging and charts; Goals, streaks and badges; Wearable and health-data sync; Guided workouts with video; Reminders and notifications
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Habit tracker apps
+URL: https://ovacorporation.com/ideas/habit-tracker-apps.html
+Habit trackers turn small daily actions into lasting change. Clear streaks, gentle reminders and privacy matter most.
+Ideas:
+- Tiny Steps: Track one tiny habit at a time.
+- Habit Garden: Each habit grows a plant.
+- Family Habits: Shared habits for parents and kids.
+- Study Streak: Daily study tracker for students.
+- Water & Sleep: Simple tracker for two health basics.
+- Quit Counter: Track days without a bad habit and money saved.
+Key features: Daily check-ins; Streaks and statistics; Widgets; Reminders; Local or cloud backup
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Budget & expense apps
+URL: https://ovacorporation.com/ideas/budget-expense-apps.html
+Budget apps help people understand where their money goes. Fast entry and clear categories make them useful every day.
+Ideas:
+- Pocket Budget: Simple monthly budget with envelopes.
+- Shared Expenses: Split bills between friends or roommates.
+- Student Money: Budgeting for students with small incomes.
+- Freelancer Ledger: Income, expenses and tax estimates for freelancers.
+- Travel Spend: Track spending in multiple currencies on trips.
+- Kids Allowance: Teach kids saving with a virtual piggy bank.
+Key features: Quick expense entry; Categories and budgets; Charts and reports; Multi-currency support; Export to CSV
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### To-do & productivity apps
+URL: https://ovacorporation.com/ideas/todo-productivity-apps.html
+Productivity apps help people plan their day and finish what matters. Speed and simplicity beat long feature lists.
+Ideas:
+- Focus Timer: Pomodoro timer with task lists.
+- Team Tasks Lite: Simple task board for small teams.
+- Morning Planner: Plan your day in two minutes each morning.
+- Shopping Lists: Shared shopping lists that sync instantly.
+- Project Checklists: Reusable checklists for repeated work.
+- Weekly Review: Guided weekly review of goals and tasks.
+Key features: Fast task capture; Lists, tags and due dates; Sync across devices; Reminders; Sharing and collaboration
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Notes & journaling apps
+URL: https://ovacorporation.com/ideas/notes-apps.html
+Notes and journaling apps capture thoughts before they are lost. Speed, search and privacy are what users value.
+Ideas:
+- Daily Journal: One question per day to answer.
+- Voice Notes: Record and transcribe quick ideas.
+- Recipe Notes: Notes designed for recipes and shopping.
+- Gratitude Log: Three good things each day.
+- Study Notes: Notes with flashcards built in.
+- Dream Diary: Record dreams right after waking.
+Key features: Quick capture; Search and tags; Rich text and images; Lock with PIN or biometrics; Backup and export
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Language learning apps
+URL: https://ovacorporation.com/ideas/language-learning-apps.html
+Language apps make daily practice fun. Short lessons, speaking practice and real-life phrases keep learners going.
+Ideas:
+- Travel Phrases: Essential phrases for a trip, with audio.
+- Word of the Day: One new word with examples daily.
+- Chat Practice: Practice conversations on everyday topics.
+- Kids Languages: Songs and games for young learners.
+- Grammar Bites: One small grammar rule per lesson.
+- Local Dialects: Learn regional expressions and slang.
+Key features: Bite-size lessons; Audio and pronunciation; Spaced repetition; Progress tracking; Offline lessons
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Flashcard apps
+URL: https://ovacorporation.com/ideas/flashcard-apps.html
+Flashcard apps use spaced repetition to help people remember. They are ideal for exams, languages and professional learning.
+Ideas:
+- Exam Cards: Flashcards for school exams.
+- Medical Terms: Flashcards for medical students.
+- Driving Test: Questions for the driving theory test.
+- History Dates: Learn dates with timelines.
+- Code Snippets: Programming concepts as cards.
+- Shared Decks: Classmates share and rate decks.
+Key features: Spaced repetition algorithm; Create and import decks; Images and audio on cards; Statistics; Sync and sharing
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Meditation & wellbeing apps
+URL: https://ovacorporation.com/ideas/meditation-apps.html
+Wellbeing apps help people slow down, breathe and sleep better. Calm design and quality audio are essential.
+Ideas:
+- Breathe 60: One-minute breathing exercises.
+- Sleep Sounds: Mix rain, waves and fan sounds.
+- Calm for Kids: Short meditations for children.
+- Work Break: Mini relaxation breaks for the workday.
+- Mood Diary: Track mood and see patterns.
+- Nature Walks: Guided mindful walks.
+Key features: Guided audio sessions; Timers and sounds; Mood tracking; Offline downloads; Reminders
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Recipe & meal planner apps
+URL: https://ovacorporation.com/ideas/recipe-meal-planner-apps.html
+Recipe apps help people decide what to cook and shop smarter. Meal plans and shopping lists save time every week.
+Ideas:
+- Fridge Chef: Suggests recipes from ingredients you have.
+- Weekly Meal Plan: Plan a week of meals and get a shopping list.
+- Family Cookbook: Save and share family recipes.
+- Budget Meals: Cheap, healthy meals for students.
+- Diet Planner: Meals for special diets.
+- Kids Lunchbox: Ideas for school lunches.
+Key features: Recipe search and filters; Meal planning calendar; Automatic shopping list; Step-by-step cooking mode; Nutrition info
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Food delivery apps
+URL: https://ovacorporation.com/ideas/food-delivery-apps.html
+Food delivery apps connect restaurants, couriers and customers. Clear menus, live tracking and smooth payments are essential.
+Ideas:
+- Local Bites: Delivery from small local restaurants only.
+- Office Lunch: Group lunch orders for offices.
+- Healthy Box: Healthy meal boxes delivered daily.
+- Village Delivery: Delivery for small towns.
+- Home Cooks: Home-cooked meals from neighbours.
+- Bakery Morning: Fresh bread delivered in the morning.
+Key features: Menus and ordering; Payments; Live order tracking; Courier app and dispatch; Restaurant dashboard
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Booking & appointment apps
+URL: https://ovacorporation.com/ideas/booking-appointment-apps.html
+Booking apps let customers reserve a time in seconds. They reduce phone calls and no-shows for small businesses.
+Ideas:
+- Barber Booking: Book a barber with favourite stylist.
+- Clinic Appointments: Book doctors and receive reminders.
+- Tutor Booking: Book lessons with private tutors.
+- Car Service Booking: Book car repairs and check status.
+- Beauty Salon: Book services and pay deposits.
+- Court Booking: Reserve tennis or football courts.
+Key features: Calendar availability; Reminders and confirmations; Payments or deposits; Staff and service management; Admin dashboard
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Ride & taxi apps
+URL: https://ovacorporation.com/ideas/ride-taxi-apps.html
+Ride apps match passengers with drivers in real time. Maps, pricing and safety features are at the heart of the product.
+Ideas:
+- Local Taxi: App for a local taxi company.
+- School Ride: Safe rides for children with parent tracking.
+- Airport Transfer: Pre-booked airport transfers.
+- Bike Taxi: Motorbike taxis for busy cities.
+- Carpool Work: Share rides to work with colleagues.
+- Accessible Rides: Rides for wheelchair users.
+Key features: Maps and live location; Matching and dispatch; Pricing and payments; Driver app; Ratings and safety
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Marketplace apps
+URL: https://ovacorporation.com/ideas/marketplace-apps.html
+Marketplaces connect buyers and sellers. Trust, search and simple listing creation decide their success.
+Ideas:
+- Local Swap: Swap items with neighbours.
+- Handmade Market: Marketplace for handmade products.
+- Student Books: Buy and sell used textbooks.
+- Farm Direct: Buy directly from local farmers.
+- Kids Clothes: Resell children’s clothes.
+- Services Market: Find local service providers.
+Key features: Listings with photos; Search and filters; Messaging; Payments and reviews; Moderation tools
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Social & community apps
+URL: https://ovacorporation.com/ideas/social-community-apps.html
+Community apps bring people with shared interests together. Good moderation and meaningful features keep communities healthy.
+Ideas:
+- Neighbourhood App: News and help between neighbours.
+- Hobby Clubs: Groups for hobbies with events.
+- Parents Network: Local parents share tips and meetups.
+- Book Club: Read and discuss books together.
+- Alumni Network: Connect graduates of a school.
+- Local Volunteers: Find volunteering opportunities.
+Key features: Profiles and groups; Posts and comments; Events; Notifications; Moderation and reporting
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Chat & messaging apps
+URL: https://ovacorporation.com/ideas/chat-messaging-apps.html
+Messaging apps need speed, reliability and privacy. Niche chat apps can serve teams, schools or communities better than general ones.
+Ideas:
+- Team Chat Lite: Simple chat for small companies.
+- Class Chat: Teacher-parent communication.
+- Family Chat: Private chat with shared calendar.
+- Event Chat: Temporary chat rooms for events.
+- Support Chat: Customer support chat for shops.
+- Walkie Talkie: Push-to-talk voice messages.
+Key features: Real-time messaging; Groups and channels; Media sharing; Push notifications; Encryption and privacy
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Event & ticket apps
+URL: https://ovacorporation.com/ideas/event-ticket-apps.html
+Event apps sell tickets, guide guests and keep everyone informed. QR codes and schedules are their backbone.
+Ideas:
+- Festival Guide: Schedule, map and alerts for festivals.
+- Local Events: Discover events in your city.
+- Conference App: Agenda, speakers and networking.
+- QR Tickets: Sell and scan tickets with QR codes.
+- Wedding App: Guest info, photos and RSVP.
+- Sports Club Events: Matches and tickets for local clubs.
+Key features: Ticket sales and QR codes; Schedules and maps; Push notifications; Check-in scanner; Organizer dashboard
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Travel planner apps
+URL: https://ovacorporation.com/ideas/travel-planner-apps.html
+Travel apps help people plan, organize and enjoy trips. Offline access and clear itineraries are essential.
+Ideas:
+- Trip Planner: Plan day-by-day itineraries.
+- City Walks: Self-guided walking tours with audio.
+- Packing List: Smart packing lists by destination.
+- Group Trip: Plan trips with friends and split costs.
+- Hidden Gems: Local tips from residents.
+- Road Trip: Plan stops and fuel on road trips.
+Key features: Itinerary builder; Maps and offline access; Bookings storage; Sharing with travel companions; Local recommendations
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Weather apps
+URL: https://ovacorporation.com/ideas/weather-apps.html
+Weather apps are opened daily. A clear design, useful alerts and niche features can make one stand out.
+Ideas:
+- Farmer Weather: Weather for farmers with soil data.
+- Surf Forecast: Waves and wind for surfers.
+- Kids Weather: What to wear today, for kids.
+- Allergy Weather: Pollen and air quality alerts.
+- Hiking Weather: Mountain weather and safety.
+- Minimal Weather: Just the essentials in one screen.
+Key features: Forecast data from APIs; Location-based alerts; Widgets; Maps and radar; Units and languages
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### News & reader apps
+URL: https://ovacorporation.com/ideas/news-reader-apps.html
+Reader apps help people follow what matters to them. Curation and a clean reading experience are key.
+Ideas:
+- Local News: News from one city.
+- Industry Digest: Daily news for one industry.
+- Kids News: News explained for children.
+- Slow News: One deep article per day.
+- RSS Reader: Follow any website with RSS.
+- School Newsletter: A school’s news app.
+Key features: Feeds and categories; Offline reading; Notifications; Bookmarks; Text size and dark mode
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Podcast & audio apps
+URL: https://ovacorporation.com/ideas/podcast-audio-apps.html
+Audio apps let people learn and relax while doing other things. Good playback and downloads are essential.
+Ideas:
+- Local Radio: App for a local radio station.
+- Audio Guides: Museum audio guides.
+- Bedtime Stories: Audio stories for kids.
+- Church Sermons: Weekly sermons and podcasts.
+- Language Podcasts: Podcasts with transcripts for learners.
+- Company Podcast: Internal podcast for employees.
+Key features: Streaming and downloads; Background playback; Speed control; Playlists; Notifications for new episodes
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Photo editor apps
+URL: https://ovacorporation.com/ideas/photo-editor-apps.html
+Photo apps help people make memories look great. Fast filters, smart tools and easy sharing are what users want.
+Ideas:
+- Product Photos: Clean product photos for online shops.
+- ID Photo Maker: Passport photos at correct sizes.
+- Collage Maker: Simple collages with templates.
+- Old Photo Restorer: Fix scratches on old photos.
+- Stickers Maker: Turn photos into stickers.
+- Pet Portraits: Fun frames for pet photos.
+Key features: Filters and adjustments; Templates; Export in high quality; Sharing to social media; Fast performance
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Video editor apps
+URL: https://ovacorporation.com/ideas/video-editor-apps.html
+Video editing on phones is now everyday. Templates and simple tools let anyone create good content.
+Ideas:
+- Shorts Maker: Quick vertical videos with templates.
+- Subtitle Studio: Automatic subtitles for videos.
+- Family Memories: Turn photos into memory videos.
+- Tutorial Recorder: Record and edit how-to videos.
+- Slideshow Pro: Slideshows with music.
+- Business Promo: Promo videos for small businesses.
+Key features: Timeline editing; Templates and transitions; Music and text; Export settings; Performance on mid-range phones
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### QR & scanner apps
+URL: https://ovacorporation.com/ideas/qr-scanner-apps.html
+Scanner apps turn the camera into a tool. Speed, accuracy and useful actions after scanning make them valuable.
+Ideas:
+- Document Scanner: Scan documents to PDF.
+- Inventory Scanner: Scan barcodes to count stock.
+- Receipt Scanner: Scan receipts for expenses.
+- QR Menu: Restaurant QR menus.
+- Business Card Scanner: Save contacts from cards.
+- Attendance QR: Check-in with QR codes.
+Key features: Fast camera scanning; OCR text recognition; Export and sharing; History; Offline mode
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Parking apps
+URL: https://ovacorporation.com/ideas/parking-apps.html
+Parking apps save time and stress in cities. Finding, paying and remembering a spot are the core features.
+Ideas:
+- City Parking Pay: Pay for street parking.
+- Find My Car: Remember where you parked.
+- Private Spots: Rent private parking spots.
+- Office Parking: Share company parking spaces.
+- Event Parking: Pre-book parking for events.
+- EV Charging Spots: Find chargers and parking.
+Key features: Maps of spots; Payments and timers; Reminders before expiry; Booking; Admin tools
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Real estate apps
+URL: https://ovacorporation.com/ideas/real-estate-apps.html
+Real estate apps help people find homes and agents manage listings. Good search and photos are essential.
+Ideas:
+- Agency App: App for a real estate agency.
+- Rent Finder: Find rentals with filters.
+- Property Manager: Manage tenants and rents.
+- Room Share: Find roommates.
+- Virtual Tours: 360° property tours.
+- Mortgage Calculator: Calculate loans and payments.
+Key features: Listings and filters; Maps; Photos and tours; Contact agent; Saved searches and alerts
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Job board apps
+URL: https://ovacorporation.com/ideas/job-board-apps.html
+Job apps connect candidates and employers. Matching and fast applications decide their usefulness.
+Ideas:
+- Local Jobs: Jobs in one city or region.
+- Student Jobs: Part-time jobs for students.
+- Shift Finder: Pick up shifts in hospitality.
+- Freelance Board: Small freelance projects.
+- Company Careers: Careers app for one company.
+- Volunteer Jobs: Volunteering opportunities.
+Key features: Job listings and search; Profiles and CVs; One-tap apply; Employer dashboard; Notifications
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### E-learning & course apps
+URL: https://ovacorporation.com/ideas/e-learning-course-apps.html
+Course apps let experts teach and learners study anywhere. Video, quizzes and progress tracking form the core.
+Ideas:
+- Course Platform: Sell video courses.
+- Company Training: Internal training for employees.
+- Exam Prep: Practice tests for exams.
+- Music Lessons: Video lessons for instruments.
+- Coding School: Learn programming with exercises.
+- Driving School App: Lessons and test prep for driving schools.
+Key features: Video lessons; Quizzes and certificates; Progress tracking; Payments or subscriptions; Admin and content tools
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Kids education apps
+URL: https://ovacorporation.com/ideas/kids-education-apps.html
+Apps for kids must be safe, simple and joyful. Learning through play works best.
+Ideas:
+- Alphabet Fun: Letters with songs and tracing.
+- Math Monsters: Practice sums with friendly monsters.
+- Story Time: Interactive storybooks.
+- Coding for Kids: Learn logic with blocks.
+- Science Lab Kids: Simple experiments.
+- Draw & Learn: Drawing lessons for kids.
+Key features: Kid-safe design; Parental controls; Audio instructions; Progress for parents; Offline mode
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Healthcare & telemedicine apps
+URL: https://ovacorporation.com/ideas/healthcare-apps.html
+Health apps support patients and clinics. Privacy, reliability and accessibility are essential.
+Ideas:
+- Clinic App: Appointments and results for a clinic.
+- Video Consult: Video calls with doctors.
+- Symptom Diary: Track symptoms for doctor visits.
+- Pregnancy Tracker: Week-by-week guidance.
+- Physio Exercises: Exercises from physiotherapists.
+- Blood Pressure Log: Log and share readings.
+Key features: Secure accounts; Appointments; Video or chat; Health data tracking; Privacy and compliance
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Medication reminder apps
+URL: https://ovacorporation.com/ideas/medication-reminder-apps.html
+Reminder apps help people take medicine on time. Reliability and simple design are essential, especially for seniors.
+Ideas:
+- Pill Reminder: Simple reminders with large buttons.
+- Family Care: Caregivers see if medicine was taken.
+- Refill Alerts: Reminders when supplies run low.
+- Pet Meds: Medication reminders for pets.
+- Vitamin Tracker: Track daily supplements.
+- Clinic Plan: Medication plans from doctors.
+Key features: Reliable notifications; Schedules and doses; History log; Caregiver sharing; Accessibility
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Loyalty & rewards apps
+URL: https://ovacorporation.com/ideas/loyalty-rewards-apps.html
+Loyalty apps bring customers back. Digital stamps, points and offers are simple but powerful.
+Ideas:
+- Coffee Stamps: Digital stamp card for cafés.
+- Shop Points: Points for a local shop.
+- Gym Rewards: Rewards for gym visits.
+- City Card: Discounts across a city’s shops.
+- Referral Rewards: Rewards for inviting friends.
+- Restaurant Club: VIP club for a restaurant.
+Key features: QR or code check-in; Points and rewards; Offers and push messages; Business dashboard; Analytics
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Restaurant ordering apps
+URL: https://ovacorporation.com/ideas/restaurant-ordering-apps.html
+Restaurant apps let guests order and pay easily. They speed up service and increase orders.
+Ideas:
+- Table Ordering: Order from the table by QR code.
+- Pickup Orders: Order ahead and pick up.
+- Pizza App: Ordering app for a pizzeria.
+- Café Pre-order: Skip the queue at cafés.
+- Kitchen Display: Orders shown in the kitchen.
+- Catering Orders: Order food for events.
+Key features: Menu and ordering; Payments; Order status; Kitchen dashboard; Loyalty integration
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Gym & class booking apps
+URL: https://ovacorporation.com/ideas/gym-class-booking-apps.html
+Gym apps manage memberships and classes. Booking, check-in and progress keep members engaged.
+Ideas:
+- Gym Member App: Memberships and check-in.
+- Yoga Studio: Book classes and buy passes.
+- Personal Trainer: Plans and messaging with clients.
+- Dance School: Classes and schedules.
+- Swimming Pool: Lane booking and lessons.
+- Martial Arts Club: Belts, classes and events.
+Key features: Class schedule and booking; Memberships and passes; QR check-in; Payments; Notifications
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Car rental apps
+URL: https://ovacorporation.com/ideas/car-rental-apps.html
+Rental apps make renting quick and transparent. Availability, booking and digital contracts are the core.
+Ideas:
+- Local Rental: App for a car rental company.
+- Peer Car Share: Rent cars from neighbours.
+- Van Rental: Vans for moving.
+- Scooter Rental: Electric scooters in cities.
+- Bike Rental: Bike rental for tourists.
+- Camper Rental: Camper vans for holidays.
+Key features: Availability calendar; Booking and payments; Digital contract and photos; Pickup locations; Admin panel
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Pet service apps
+URL: https://ovacorporation.com/ideas/pet-service-apps.html
+Pet service apps connect owners with walkers, groomers and vets. Trust and scheduling are key.
+Ideas:
+- Dog Walkers: Book trusted dog walkers.
+- Pet Grooming: Book grooming appointments.
+- Pet Sitting: Find pet sitters for holidays.
+- Lost Pets: Report and find lost pets.
+- Vet Clinic App: Appointments and records.
+- Pet Food Subscription: Food delivered regularly.
+Key features: Profiles and reviews; Booking; Messaging; Payments; Notifications
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Business websites
+URL: https://ovacorporation.com/ideas/business-websites.html
+A business website is the digital front door of a company. It should load fast, explain clearly and turn visitors into customers.
+Ideas:
+- One-Page Business Site: All key info on one fast page.
+- Multilingual Company Site: Automatic translation for international clients.
+- Local Shop Website: Hours, map and offers for a local shop.
+- Service Business Site: Services, prices and booking.
+- Construction Company Site: Projects gallery and quote form.
+- Law Office Site: Practice areas and consultation requests.
+Key features: Fast, responsive design; Contact and quote forms; SEO basics; Multi-language; Easy updates
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Portfolio websites
+URL: https://ovacorporation.com/ideas/portfolio-websites.html
+A portfolio shows your work better than any CV. Visual design and clarity are everything.
+Ideas:
+- Artist Portfolio: Gallery with large images.
+- Photographer Site: Albums and booking.
+- Developer Portfolio: Projects and GitHub links.
+- Architect Portfolio: Projects with plans and photos.
+- Musician Page: Music, videos and concerts.
+- Writer Site: Books and blog.
+Key features: Galleries; Project pages; Contact form; Fast images; SEO and social previews
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### E-commerce stores
+URL: https://ovacorporation.com/ideas/e-commerce-stores.html
+Online stores sell 24/7. Good product pages, smooth checkout and trust signals drive sales.
+Ideas:
+- Handmade Shop: Store for handmade products.
+- Local Bakery Shop: Order cakes online.
+- Digital Products: Sell e-books, templates or music.
+- Subscription Box: Monthly boxes.
+- B2B Catalogue: Wholesale ordering.
+- Print on Demand: Custom printed products.
+Key features: Product catalogue; Cart and checkout; Payments; Order management; Shipping and taxes
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Landing pages
+URL: https://ovacorporation.com/ideas/landing-pages.html
+Landing pages focus on one goal: a sign-up, a sale or a download. Clear message and fast loading matter most.
+Ideas:
+- App Launch Page: Promote a new app with store buttons.
+- Event Landing: Registration for an event.
+- Waitlist Page: Collect emails before launch.
+- Product Promo: One product with clear benefits.
+- Course Sales Page: Sell an online course.
+- Game Trailer Page: Trailer and wishlist for a game.
+Key features: Strong headline and CTA; Forms; Fast loading; Analytics; A/B testing
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Blogs & CMS websites
+URL: https://ovacorporation.com/ideas/blog-cms-websites.html
+Blogs build audience and search traffic over time. Easy publishing and good structure are key.
+Ideas:
+- Company Blog: News and articles for a company.
+- Recipe Blog: Recipes with structured data.
+- Travel Blog: Stories with maps.
+- Tech Blog: Tutorials and code.
+- School Blog: News from a school.
+- Multi-author Magazine: Online magazine.
+Key features: Content management; Categories and tags; SEO; Comments or newsletter; Fast pages
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### SaaS dashboards
+URL: https://ovacorporation.com/ideas/saas-dashboards.html
+SaaS products solve one problem very well for many customers. Dashboards make data and actions easy.
+Ideas:
+- Invoice SaaS: Create and send invoices.
+- Social Scheduler: Schedule posts.
+- Booking SaaS: Booking for many businesses.
+- Inventory SaaS: Track stock for shops.
+- HR Lite: Holidays and staff info.
+- Feedback Collector: Collect customer feedback.
+Key features: User accounts and teams; Subscriptions and billing; Dashboards; APIs; Security
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Admin panels
+URL: https://ovacorporation.com/ideas/admin-panels.html
+Admin panels let teams manage data behind apps and websites. Clarity and permissions are essential.
+Ideas:
+- Game Admin: Manage players, scores and events.
+- Shop Admin: Products, orders and customers.
+- Content Admin: Edit app content.
+- Support Admin: Handle tickets.
+- School Admin: Students and classes.
+- Fleet Admin: Vehicles and drivers.
+Key features: Data tables and filters; Roles and permissions; Audit logs; Exports; Secure login
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### REST APIs
+URL: https://ovacorporation.com/ideas/rest-apis.html
+APIs connect apps, websites and services. Clean design, documentation and security make them reliable.
+Ideas:
+- Mobile App API: Backend for a mobile app.
+- Public Data API: Share data with partners.
+- Integration API: Connect two systems.
+- Webhook Service: Send events to other apps.
+- Auth API: Login for multiple apps.
+- Payments API: Payment flows.
+Key features: REST endpoints; Authentication; Documentation; Rate limiting; Monitoring
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Leaderboard backends
+URL: https://ovacorporation.com/ideas/leaderboard-backends.html
+Leaderboards add competition to games. They need speed, fairness and protection against cheating.
+Ideas:
+- Global Leaderboard: Top scores worldwide.
+- Friends Leaderboard: Scores among friends.
+- Weekly Tournaments: Weekly resets and rewards.
+- Country Rankings: Leaderboards by country.
+- Clan Rankings: Team leaderboards.
+- Speedrun Boards: Fastest times.
+Key features: Score submission API; Anti-cheat checks; Periodic resets; Friends and groups; Admin tools
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### User accounts & authentication
+URL: https://ovacorporation.com/ideas/user-accounts-auth.html
+Accounts let users save progress and access services everywhere. Security and simplicity must go together.
+Ideas:
+- Guest + Google Login: Start as guest, upgrade later.
+- Email Magic Links: Login without passwords.
+- Family Accounts: Parents manage children.
+- Company SSO: Login with company accounts.
+- Cloud Saves: Save game progress.
+- Account Deletion Flow: Compliant data deletion.
+Key features: Sign-in options; Secure sessions; Password reset; Data deletion; Privacy compliance
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Payment integrations
+URL: https://ovacorporation.com/ideas/payment-integrations.html
+Payments must be smooth and safe. Integrations with stores and payment providers turn products into businesses.
+Ideas:
+- In-App Purchases: Purchases in games and apps.
+- Subscriptions: Monthly plans.
+- Donations: Support creators.
+- Invoices Online: Pay invoices.
+- Marketplace Payouts: Pay sellers.
+- Deposits: Booking deposits.
+Key features: Provider integration; Receipts and validation; Refunds; Webhooks; Security
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Booking systems
+URL: https://ovacorporation.com/ideas/booking-systems.html
+Booking systems manage time and resources. They prevent double bookings and save hours of admin work.
+Ideas:
+- Hotel Booking: Rooms and availability.
+- Clinic Booking: Doctors and slots.
+- Rental Booking: Equipment rentals.
+- Class Booking: Classes and capacity.
+- Table Reservations: Restaurant tables.
+- Meeting Rooms: Office rooms.
+Key features: Availability engine; Calendar sync; Payments; Notifications; Admin panel
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### CRM systems
+URL: https://ovacorporation.com/ideas/crm-systems.html
+A CRM keeps customer relationships organized. Simple, focused CRMs often work better than huge ones.
+Ideas:
+- Small Business CRM: Contacts and deals.
+- Real Estate CRM: Clients and properties.
+- Agency CRM: Projects and clients.
+- Event CRM: Guests and sponsors.
+- Nonprofit CRM: Donors and volunteers.
+- Sales Pipeline: Visual deal pipeline.
+Key features: Contacts and companies; Pipelines; Tasks and reminders; Email integration; Reports
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Inventory systems
+URL: https://ovacorporation.com/ideas/inventory-systems.html
+Inventory systems track stock and prevent losses. Barcode scanning and alerts make them practical.
+Ideas:
+- Shop Inventory: Stock for a shop.
+- Warehouse Manager: Locations and moves.
+- Restaurant Stock: Ingredients and suppliers.
+- Pharmacy Stock: Expiry dates.
+- Equipment Tracker: Tools and assets.
+- Multi-store Inventory: Stock across stores.
+Key features: Products and stock; Barcode scanning; Low-stock alerts; Reports; Multi-location
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Analytics dashboards
+URL: https://ovacorporation.com/ideas/analytics-dashboards.html
+Dashboards turn data into decisions. Clear charts and the right numbers matter more than many charts.
+Ideas:
+- Game Analytics: Retention and sessions.
+- Sales Dashboard: Daily sales.
+- Marketing Dashboard: Campaign results.
+- Operations Dashboard: Orders and delivery.
+- School Dashboard: Grades and attendance.
+- IoT Dashboard: Sensor data.
+Key features: Data collection; Charts and KPIs; Filters and dates; Exports; Access control
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Multiplayer backends
+URL: https://ovacorporation.com/ideas/multiplayer-backends.html
+Multiplayer backends make real-time play possible. Latency, scaling and fairness are the challenges.
+Ideas:
+- Turn-based Server: Async turn-based games.
+- Real-time Rooms: Small real-time matches.
+- Matchmaking: Match by skill.
+- Friends & Invites: Play with friends.
+- Race Ghosts: Share replays.
+- Chat in Games: Safe in-game chat.
+Key features: Rooms and sessions; Matchmaking; State sync; Anti-cheat; Scaling and monitoring
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Push notification services
+URL: https://ovacorporation.com/ideas/push-notification-services.html
+Push notifications bring users back at the right moment. Relevance and timing make the difference.
+Ideas:
+- Daily Reminders: Reminders for habits.
+- Event Alerts: Alerts for events.
+- Order Updates: Order status.
+- Game Events: New event notifications.
+- News Alerts: Breaking news.
+- Segmented Campaigns: Messages for user groups.
+Key features: Push for Android and iOS; Scheduling; Segmentation; Analytics; Opt-in management
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Chatbot integrations
+URL: https://ovacorporation.com/ideas/chatbot-integrations.html
+Chatbots answer questions instantly and around the clock. Clear scope and good fallbacks make them useful.
+Ideas:
+- Support Bot: Answers FAQs.
+- Booking Bot: Books appointments.
+- Shop Assistant: Helps choose products.
+- School Bot: Answers parents’ questions.
+- Internal HR Bot: Answers staff questions.
+- Lead Bot: Collects sales leads.
+Key features: Chat interface; Knowledge base; Handoff to humans; Multi-language; Analytics
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### AI-powered features
+URL: https://ovacorporation.com/ideas/ai-powered-features.html
+AI can add smart features to almost any product: summaries, suggestions, search and more. The best uses solve real problems.
+Ideas:
+- Smart Search: Search that understands meaning.
+- Auto Summaries: Summarize long texts.
+- Recommendations: Suggest products or content.
+- Image Tagging: Tag photos automatically.
+- Writing Assistant: Help write descriptions.
+- Idea Generator: Generate ideas for users.
+Key features: AI model integration; Prompt and safety design; Cost control; Privacy; Feedback loops
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### School management systems
+URL: https://ovacorporation.com/ideas/school-management-systems.html
+School systems connect teachers, parents and students. Grades, attendance and communication in one place.
+Ideas:
+- Grade Book: Grades and reports.
+- Attendance: Daily attendance.
+- Parent Portal: Parents see progress.
+- Homework App: Assign and submit homework.
+- Timetable: Class schedules.
+- School Payments: Fees and trips.
+Key features: Roles for staff, parents, students; Grades and attendance; Messaging; Reports; Data privacy
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Restaurant websites
+URL: https://ovacorporation.com/ideas/restaurant-websites.html
+Restaurant websites must show the menu, location and booking fast. Great photos help too.
+Ideas:
+- Menu Website: Menu with photos.
+- Reservation Site: Online table booking.
+- Takeaway Site: Online orders.
+- Café Site: Café with events.
+- Food Truck Site: Locations calendar.
+- Catering Site: Catering offers.
+Key features: Menu pages; Reservations; Online ordering; Maps and hours; Multi-language
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Real-time chat backends
+URL: https://ovacorporation.com/ideas/real-time-chat-backends.html
+Chat backends deliver messages instantly and reliably. They must scale and protect users.
+Ideas:
+- Support Chat: Customer support chat.
+- In-app Chat: Chat inside apps.
+- Community Chat: Rooms for communities.
+- Game Chat: Chat in games.
+- Live Event Chat: Chat during streams.
+- Team Chat: Workplace chat.
+Key features: WebSockets; Message storage; Moderation; Notifications; Scaling
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Documentation websites
+URL: https://ovacorporation.com/ideas/documentation-websites.html
+Documentation sites help users help themselves. Good search and structure reduce support costs.
+Ideas:
+- Product Docs: Docs for a product.
+- API Docs: API reference.
+- Help Center: FAQ and guides.
+- Internal Wiki: Company knowledge base.
+- Game Wiki: Wiki for a game.
+- Onboarding Guides: Guides for new users.
+Key features: Search; Navigation and versions; Code samples; Multi-language; Fast pages
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Membership websites
+URL: https://ovacorporation.com/ideas/membership-websites.html
+Membership sites offer content or community to paying members. Access control and payments are central.
+Ideas:
+- Online Club: Members-only content.
+- Course Membership: Monthly access to courses.
+- Fan Club: Exclusive fan content.
+- Professional Network: Members directory.
+- Gym Online: Online workouts.
+- Recipe Club: Premium recipes.
+Key features: Member accounts; Subscriptions; Access control; Content management; Community features
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
+
+### Online forms & surveys
+URL: https://ovacorporation.com/ideas/online-forms-surveys.html
+Forms and surveys collect information quickly. Good design increases completion and data quality.
+Ideas:
+- Customer Survey: Feedback after purchase.
+- Event Registration: Sign-up forms.
+- Job Application Form: Applications with CV upload.
+- School Forms: Permission forms.
+- Quote Request: Request a quote.
+- Booking Form: Simple booking requests.
+Key features: Form builder; Validation; Email notifications; Data export; Privacy compliance
+Built with: Godot Engine (2D and 3D), GDScript, Blender for 3D models and pre-rendered sprites, Android and iOS builds, AdMob, Google Play Games Services for sign-in, cloud saves and leaderboards.
