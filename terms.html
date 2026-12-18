@@ -2,29 +2,29 @@
 <html lang="en">
 <head>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
+<meta name="site-version" content="202612182113">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terms of Use – Ova Corporation</title>
+<link rel="canonical" href="https://ovacorporation.com/terms.html">
 <meta name="description" content="Terms of Use for the Hopaboo games by Ova Corporation.">
 <meta name="theme-color" content="#171717">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap">
-<link rel="stylesheet" href="styles.css?v=20261218c">
+<link rel="stylesheet" href="/styles.css?v=202612182113">
 </head>
 <body>
 <nav class="nav">
-  <a class="brand" href="./" aria-label="Ova Corporation home">
+  <a class="brand notranslate" href="/" aria-label="Ova Corporation home">
     <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
       <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
       <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
       <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
       <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
   </a>
-  <div class="links"><a href="./#services">Services</a><a href="./#work">Work</a><a href="privacy.html">Privacy</a><a class="navcta" href="contact.html">Contact</a></div>
+  <div class="links"><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/#process">Process</a><a class="navcta" href="/contact.html">Contact</a><span class="lang-slot"></span></div>
 </nav>
 
 <header class="doc-head">
@@ -74,7 +74,7 @@
   <p>The game shows optional ads, for example to continue a run or to get a bonus. Ads are provided by third parties such as Google AdMob, and we are not responsible for the content of third‑party ads.</p>
 
   <h2>Privacy</h2>
-  <p>How we handle information is explained in our <a href="privacy.html">Privacy Policy</a>.</p>
+  <p>How we handle information is explained in our <a href="/privacy.html">Privacy Policy</a>.</p>
 
   <h2>Updates and availability</h2>
   <p>We may update, change or stop offering the game or some of its features, including online features. Some updates may be required to keep playing online.</p>
@@ -92,31 +92,14 @@
   <p>We may update these terms when the games change. The dates at the top show the latest version. If you keep playing after an update, the new terms apply.</p>
 
   <h2>Contact</h2>
-  <p>Questions about these terms: use our <a href="contact.html">contact form</a> or email <a class="mail" href="mailto:ova.corporation1@gmail.com">ova.corporation1@gmail.com</a></p>
+  <p>Questions about these terms: use our <a href="/contact.html">contact form</a> or email <a class="mail notranslate" href="mailto:ova.corporation1@gmail.com">ova.corporation1@gmail.com</a></p>
 </main>
 
 <footer class="foot">
-  <div class="fb">Ova Corporation</div>
-  <div class="fl"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-data.html">Delete your data</a><a href="contact.html">Contact</a></div>
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/ideas/generator.html">Idea generator</a><a href="/start-project.html">Start a project</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a><a href="/delete-data.html">Delete your data</a><a href="/contact.html">Contact</a></div>
   <p>© 2026 Ova Corporation. All rights reserved.</p>
 </footer>
-<script>
-/* Auto-update: when a new site version is published, every open tab reloads itself with fresh files */
-(function(){
-  var V='20261218c';
-  function busy(){var f=document.querySelectorAll('form input:not([type=hidden]), form textarea');for(var i=0;i<f.length;i++){if(f[i].value&&f[i].name!=='_honey')return true;}return false;}
-  function check(){
-    fetch('/version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){
-      if(!j||!j.v||j.v===V||busy())return;
-      var k='ova-reload-'+j.v; if(sessionStorage.getItem(k))return; sessionStorage.setItem(k,'1');
-      var u=new URL(location.href); u.searchParams.set('v',j.v); location.replace(u.toString());
-    }).catch(function(){});
-  }
-  check();
-  document.addEventListener('visibilitychange',function(){if(!document.hidden)check();});
-  window.addEventListener('focus',check);
-  setInterval(check,30000);
-})();
-</script>
+<script src="/assets/site.js?v=202612182113" defer></script>
 </body>
 </html>
