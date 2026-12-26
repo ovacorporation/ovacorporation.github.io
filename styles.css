@@ -344,3 +344,5 @@ a.mail{display:inline-block;max-width:100%}
 .lab canvas{display:block;width:100%;max-width:320px;height:auto;margin:0 auto;border-radius:14px;cursor:pointer;touch-action:manipulation}.lab canvas:focus-visible{outline:3px solid #c2510b;outline-offset:3px}
 /* Phones: 16px in fields (iPhones zoom into smaller text) and taller things to tap */
 @media(max-width:760px){.cform input,.cform select,.cform textarea{font-size:16px}.checks label{min-height:44px}.faq summary{padding:9px 0}}
+/* Buttons inside cards keep their own text colour */
+.page .card a.cta:not(.ghost),.page .card.dark a.cta:not(.ghost){color:var(--accent-ink)}
