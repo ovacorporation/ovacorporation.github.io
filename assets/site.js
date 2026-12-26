@@ -30,31 +30,20 @@
   setInterval(checkVersion, 30000);
 
   /* ---------- 2. Languages ---------- */
-  // Google Translate language codes with their native names.
-  var LANGS = [
-    ['en','English'],['af','Afrikaans'],['sq','Shqip'],['am','አማርኛ'],['ar','العربية'],['hy','Հայերեն'],['as','অসমীয়া'],
-    ['ay','Aymar aru'],['az','Azərbaycan'],['bm','Bamanankan'],['eu','Euskara'],['be','Беларуская'],['bn','বাংলা'],
-    ['bho','भोजपुरी'],['bs','Bosanski'],['bg','Български'],['ca','Català'],['ceb','Cebuano'],['ny','Chichewa'],
-    ['zh-CN','中文（简体）'],['zh-TW','中文（繁體）'],['co','Corsu'],['hr','Hrvatski'],['cs','Čeština'],['da','Dansk'],
-    ['dv','ދިވެހި'],['doi','डोगरी'],['nl','Nederlands'],['eo','Esperanto'],['et','Eesti'],['ee','Eʋegbe'],
-    ['tl','Filipino'],['fi','Suomi'],['fr','Français'],['fy','Frysk'],['gl','Galego'],['ka','ქართული'],['de','Deutsch'],
-    ['el','Ελληνικά'],['gn','Avañe\'ẽ'],['gu','ગુજરાતી'],['ht','Kreyòl ayisyen'],['ha','Hausa'],['haw','ʻŌlelo Hawaiʻi'],
-    ['iw','עברית'],['hi','हिन्दी'],['hmn','Hmoob'],['hu','Magyar'],['is','Íslenska'],['ig','Igbo'],['ilo','Ilokano'],
-    ['id','Bahasa Indonesia'],['ga','Gaeilge'],['it','Italiano'],['ja','日本語'],['jw','Basa Jawa'],['kn','ಕನ್ನಡ'],
-    ['kk','Қазақ'],['km','ខ្មែរ'],['rw','Kinyarwanda'],['gom','कोंकणी'],['ko','한국어'],['kri','Krio'],['ku','Kurdî'],
-    ['ckb','کوردی'],['ky','Кыргызча'],['lo','ລາວ'],['la','Latina'],['lv','Latviešu'],['ln','Lingála'],['lt','Lietuvių'],
-    ['lg','Luganda'],['lb','Lëtzebuergesch'],['mk','Македонски'],['mai','मैथिली'],['mg','Malagasy'],['ms','Bahasa Melayu'],
-    ['ml','മലയാളം'],['mt','Malti'],['mi','Māori'],['mr','मराठी'],['mni-Mtei','ꯃꯤꯇꯩꯂꯣꯟ'],['lus','Mizo'],['mn','Монгол'],
-    ['my','မြန်မာ'],['ne','नेपाली'],['no','Norsk'],['or','ଓଡ଼ିଆ'],['om','Oromoo'],['ps','پښتو'],['fa','فارسی'],
-    ['pl','Polski'],['pt','Português'],['pa','ਪੰਜਾਬੀ'],['qu','Runa simi'],['ro','Română'],['ru','Русский'],['sm','Gagana Samoa'],
-    ['sa','संस्कृतम्'],['gd','Gàidhlig'],['nso','Sepedi'],['sr','Српски'],['st','Sesotho'],['sn','chiShona'],['sd','سنڌي'],
-    ['si','සිංහල'],['sk','Slovenčina'],['sl','Slovenščina'],['so','Soomaali'],['es','Español'],['su','Basa Sunda'],
-    ['sw','Kiswahili'],['sv','Svenska'],['tg','Тоҷикӣ'],['ta','தமிழ்'],['tt','Татар'],['te','తెలుగు'],['th','ไทย'],
-    ['ti','ትግርኛ'],['ts','Xitsonga'],['tr','Türkçe'],['tk','Türkmen'],['ak','Twi'],['uk','Українська'],['ur','اردو'],
-    ['ug','ئۇيغۇرچە'],['uz','Oʻzbek'],['vi','Tiếng Việt'],['cy','Cymraeg'],['xh','isiXhosa'],['yi','ייִדיש'],
-    ['yo','Yorùbá'],['zu','isiZulu']
-  ];
-  var CODES = {}; LANGS.forEach(function (l) { CODES[l[0].toLowerCase()] = l[0]; });
+  // Real pages exist in these languages; everything else is translated automatically by Google Translate.
+  var REAL = ['en', 'ro', 'es', 'de', 'fr', 'pt'];
+  var RTL = ' ar iw fa ur ps sd ug ckb yi dv ';
+  var TR = {}; // filled by the build: addresses of the real pages per language
+  var CODES = {}; ('en af sq am ar hy as ay az bm eu be bn bho bs bg ca ceb ny zh-CN zh-TW co hr cs da dv doi nl eo et ee tl fi fr fy gl ka de el gn gu ht ha haw iw hi hmn hu is ig ilo id ga it ja jw kn kk km rw gom ko kri ku ckb ky lo la lv ln lt lg lb mk mai mg ms ml mt mi mr mni-Mtei lus mn my ne no or om ps fa pl pt pa qu ro ru sm sa gd nso sr st sn sd si sk sl so es su sw sv tg ta tt te th ti ts tr tk ak uk ur ug uz vi cy xh yi yo zu').split(' ').forEach(function (c) { CODES[c.toLowerCase()] = c; });
+  var PAGE = document.documentElement.lang || 'en';
+  var UI = {
+    en: { see: 'View this page in English', close: 'Close', title: 'Choose a language', find: 'Search for a language', ph: 'Type a language…', clear: 'Clear search', none: 'No language found', device: 'Your device', recent: 'Recently chosen', main: 'Main languages', all: 'All languages', count: 'languages found', btn: 'Language' },
+    ro: { see: 'Vezi pagina în română', close: 'Închide', title: 'Alege limba', find: 'Caută o limbă', ph: 'Scrie o limbă…', clear: 'Șterge căutarea', none: 'Nicio limbă găsită', device: 'Limba dispozitivului', recent: 'Alese recent', main: 'Limbi principale', all: 'Toate limbile', count: 'limbi găsite', btn: 'Limba' },
+    es: { see: 'Ver la página en español', close: 'Cerrar', title: 'Elige un idioma', find: 'Buscar un idioma', ph: 'Escribe un idioma…', clear: 'Borrar la búsqueda', none: 'No se ha encontrado ningún idioma', device: 'Tu dispositivo', recent: 'Elegidos hace poco', main: 'Idiomas principales', all: 'Todos los idiomas', count: 'idiomas encontrados', btn: 'Idioma' },
+    de: { see: 'Seite auf Deutsch ansehen', close: 'Schließen', title: 'Sprache wählen', find: 'Sprache suchen', ph: 'Sprache eingeben…', clear: 'Suche löschen', none: 'Keine Sprache gefunden', device: 'Dein Gerät', recent: 'Zuletzt gewählt', main: 'Hauptsprachen', all: 'Alle Sprachen', count: 'Sprachen gefunden', btn: 'Sprache' },
+    fr: { see: 'Voir la page en français', close: 'Fermer', title: 'Choisir une langue', find: 'Rechercher une langue', ph: 'Saisis une langue…', clear: 'Effacer la recherche', none: 'Aucune langue trouvée', device: 'Ton appareil', recent: 'Choisies récemment', main: 'Langues principales', all: 'Toutes les langues', count: 'langues trouvées', btn: 'Langue' },
+    pt: { see: 'Ver a página em português', close: 'Fechar', title: 'Escolher idioma', find: 'Procurar um idioma', ph: 'Escreve um idioma…', clear: 'Limpar a pesquisa', none: 'Nenhum idioma encontrado', device: 'O teu dispositivo', recent: 'Escolhidos recentemente', main: 'Idiomas principais', all: 'Todos os idiomas', count: 'idiomas encontrados', btn: 'Idioma' }
+  };
 
   // Map a device/browser language tag (e.g. "pt-BR", "zh-Hant-TW", "he", "nb") to a supported code.
   function mapLang(tag) {
@@ -68,11 +57,8 @@
     if (!base) return null;
     return CODES[base] || null;
   }
-
-  function getCookieLang() {
-    var m = document.cookie.match(/(?:^|;\s*)googtrans=\/[^/]*\/([^;]+)/);
-    return m ? decodeURIComponent(m[1]) : null;
-  }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) {} return null; }
+  function visit(v) { try { if (v === undefined) return sessionStorage.getItem('ova-visit-lang'); sessionStorage.setItem('ova-visit-lang', v); } catch (e) {} return null; }
   function setCookieLang(code) {
     var host = location.hostname, parts = host.split('.');
     var root = parts.length > 1 ? '.' + parts.slice(-2).join('.') : host;
@@ -82,19 +68,23 @@
     document.cookie = 'googtrans=' + val + '; path=/; domain=' + root + exp;
     document.cookie = 'googtrans=' + val + '; path=/; domain=' + host + exp;
   }
-
-  var chosen = null; try { chosen = localStorage.getItem('ova-lang'); } catch (e) {}
-  var current = getCookieLang();
-  if (!chosen && !current) {
-    // First visit: follow the device language (any device that reports a language to its browser).
-    var prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || navigator.userLanguage || 'en'];
-    var auto = mapLang(prefs[0]);
-    if (auto && auto !== 'en') { setCookieLang(auto); current = auto; }
-  } else if (chosen && chosen !== 'en' && current !== chosen) {
-    setCookieLang(chosen); current = chosen;
-  } else if (chosen === 'en' && current) {
-    setCookieLang(null); current = null;
+  // Address of this page in a language that has a real page, taken from the hreflang links.
+  function realUrl(code) {
+    var l = document.querySelector('link[rel="alternate"][hreflang="' + code + '"]');
+    if (l) return new URL(l.href).pathname;
+    return code === PAGE ? location.pathname : null;
   }
+
+  var prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || navigator.userLanguage || 'en'];
+  var device = mapLang(prefs[0]);
+  var chosen = store('ova-lang'); if (chosen && !CODES[chosen.toLowerCase()]) chosen = null;
+  if (PAGE !== 'en') visit(PAGE);                      // reading real pages in this language
+  var wanted = chosen || visit() || device || 'en';
+  // Real pages are never translated or redirected. English pages without a real version use Google Translate.
+  var auto = (PAGE === 'en' && wanted !== 'en' && !realUrl(wanted)) ? wanted : null;
+  var shown = auto || PAGE;                            // language the visitor sees now
+  var T = UI[shown] || UI[PAGE] || UI.en;
+  setCookieLang(auto);
 
   function loadTranslator() {
     if (window.__ovaGT) return; window.__ovaGT = true;
@@ -107,52 +97,181 @@
     s.src = 'https://translate.google.com/translate_a/element.js?cb=ovaTranslateInit';
     s.async = true; document.body.appendChild(s);
   }
+  function remember(code) {
+    store('ova-lang', code);
+    var r = (store('ova-lang-recent') || '').split(',').filter(function (c) { return c && c !== code; });
+    store('ova-lang-recent', [code].concat(r).slice(0, 4).join(','));
+  }
+  function choose(code) {
+    remember(code);
+    var url = realUrl(code) || (PAGE !== 'en' ? realUrl('en') : null);
+    if (url && url !== location.pathname) location.href = url; else location.reload();
+  }
+  // Small message, never a redirect
+  function buildHint() {
+    var want = chosen || device, url = want && want !== shown && REAL.indexOf(want) >= 0 && realUrl(want);
+    if (!url || store('ova-hint-off') === want) return;
+    var d = document.createElement('div'); d.className = 'lang-hint notranslate'; d.lang = want; d.setAttribute('translate', 'no');
+    var a = document.createElement('a'); a.href = url; a.hreflang = want; a.textContent = UI[want].see;
+    a.addEventListener('click', function () { remember(want); });
+    var x = document.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', UI[want].close); x.textContent = '✕';
+    x.addEventListener('click', function () { store('ova-hint-off', want); d.remove(); });
+    d.appendChild(a); d.appendChild(x);
+    var nav = document.querySelector('.nav'); if (nav) nav.insertAdjacentElement('afterend', d);
+  }
 
   function buildPicker() {
     var slot = document.querySelector('.lang-slot'); if (!slot) return;
-    var sel = document.createElement('select');
-    sel.className = 'lang-pick notranslate'; sel.setAttribute('translate', 'no'); sel.setAttribute('aria-label', 'Language');
-    var active = current || 'en';
-    LANGS.slice().sort(function (a, b) { return a[0] === 'en' ? -1 : b[0] === 'en' ? 1 : a[1].localeCompare(b[1]); })
-      .forEach(function (l) {
-        var o = document.createElement('option'); o.value = l[0]; o.textContent = '🌐 ' + l[1];
-        if (l[0] === active) o.selected = true; sel.appendChild(o);
-      });
-    sel.addEventListener('change', function () {
-      var v = sel.value; try { localStorage.setItem('ova-lang', v); } catch (e) {}
-      setCookieLang(v === 'en' ? null : v);
-      location.reload();
-    });
-    slot.appendChild(sel);
+    slot.classList.add('notranslate'); slot.setAttribute('translate', 'no');
+    var OWN = { en: 'English', ro: 'Română', es: 'Español', de: 'Deutsch', fr: 'Français', pt: 'Português' };
+    function ownName(c) {
+      if (OWN[c]) return OWN[c];
+      try { var t = { iw: 'he', jw: 'jv', tl: 'fil', 'zh-CN': 'zh-Hans', 'zh-TW': 'zh-Hant' }[c] || c; return new Intl.DisplayNames([t], { type: 'language', fallback: 'none' }).of(t) || c; } catch (e) { return c; }
+    }
+    var btn = document.createElement('button'), panel = null, input, list, status, empty, clear, opts = [], active = -1, L = null;
+    btn.type = 'button'; btn.className = 'lang-btn'; btn.setAttribute('aria-haspopup', 'dialog'); btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<span aria-hidden="true">🌐</span><span class="lb-n"></span><span class="lb-v" aria-hidden="true">▾</span>';
+    var nm = ownName(shown); btn.querySelector(".lb-n").textContent = nm; btn.setAttribute('aria-label', T.btn + ': ' + nm);
+    slot.appendChild(btn);
+
+    function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+    function build() {
+      panel = el('div', 'lang-panel notranslate'); panel.id = 'lang-panel'; panel.hidden = true; panel.lang = UI[shown] ? shown : 'en';
+      panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-modal', 'true'); panel.setAttribute('aria-label', T.title); panel.setAttribute('translate', 'no');
+      var head = el('div', 'lp-head'), box = el('div', 'lp-box'), shut = el('button', 'lp-shut', '✕');
+      input = el('input'); input.type = 'text'; input.id = 'lang-q'; input.dir = 'auto'; input.placeholder = T.ph; input.autocomplete = 'off'; input.spellcheck = false;
+      [['role', 'combobox'], ['aria-label', T.find], ['aria-controls', 'lang-list'], ['aria-expanded', 'true'], ['aria-autocomplete', 'list'], ['autocapitalize', 'off'], ['autocorrect', 'off'], ['enterkeyhint', 'go']].forEach(function (p) { input.setAttribute(p[0], p[1]); });
+      clear = el('button', 'lp-clear', '✕'); clear.type = shut.type = 'button'; clear.hidden = true; clear.setAttribute('aria-label', T.clear); shut.setAttribute('aria-label', T.close);
+      box.appendChild(input); box.appendChild(clear); head.appendChild(box); head.appendChild(shut);
+      list = el('div', 'lp-list'); list.id = 'lang-list'; list.setAttribute('role', 'listbox'); list.setAttribute('aria-label', T.title);
+      empty = el('div', 'lp-empty'); empty.hidden = true; empty.appendChild(el('p', '', T.none));
+      var eb = el('button', '', T.clear); eb.type = 'button'; empty.appendChild(eb);
+      status = el('div', 'lp-status'); status.setAttribute('role', 'status');
+      [head, list, empty, status].forEach(function (e) { panel.appendChild(e); });
+      slot.appendChild(panel);
+      function reset() { input.value = ''; render(); input.focus(); }
+      clear.addEventListener('click', reset); eb.addEventListener('click', reset); shut.addEventListener('click', close);
+      input.addEventListener('input', render);
+      list.addEventListener('click', function (e) { var o = e.target.closest('[role=option]'); if (o) choose(o.getAttribute('data-code')); });
+      panel.addEventListener('keydown', onKey);
+    }
+    function row(l) {
+      var o = el('div', 'lp-row'); o.id = 'lang-o' + opts.length; o.setAttribute('role', 'option'); o.setAttribute('data-code', l.code);
+      o.setAttribute('aria-selected', l.code === shown ? 'true' : 'false');
+      var a = el('span', 'a', l.native); a.lang = l.code; a.dir = l.rtl ? 'rtl' : 'ltr'; o.appendChild(a);
+      if (l.label.toLowerCase() !== l.native.toLowerCase()) o.appendChild(el('span', 'b', l.label));
+      opts.push(o); return o;
+    }
+    function group(title, items) {
+      if (!items.length) return;
+      var g = el('div', 'lp-group'), h = el('div', 'lp-title', title); h.id = 'lang-g' + list.children.length; g.setAttribute('role', 'group'); g.setAttribute('aria-labelledby', h.id);
+      g.appendChild(h); items.forEach(function (l) { g.appendChild(row(l)); }); list.appendChild(g);
+    }
+    function mark(n, scroll) {
+      if (opts[active]) opts[active].classList.remove('on');
+      active = n; var o = opts[n];
+      if (o) { o.classList.add('on'); input.setAttribute('aria-activedescendant', o.id); if (scroll) o.scrollIntoView({ block: 'nearest' }); } else input.removeAttribute('aria-activedescendant');
+    }
+    function render(keep) {
+      if (!L) return;
+      var q = input.value.trim(), had = keep === true && opts[active] ? opts[active].getAttribute('data-code') : null, top = list.scrollTop;
+      list.textContent = ''; opts = []; active = -1; clear.hidden = !input.value;
+      if (!q) {
+        var seen = {}, take = function (codes) { return codes.filter(function (c) { return c && L.by[c] && !seen[c] && (seen[c] = 1); }).map(function (c) { return L.by[c]; }); };
+        group(T.device, take([device])); group(T.recent, take((store('ova-lang-recent') || '').split(','))); group(T.main, take(L.main));
+        group(T.all, L.all.filter(function (l) { return !seen[l.code]; }).sort(function (a, b) { return a.label.localeCompare(b.label, PAGE); }));
+        status.textContent = '';
+      } else {
+        L.search(q).forEach(function (l) { list.appendChild(row(l)); });
+        status.textContent = opts.length ? opts.length + ' ' + T.count : (ready ? T.none : '');
+      }
+      var none = !!q && !opts.length;
+      list.hidden = none; empty.hidden = !(none && ready); input.setAttribute('aria-expanded', none ? 'false' : 'true');
+      var at = q && opts.length ? 0 : -1;
+      if (had) opts.forEach(function (o, n) { if (o.getAttribute('data-code') === had) at = n; });
+      mark(at); list.scrollTop = keep === true ? top : 0;
+    }
+    var ready = false;
+    function index() { // other-language names arrive in small steps, typing stays smooth
+      if (ready) return; ready = L.step(12);
+      if (input.value.trim() && (ready || !opts.length)) render(true);
+      if (!ready) setTimeout(index, 8);
+    }
+    function onKey(e) {
+      if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); return; }
+      if (e.key === 'Tab') {
+        var f = [].slice.call(panel.querySelectorAll('input,button')).filter(function (x) { return x.offsetParent; }), n = f.indexOf(document.activeElement);
+        if (e.shiftKey && n <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && n === f.length - 1) { e.preventDefault(); f[0].focus(); }
+        return;
+      }
+      if (e.target !== input || e.isComposing) return;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault(); if (!opts.length) return;
+        mark(e.key === 'ArrowDown' ? (active + 1) % opts.length : (active <= 0 ? opts.length : active) - 1, true);
+      } else if (e.key === 'Enter') { e.preventDefault(); if (opts[active]) choose(opts[active].getAttribute('data-code')); }
+    }
+    // On phones the panel follows the visible area, so the on-screen keyboard never covers the list
+    function fit() {
+      var v = window.visualViewport; if (!panel || panel.hidden || !v) return;
+      panel.style.setProperty('--vh', v.height + 'px'); panel.style.setProperty('--vt', v.offsetTop + 'px');
+    }
+    function outside(e) { if (!slot.contains(e.target)) close(); }
+    function open() {
+      if (!panel) build();
+      panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); document.documentElement.classList.add('lang-open');
+      fit(); if (window.visualViewport) { visualViewport.addEventListener('resize', fit); visualViewport.addEventListener('scroll', fit); }
+      document.addEventListener('pointerdown', outside);
+      if (window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches) input.focus(); else panel.querySelector('.lp-shut').focus();
+      if (L) { render(); return; }
+      var s = document.createElement('script'); s.src = '/assets/langs.js?v=' + V;
+      s.onload = function () { L = window.OvaLangs; L.init(shown, prefs[0]); render(); setTimeout(index, 30); };
+      s.onerror = function () { s.remove(); close(); };
+      document.head.appendChild(s);
+    }
+    function close() {
+      if (!panel || panel.hidden) return;
+      panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); document.documentElement.classList.remove('lang-open');
+      document.removeEventListener('pointerdown', outside);
+      if (window.visualViewport) { visualViewport.removeEventListener('resize', fit); visualViewport.removeEventListener('scroll', fit); }
+      input.value = ''; btn.focus();
+    }
+    btn.addEventListener('click', function () { if (panel && !panel.hidden) close(); else open(); });
   }
 
   /* ---------- 3. Navigation, floating contact, back to top ---------- */
+  var W = window.OVA_UI || { menu: '☰ Menu', shut: '✕ Close', fab: 'Contact us', fabAria: 'Contact us', help: 'How can we help?', send: 'Send a message', sendS: 'Short form, reply in 1–2 days', start: 'Start a project', startS: 'Game, app, website or design', mail: 'Email us', idea: 'Get an idea', ideaS: 'Free idea generator', top: 'Back to top' };
+  // Links lead to the real page in the visitor's language, when there is one
+  function real(path) { var l = PAGE !== 'en' ? PAGE : wanted; return TR[l] && TR[l].indexOf(path) >= 0 ? '/' + l + path : path; }
+  function fixLinks() {
+    if (PAGE !== 'en' || !auto || !TR[auto]) return;
+    document.querySelectorAll('a[href^="/"]').forEach(function (a) { var m = a.getAttribute('href').match(/^([^?#]*)(.*)$/), r = real(m[1]); if (r !== m[1]) a.setAttribute('href', r + m[2]); });
+  }
   function buildUI() {
     var nav = document.querySelector('.nav'), links = nav && nav.querySelector('.links');
     if (nav && links && !nav.querySelector('.menu-btn')) {
       var mb = document.createElement('button');
-      mb.type = 'button'; mb.className = 'menu-btn'; mb.setAttribute('aria-expanded', 'false'); mb.textContent = '☰ Menu';
+      mb.type = 'button'; mb.className = 'menu-btn'; mb.setAttribute('aria-expanded', 'false'); mb.textContent = W.menu;
       mb.addEventListener('click', function () {
-        var o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o ? 'true' : 'false'); mb.textContent = o ? '✕ Close' : '☰ Menu';
+        var o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o ? 'true' : 'false'); mb.textContent = o ? W.shut : W.menu;
       });
       nav.insertBefore(mb, links);
-      links.addEventListener('click', function (e) { if (e.target.tagName === 'A') { nav.classList.remove('open'); mb.textContent = '☰ Menu'; } });
+      links.addEventListener('click', function (e) { if (e.target.tagName === 'A') { nav.classList.remove('open'); mb.textContent = W.menu; } });
       var here = location.pathname.replace(/index\.html$/, '');
       links.querySelectorAll('a').forEach(function (a) {
-        var p = a.getAttribute('href'); if (p && p.indexOf('#') === -1 && (p === here || (p !== '/' && here.indexOf(p.replace(/index\.html$/, '')) === 0))) a.setAttribute('aria-current', 'page');
+        var p = a.getAttribute('href'); if (p && p.indexOf('#') === -1 && (p === here || (p !== '/' && p !== '/' + PAGE + '/' && here.indexOf(p.replace(/index\.html$/, '')) === 0))) a.setAttribute('aria-current', 'page');
       });
     }
     if (!document.querySelector('.fab')) {
       var fab = document.createElement('div'); fab.className = 'fab';
       fab.innerHTML =
-        '<div class="fab-panel" id="fab-panel" role="dialog" aria-label="Contact us">' +
-          '<p>How can we help?</p>' +
-          '<a href="/contact.html#form"><span aria-hidden="true">📝</span><span>Send a message<small>Short form, reply in 1–2 days</small></span></a>' +
-          '<a href="/start-project.html#request"><span aria-hidden="true">🚀</span><span>Start a project<small>Game, app, website or design</small></span></a>' +
-          '<a class="notranslate-wrap" href="mailto:ova.corporation1@gmail.com"><span aria-hidden="true">✉️</span><span>Email us<small class="notranslate" translate="no">ova.corporation1@gmail.com</small></span></a>' +
-          '<a href="/ideas/generator.html"><span aria-hidden="true">💡</span><span>Get an idea<small>Free idea generator</small></span></a>' +
+        '<div class="fab-panel" id="fab-panel" role="dialog" aria-label="' + W.fabAria + '">' +
+          '<p>' + W.help + '</p>' +
+          '<a href="' + real('/contact.html') + '#form"><span aria-hidden="true">📝</span><span>' + W.send + '<small>' + W.sendS + '</small></span></a>' +
+          '<a href="/start-project.html#request"><span aria-hidden="true">🚀</span><span>' + W.start + '<small>' + W.startS + '</small></span></a>' +
+          '<a class="notranslate-wrap" href="mailto:ova.corporation1@gmail.com"><span aria-hidden="true">✉️</span><span>' + W.mail + '<small class="notranslate" translate="no">ova.corporation1@gmail.com</small></span></a>' +
+          '<a href="/ideas/generator.html"><span aria-hidden="true">💡</span><span>' + W.idea + '<small>' + W.ideaS + '</small></span></a>' +
         '</div>' +
-        '<button type="button" class="fab-btn" aria-expanded="false" aria-controls="fab-panel"><span aria-hidden="true">💬</span><span class="t">Contact us</span></button>';
+        '<button type="button" class="fab-btn" aria-expanded="false" aria-controls="fab-panel"><span aria-hidden="true">💬</span><span class="t">' + W.fab + '</span></button>';
       document.body.appendChild(fab);
       var fb = fab.querySelector('.fab-btn');
       fb.addEventListener('click', function (e) {
@@ -162,7 +281,7 @@
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fab.classList.remove('open'); });
     }
     if (!document.querySelector('.to-top')) {
-      var tt = document.createElement('button'); tt.type = 'button'; tt.className = 'to-top'; tt.setAttribute('aria-label', 'Back to top'); tt.textContent = '↑';
+      var tt = document.createElement('button'); tt.type = 'button'; tt.className = 'to-top'; tt.setAttribute('aria-label', W.top); tt.textContent = '↑';
       tt.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
       document.body.appendChild(tt);
       var onScroll = function () { tt.classList.toggle('show', window.scrollY > 600); };
@@ -171,10 +290,13 @@
   }
 
   function start() {
+    fixLinks();
     buildUI();
     buildPicker();
-    if (current && current !== 'en') {
-      document.documentElement.setAttribute('data-translated', current);
+    buildHint();
+    if (auto) {
+      document.documentElement.setAttribute('data-translated', auto);
+      if (RTL.indexOf(' ' + auto + ' ') >= 0) document.documentElement.dir = 'rtl';
       loadTranslator();
     }
   }
