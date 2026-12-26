@@ -107,6 +107,11 @@
       });
       frag.appendChild(document.createTextNode(t.data.slice(at))); t.parentNode.replaceChild(frag, t);
     });
+    // The translator drops a full stop or comma right after a protected name, so it travels inside the protected part
+    document.querySelectorAll('span.notranslate').forEach(function (e) {
+      var n = e.nextSibling, m = !e.children.length && n && n.nodeType === 3 && n.data.match(/^[.,;:!?)\]”»…]+/);
+      if (m) { e.textContent += m[0]; n.data = n.data.slice(m[0].length); }
+    });
   }
   function beside(e, dir) { // character next to the name, inside the same block
     var block = e.closest('p,li,h1,h2,h3,h4,td,th,summary,figcaption,small,a.tile,div'), n = e;
