@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612261759">
+<title>Testing a website from watch size to TV size | Ova</title>
+<meta name="description" content="A repeatable way to test responsive pages at widths from 240 to 3840 pixels: find sideways scrolling, fix it and keep it fixed.">
+<link rel="canonical" href="https://ovacorporation.com/guides/every-screen.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="Testing a website from watch size to TV size | Ova">
+<meta property="og:description" content="A repeatable way to test responsive pages at widths from 240 to 3840 pixels: find sideways scrolling, fix it and keep it fixed.">
+<meta property="og:url" content="https://ovacorporation.com/guides/every-screen.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="/styles.css?v=202612261759">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Testing a website from watch size to TV size","description":"A repeatable way to test responsive pages at widths from 240 to 3840 pixels: find sideways scrolling, fix it and keep it fixed.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ovacorporation.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://ovacorporation.com/guides/"},{"@type":"ListItem","position":3,"name":"Testing a website from watch size to TV size","item":"https://ovacorporation.com/guides/every-screen.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/" aria-label="Ova Corporation home">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/#process">Process</a><a class="navcta" href="/contact.html">Contact</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › <span>Testing a website from watch size to TV size</span></nav>
+<header class="doc-head"><p class="kicker">Website guides</p><h1>Testing a website from watch size to TV size</h1><p class="meta">We check this website at nine widths, from 240 to 3840 pixels. Most of the work is done by a small script.</p></header>
+<main class="page"><section class="card"><h2>The most useful single check</h2><p>If a page can be scrolled sideways, something is too wide. It is the most common fault on phones, and a computer can detect it. Our test page opens each page of the site in a frame, sets a width and compares two numbers: the width of the window and the width of the content.</p><pre class="codeb notranslate"><code>if (doc.documentElement.scrollWidth &gt; frame.clientWidth) report(page, width);</code></pre><figure class="sketch"><ol class="flow"><li>Choose page and width</li><li>Load it in a frame</li><li>Is the content wider?</li><li>Yes: find the widest element</li><li>Fix it and run all widths again</li></ol><figcaption>A full run covers every page, not only the home page.</figcaption></figure></section>
+<section class="card"><h2>See the difference</h2><figure class="shot"><img decoding="async" src="/img/guides/site-phone.jpg" alt="This website’s home page on a narrow phone screen" width="540" height="960" loading="lazy"><figcaption>Our home page at 360 pixels: one column and a compact menu.</figcaption></figure><figure class="shot wide"><img decoding="async" src="/img/guides/site-desktop.jpg" alt="This website’s home page on a wide computer screen" width="960" height="600" loading="lazy"><figcaption>The same page at 1280 pixels: the text and the code sample stand side by side.</figcaption></figure></section>
+<section class="card"><h2>Fixes we use most</h2><ul><li><b>Grids that count for themselves.</b> Let the browser decide how many columns fit instead of listing phones.</li></ul><pre class="codeb notranslate"><code>grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));</code></pre><ul><li><b>Long words.</b> An email address or a German compound can push a page wide. Allow a break where necessary.</li><li><b>Hidden overflow with care.</b> Hiding overflow on the whole page can stop a sticky menu from sticking. We use overflow-x: clip instead.</li><li><b>Images with width and height.</b> The page does not jump while they load.</li></ul></section>
+<section class="card"><h2>Large screens are screens too</h2><p>On a television people sit three metres away. A page that simply stays in the middle with small text is technically correct and hard to read. We enlarge the page in steps on very wide windows.</p></section>
+<section class="card"><h2>What a script cannot see</h2><ol><li>Can you press each button with a thumb? Aim for about 44 pixels.</li><li>Does the menu open with the keyboard and show where you are?</li><li>Is anything important hidden behind a floating button?</li><li>Is the text readable outdoors, in sunlight?</li><li>Does the page respect a request for less motion?</li></ol><p>Use a real phone for these. A narrow window on a computer has a mouse and a fast connection.</p></section>
+<section class="card"><h2>Mistakes to avoid</h2><ul><li><b>Designing for three famous phones.</b> Folding phones and split screens produce every width.</li><li><b>Checking only the home page.</b> Tables and forms live elsewhere.</li><li><b>Testing once.</b> Run it again after each change. That is why it should be a script.</li></ul></section>
+<section class="card"><h2>Read next</h2><ul class="tiles"><li><a href="/guides/contact-form.html">A contact form for a website without a server</a></li><li><a href="/guides/getting-indexed.html">Getting a new website into search engines</a></li><li><a href="/guides/auto-update.html">Refreshing old browser tabs after you update a website</a></li></ul></section>
+<section class="card accent"><h2>Working on something similar?</h2><p>Tell us where you are stuck. We reply within 1–2 working days.</p><p><a class="cta" style="background:var(--ink)" href="/start-project.html?type=web#request">Write to us</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/ideas/generator.html">Idea generator</a><a href="/guides/">Guides</a><a href="/start-project.html">Start a project</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a><a href="/delete-data.html">Delete your data</a><a href="/contact.html">Contact</a></div>
+  <p class="langs-note">🌐 Available in every language — this site is translated automatically into the language of your phone, tablet, computer or TV. You can also pick a language in the menu.</p>
+  <p>© 2026 Ova Corporation. All rights reserved.</p>
+</footer>
+<script src="/assets/site.js?v=202612261759" defer></script>
+</body>
+</html>

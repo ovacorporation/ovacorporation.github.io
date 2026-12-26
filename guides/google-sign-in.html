@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612261759">
+<title>Google sign-in on Android: why it fails after launch | Ova</title>
+<meta name="description" content="Sign-in works on your phone but not for store users? Check the certificate, the consent screen and guest mode, in this order.">
+<link rel="canonical" href="https://ovacorporation.com/guides/google-sign-in.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="Google sign-in on Android: why it fails after launch | Ova">
+<meta property="og:description" content="Sign-in works on your phone but not for store users? Check the certificate, the consent screen and guest mode, in this order.">
+<meta property="og:url" content="https://ovacorporation.com/guides/google-sign-in.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="/styles.css?v=202612261759">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Google sign-in on Android: why it fails after launch","description":"Sign-in works on your phone but not for store users? Check the certificate, the consent screen and guest mode, in this order.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ovacorporation.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://ovacorporation.com/guides/"},{"@type":"ListItem","position":3,"name":"Google sign-in on Android: why it fails after launch","item":"https://ovacorporation.com/guides/google-sign-in.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/" aria-label="Ova Corporation home">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/#process">Process</a><a class="navcta" href="/contact.html">Contact</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › <span>Google sign-in on Android: why it fails after launch</span></nav>
+<header class="doc-head"><p class="kicker">App guides</p><h1>Google sign-in on Android: why it fails after launch</h1><p class="meta">It worked during development, then failed for people who installed from the store. We have been there, and the code was not to blame.</p></header>
+<main class="page"><section class="card"><h2>Cause 1: the wrong certificate</h2><p>Google checks who signed the app. With Play App Signing you upload the app with one key, and Google Play signs the installed version with another. The fingerprint in your Google Cloud settings has to belong to the key that signed the <b>installed</b> app.</p><p>In <span class="notranslate">Lampo</span> the wrong fingerprint had been copied into the settings. Sign-in failed with a vague developer error. We compared it with the certificate of the app installed from the store, corrected the value and did not have to publish a new version.</p><figure class="sketch"><ol class="flow"><li>Your upload key</li><li>Google Play signs again</li><li>App on the user’s phone</li><li>This fingerprint goes in the settings</li></ol><figcaption>Register the certificate from the end of the chain.</figcaption></figure><h3>How to check</h3><ol><li>Open the app signing page of your app in Play Console.</li><li>Copy the SHA-1 of the app signing key, not of the upload key.</li><li>Compare it with the Android client in Google Cloud, character by character.</li><li>Allow some time for the change to take effect, then test with the store version.</li></ol><p>If you also test builds from your computer, create a second client for that key.</p></section>
+<section class="card"><h2>Cause 2: the consent screen is still in testing</h2><p>A new consent screen starts in “Testing”. Then only accounts on your test list can sign in, which is why everything seems fine to you. Fill in the app name, home page, privacy policy and terms, then move it to production before launch.</p></section>
+<section class="card"><h2>Do not lock the door</h2><p>Even with perfect settings, sign-in can fail: no connection, old Play services, a school account with limits. An app that only shows a sign-in button is useless in that moment.</p><figure class="shot"><img decoding="async" src="/img/guides/lampo-menu.jpg" alt="Lampo main menu that also works without an account" width="540" height="960" loading="lazy"><figcaption><span class="notranslate">Lampo</span> is fully playable without an account.</figcaption></figure><ul><li>Offer “continue as guest” with the same visibility.</li><li>Explain in one sentence what the account adds, such as progress on a new phone.</li><li>Put connect and sign out in Settings.</li><li>Treat a failed or cancelled sign-in as “not now”, not as an error.</li></ul></section>
+<section class="card"><h2>Test before you publish</h2><ol><li>Install from an internal test in the store, not from your computer.</li><li>Use an account that is not on any developer list.</li><li>Sign in, sign out, sign in with another account.</li><li>Remove the app, install it again and see what comes back.</li></ol></section>
+<section class="card"><h2>Mistakes to avoid</h2><ul><li><b>Changing code before checking settings.</b></li><li><b>Asking for more data than you use.</b> Extra permissions scare people and can trigger a longer review.</li><li><b>Putting secret keys inside the app.</b> Anything in the app file can be read by others.</li></ul></section>
+<section class="card"><h2>Read next</h2><ul class="tiles"><li><a href="/guides/reminders.html">App reminders people do not switch off</a></li><li><a href="/guides/translation.html">Preparing an app for many languages</a></li><li><a href="/guides/purchases.html">In-app purchases: the cases tutorials skip</a></li></ul></section>
+<section class="card accent"><h2>Working on something similar?</h2><p>Tell us where you are stuck. We reply within 1–2 working days.</p><p><a class="cta" style="background:var(--ink)" href="/start-project.html?type=app#request">Write to us</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/ideas/generator.html">Idea generator</a><a href="/guides/">Guides</a><a href="/start-project.html">Start a project</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a><a href="/delete-data.html">Delete your data</a><a href="/contact.html">Contact</a></div>
+  <p class="langs-note">🌐 Available in every language — this site is translated automatically into the language of your phone, tablet, computer or TV. You can also pick a language in the menu.</p>
+  <p>© 2026 Ova Corporation. All rights reserved.</p>
+</footer>
+<script src="/assets/site.js?v=202612261759" defer></script>
+</body>
+</html>

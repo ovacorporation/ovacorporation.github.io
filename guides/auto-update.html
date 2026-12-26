@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612261759">
+<title>Refreshing old browser tabs after you update a website</title>
+<meta name="description" content="Visitors with an open tab see your old site. A tiny version file and a few lines of script fix it without disturbing anyone who is typing.">
+<link rel="canonical" href="https://ovacorporation.com/guides/auto-update.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="Refreshing old browser tabs after you update a website">
+<meta property="og:description" content="Visitors with an open tab see your old site. A tiny version file and a few lines of script fix it without disturbing anyone who is typing.">
+<meta property="og:url" content="https://ovacorporation.com/guides/auto-update.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="/styles.css?v=202612261759">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Refreshing old browser tabs after you update a website","description":"Visitors with an open tab see your old site. A tiny version file and a few lines of script fix it without disturbing anyone who is typing.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ovacorporation.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://ovacorporation.com/guides/"},{"@type":"ListItem","position":3,"name":"Refreshing old browser tabs after you update a website","item":"https://ovacorporation.com/guides/auto-update.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/" aria-label="Ova Corporation home">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/#process">Process</a><a class="navcta" href="/contact.html">Contact</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › <span>Refreshing old browser tabs after you update a website</span></nav>
+<header class="doc-head"><p class="kicker">Website guides</p><h1>Refreshing old browser tabs after you update a website</h1><p class="meta">You publish a correction, and someone still sees yesterday’s page in a tab opened last week.</p></header>
+<main class="page"><section class="card"><h2>How it works on this website</h2><p>Every page carries the version it was built with. A small file on the server contains the newest version. The page compares the two when it loads, when you return to the tab and every 30 seconds.</p><figure class="sketch"><ol class="flow"><li>Page knows its own version</li><li>Ask for the version file</li><li>Same? Do nothing</li><li>Different? Is someone typing?</li><li>If not, reload once</li></ol><figcaption>The page you are reading does this.</figcaption></figure><p>The version file has one line:</p><pre class="codeb notranslate"><code>{&quot;v&quot;:&quot;202612182240&quot;}</code></pre><p>And this is the heart of the script, shortened:</p><pre class="codeb notranslate"><code>fetch('/version.json?t=' + Date.now(), {cache: 'no-store'})
+  .then(r =&gt; r.json())
+  .then(j =&gt; { if (j.v !== PAGE_VERSION &amp;&amp; !typing()) reloadOnce(j.v); });</code></pre></section>
+<section class="card"><h2>Three rules that keep it safe</h2><p><b>Do not interrupt.</b> If a form contains text, we leave the tab alone. Losing a half-written message is worse than seeing an old page.</p><p><b>Reload once per version.</b> The script notes that it has already reloaded for this version. Without the note, a wrong number in the file would reload the page for ever.</p><p><b>Upload the version file last.</b> If it arrives before the pages, visitors reload and still get the old ones.</p></section>
+<section class="card"><h2>Do not forget styles and scripts</h2><p>A new page with an old style sheet looks broken. Add the version to the address, for example styles.css?v=202612182240. The browser treats it as a new file, while visitors who already have the current one do not download it again.</p></section>
+<section class="card"><h2>Do you need this?</h2><div class="tbl"><table><thead><tr><th>Your site</th><th>Good solution</th></tr></thead><tbody><tr><td data-h="Your site">A few pages, rare changes</td><td data-h="Good solution">Versioned addresses for styles and scripts are enough</td></tr><tr><td data-h="Your site">News, prices, opening hours</td><td data-h="Good solution">Add the version check</td></tr><tr><td data-h="Your site">An app where people work for hours</td><td data-h="Good solution">Show “new version available” and let them choose</td></tr></tbody></table></div></section>
+<section class="card"><h2>Test it</h2><ol><li>Open the site in two tabs. Type something in a form in one of them.</li><li>Publish a small visible change.</li><li>The tab without text should change by itself. The other should stay as it is.</li><li>Break the version file on purpose and check that the page still works.</li></ol></section>
+<section class="card"><h2>Mistakes to avoid</h2><ul><li><b>Checking every second.</b> It wastes battery and data.</li><li><b>Forbidding all caching.</b> Images can stay cached for a long time.</li><li><b>Updating numbers by hand.</b> Let your build script write the same number everywhere.</li></ul></section>
+<section class="card"><h2>Read next</h2><ul class="tiles"><li><a href="/guides/every-screen.html">Testing a website from watch size to TV size</a></li><li><a href="/guides/contact-form.html">A contact form for a website without a server</a></li><li><a href="/guides/getting-indexed.html">Getting a new website into search engines</a></li></ul></section>
+<section class="card accent"><h2>Working on something similar?</h2><p>Tell us where you are stuck. We reply within 1–2 working days.</p><p><a class="cta" style="background:var(--ink)" href="/start-project.html?type=web#request">Write to us</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/ideas/generator.html">Idea generator</a><a href="/guides/">Guides</a><a href="/start-project.html">Start a project</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a><a href="/delete-data.html">Delete your data</a><a href="/contact.html">Contact</a></div>
+  <p class="langs-note">🌐 Available in every language — this site is translated automatically into the language of your phone, tablet, computer or TV. You can also pick a language in the menu.</p>
+  <p>© 2026 Ova Corporation. All rights reserved.</p>
+</footer>
+<script src="/assets/site.js?v=202612261759" defer></script>
+</body>
+</html>

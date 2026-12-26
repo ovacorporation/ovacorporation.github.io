@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612261759">
+<title>How to build a difficulty curve players accept | Ova</title>
+<meta name="description" content="Set reaction time, add dangers one at a time and check that every level can be won. Worked examples from a runner and a block puzzle.">
+<link rel="canonical" href="https://ovacorporation.com/guides/difficulty-curve.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="How to build a difficulty curve players accept | Ova">
+<meta property="og:description" content="Set reaction time, add dangers one at a time and check that every level can be won. Worked examples from a runner and a block puzzle.">
+<meta property="og:url" content="https://ovacorporation.com/guides/difficulty-curve.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="/styles.css?v=202612261759">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to build a difficulty curve players accept","description":"Set reaction time, add dangers one at a time and check that every level can be won. Worked examples from a runner and a block puzzle.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ovacorporation.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://ovacorporation.com/guides/"},{"@type":"ListItem","position":3,"name":"How to build a difficulty curve players accept","item":"https://ovacorporation.com/guides/difficulty-curve.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/" aria-label="Ova Corporation home">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/#process">Process</a><a class="navcta" href="/contact.html">Contact</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › <span>How to build a difficulty curve players accept</span></nav>
+<header class="doc-head"><p class="kicker">Game guides</p><h1>How to build a difficulty curve players accept</h1><p class="meta">A hard game is fine. A game that feels random is not. The difference is mostly planning.</p></header>
+<main class="page"><section class="card"><h2>Start with reaction time</h2><p>Difficulty in an action game is the time between seeing a danger and having to act. Speed is only half of it: a faster game with wider gaps can be easier than a slow one with tight gaps.</p><p>In <span class="notranslate">Hopaboo 3D</span>, the gap between obstacle rows grows with speed. A new row arrives about every 2 seconds at the start and a little under 1 second at top speed. We chose the time first and let the distance follow.</p><h3>Try it on your game</h3><ol><li>Write down the shortest reaction time you accept at the start and at the end.</li><li>Multiply it by the speed at that moment. That is your smallest gap.</li><li>Play the slowest and fastest moments back to back. If the end feels like a different game, soften the curve.</li></ol></section>
+<section class="card"><h2>Add one danger at a time</h2><figure class="shot"><img decoding="async" src="/img/guides/hopaboo-run.jpg" alt="Hopaboo: the bunny jumps over a trap along an arc of coins" width="540" height="960" loading="lazy"><figcaption>In <span class="notranslate">Hopaboo</span>, coins show the jump that clears the obstacle.</figcaption></figure><p><span class="notranslate">Hopaboo</span> opens with small and medium obstacles that need one jump. Big ones follow, then flying ones you pass by staying on the ground, and only later tall ones that need a double jump. The generator also tries not to pick the same size three times in a row, so the rhythm keeps changing.</p><p>Each new danger asks a new question. Two new questions at once feel like a trick.</p></section>
+<section class="card"><h2>Make sure it can be won</h2><p>Randomness needs a referee. Our 3D runner checks each row of three lanes and replaces a wall with a ramp when every lane would be blocked.</p><p>Puzzles need one too. <span class="notranslate">Lampo</span> deals three pieces at a time and draws again, up to 40 times, until at least one piece fits on the board. The player can still lose through bad planning, but much less often because of a hopeless hand.</p><figure class="sketch"><ol class="flow"><li>Draw three pieces</li><li>Does one of them fit?</li><li>No: draw again</li><li>Yes: show them</li></ol><figcaption>How <span class="notranslate">Lampo</span> avoids an impossible hand.</figcaption></figure></section>
+<section class="card"><h2>Mistakes to avoid</h2><ul><li><b>Testing only yourself.</b> After a week of building you are the best player in the world. Watch someone new.</li><li><b>Making numbers bigger instead of adding decisions.</b> Double speed is harder, not deeper.</li><li><b>Hiding the reason for a loss.</b> If the player cannot say what went wrong, show it for a moment before the result screen.</li><li><b>Punishing a win.</b> When a good player gets a sudden wall, they feel cheated rather than challenged.</li></ul></section>
+<section class="card"><h2>Read next</h2><ul class="tiles"><li><a href="/guides/tutorial.html">Game tutorials that teach by doing</a></li><li><a href="/guides/touch-controls.html">Touch controls that feel right</a></li><li><a href="/guides/rewarded-ads.html">Rewarded ads without annoying your players</a></li></ul></section>
+<section class="card accent"><h2>Working on something similar?</h2><p>Tell us where you are stuck. We reply within 1–2 working days.</p><p><a class="cta" style="background:var(--ink)" href="/start-project.html?type=game#request">Write to us</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/ideas/generator.html">Idea generator</a><a href="/guides/">Guides</a><a href="/start-project.html">Start a project</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a><a href="/delete-data.html">Delete your data</a><a href="/contact.html">Contact</a></div>
+  <p class="langs-note">🌐 Available in every language — this site is translated automatically into the language of your phone, tablet, computer or TV. You can also pick a language in the menu.</p>
+  <p>© 2026 Ova Corporation. All rights reserved.</p>
+</footer>
+<script src="/assets/site.js?v=202612261759" defer></script>
+</body>
+</html>

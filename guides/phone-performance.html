@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612261759">
+<title>Making a mobile game run smoothly on cheap phones | Ova</title>
+<meta name="description" content="How we found and fixed low frame rates, growing memory and a frozen launch on a mid-range Android phone. Steps you can repeat.">
+<link rel="canonical" href="https://ovacorporation.com/guides/phone-performance.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="Making a mobile game run smoothly on cheap phones | Ova">
+<meta property="og:description" content="How we found and fixed low frame rates, growing memory and a frozen launch on a mid-range Android phone. Steps you can repeat.">
+<meta property="og:url" content="https://ovacorporation.com/guides/phone-performance.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="/styles.css?v=202612261759">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Making a mobile game run smoothly on cheap phones","description":"How we found and fixed low frame rates, growing memory and a frozen launch on a mid-range Android phone. Steps you can repeat.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ovacorporation.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://ovacorporation.com/guides/"},{"@type":"ListItem","position":3,"name":"Making a mobile game run smoothly on cheap phones","item":"https://ovacorporation.com/guides/phone-performance.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/" aria-label="Ova Corporation home">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/#process">Process</a><a class="navcta" href="/contact.html">Contact</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › <span>Making a mobile game run smoothly on cheap phones</span></nav>
+<header class="doc-head"><p class="kicker">Game guides</p><h1>Making a mobile game run smoothly on cheap phones</h1><p class="meta">Our computer said everything was fine. The phone disagreed.</p></header>
+<main class="page"><section class="card"><h2>What we measured</h2><figure class="sketch"><svg viewBox="0 0 400 182" role="img" aria-label="Hopaboo 3D before=19, Hopaboo 3D after=38, Lampo before=18, Lampo after=60"><text x="0" y="15" font-size="14" fill="#171717">Hopaboo 3D before</text><rect x="0" y="21" width="110.83333333333333" height="16" rx="4" fill="#b9b9b4"/><text x="118.83333333333333" y="34" font-size="14" font-weight="700" fill="#171717">19</text><text x="0" y="59" font-size="14" fill="#171717">Hopaboo 3D after</text><rect x="0" y="65" width="221.66666666666666" height="16" rx="4" fill="#ff7a1a"/><text x="229.66666666666666" y="78" font-size="14" font-weight="700" fill="#171717">38</text><text x="0" y="103" font-size="14" fill="#171717">Lampo before</text><rect x="0" y="109" width="105" height="16" rx="4" fill="#b9b9b4"/><text x="113" y="122" font-size="14" font-weight="700" fill="#171717">18</text><text x="0" y="147" font-size="14" fill="#171717">Lampo after</text><rect x="0" y="153" width="350" height="16" rx="4" fill="#ff7a1a"/><text x="358" y="166" font-size="14" font-weight="700" fill="#171717">60</text></svg><figcaption>Frames per second on the same older mid-range Android phone. Values are approximate.</figcaption></figure><p>These are two very different games with two different problems, which is why measuring comes before fixing.</p></section>
+<section class="card"><h2>Case 1: too much to draw</h2><p><span class="notranslate">Hopaboo 3D</span> drew about a million triangles per frame, and roughly 600,000 of them were vegetables at the side of the track. We simplified the plant models, stopped drawing them beyond about 75 metres and shortened the ground. Nobody has missed a cabbage.</p><p><b>Lesson:</b> count triangles by group. The guilty group is often decoration.</p></section>
+<section class="card"><h2>Case 2: drawing the same thing again</h2><p><span class="notranslate">Lampo</span> is a flat puzzle, so we did not expect trouble. Yet the board, the village and the menu redrew every rounded shape in every frame, even when nothing moved. Now still shapes are painted once into an image, and only moving parts such as lights and fireflies are drawn live.</p><p><b>Lesson:</b> ask of every element, “did it change since the last frame?”</p></section>
+<section class="card"><h2>Case 3: memory that only grows</h2><p>The 3D game sometimes closed by itself. We switched settings on and off while it was running and watched memory. With one kind of edge smoothing (MSAA) it grew by about 16 MB every second on that phone, even in the menu. With a lighter method (FXAA) it stayed flat.</p><p><b>Lesson:</b> when you cannot explain a problem, change one setting at a time and write the numbers down.</p></section>
+<section class="card"><h2>Case 4: a frozen start</h2><p>The world was built in a single step that took over five seconds, and Android reported that the app was not responding. Now the loading screen appears first and the world is built in pieces behind it.</p></section>
+<section class="card"><h2>A routine to copy</h2><figure class="sketch"><ol class="flow"><li>Play for ten minutes on a cheap phone</li><li>Record frames and memory</li><li>Switch off one element</li><li>Measure again</li><li>Fix the biggest cost first</li></ol><figcaption>Repeat until the phone stays cool and steady.</figcaption></figure></section>
+<section class="card"><h2>Let the game adjust itself</h2><p><span class="notranslate">Hopaboo 3D</span> has several quality levels. When the frame rate falls it drops a level, and it remembers what suited that phone. A settings menu full of graphics words helps few players.</p></section>
+<section class="card"><h2>Mistakes to avoid</h2><ul><li><b>Optimising by feeling.</b> Measure first, or you may polish something that costs almost nothing.</li><li><b>Testing for one minute.</b> Heat and memory problems need time.</li><li><b>Keeping only the newest phone on your desk.</b></li></ul></section>
+<section class="card"><h2>Read next</h2><ul class="tiles"><li><a href="/guides/daily-missions.html">Daily missions that fit every player</a></li><li><a href="/guides/leaderboards.html">Leaderboards and friend races for small games</a></li><li><a href="/guides/cloud-saves.html">Cloud saves: keeping progress without losing it</a></li></ul></section>
+<section class="card accent"><h2>Working on something similar?</h2><p>Tell us where you are stuck. We reply within 1–2 working days.</p><p><a class="cta" style="background:var(--ink)" href="/start-project.html?type=game#request">Write to us</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/ideas/generator.html">Idea generator</a><a href="/guides/">Guides</a><a href="/start-project.html">Start a project</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a><a href="/delete-data.html">Delete your data</a><a href="/contact.html">Contact</a></div>
+  <p class="langs-note">🌐 Available in every language — this site is translated automatically into the language of your phone, tablet, computer or TV. You can also pick a language in the menu.</p>
+  <p>© 2026 Ova Corporation. All rights reserved.</p>
+</footer>
+<script src="/assets/site.js?v=202612261759" defer></script>
+</body>
+</html>

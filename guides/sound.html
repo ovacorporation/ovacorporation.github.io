@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612261759">
+<title>Sound design for small mobile games | Ova</title>
+<meta name="description" content="Plan sound effects and music for a mobile game: which actions need sound, rising combos, volume balance and settings. Example: Lampo.">
+<link rel="canonical" href="https://ovacorporation.com/guides/sound.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="Sound design for small mobile games | Ova">
+<meta property="og:description" content="Plan sound effects and music for a mobile game: which actions need sound, rising combos, volume balance and settings. Example: Lampo.">
+<meta property="og:url" content="https://ovacorporation.com/guides/sound.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="/styles.css?v=202612261759">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Sound design for small mobile games","description":"Plan sound effects and music for a mobile game: which actions need sound, rising combos, volume balance and settings. Example: Lampo.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ovacorporation.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://ovacorporation.com/guides/"},{"@type":"ListItem","position":3,"name":"Sound design for small mobile games","item":"https://ovacorporation.com/guides/sound.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/" aria-label="Ova Corporation home">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/#process">Process</a><a class="navcta" href="/contact.html">Contact</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › <span>Sound design for small mobile games</span></nav>
+<header class="doc-head"><p class="kicker">Game guides</p><h1>Sound design for small mobile games</h1><p class="meta"><span class="notranslate">Lampo</span> was silent until version 1.7. Adding sound changed how the same puzzle feels.</p></header>
+<main class="page"><section class="card"><h2>List actions before you look for sounds</h2><p>Walk through one round and note every moment the game answers the player. For <span class="notranslate">Lampo</span> the list came to 19 effects, among them pick up, place, not allowed, clear one, two or three lines, light a lantern, open a chest, new record.</p><p>Then mark each as frequent, occasional or rare. Frequent sounds must be short and quiet. Rare ones may celebrate.</p><div class="tbl"><table><thead><tr><th>Kind</th><th>Example in <span class="notranslate">Lampo</span></th><th>Character</th></tr></thead><tbody><tr><td data-h="Kind">Frequent</td><td data-h="Example in Lampo">Piece snaps over a square</td><td data-h="Character">A tiny, very quiet tick</td></tr><tr><td data-h="Kind">Occasional</td><td data-h="Example in Lampo">Line cleared</td><td data-h="Character">Bright and clear</td></tr><tr><td data-h="Kind">Rare</td><td data-h="Example in Lampo">New village</td><td data-h="Character">Longer and musical</td></tr></tbody></table></div></section>
+<section class="card"><h2>Make progress audible</h2><p>When several lanterns light up in a row, each plays a higher note from a five-note (pentatonic) scale. Notes from this scale sound pleasant together in almost any order, so the player can never create a wrong melody.</p><figure class="sketch"><svg viewBox="0 0 400 190" role="img" aria-label="Rising notes"><rect x="4" y="130" width="72" height="34" rx="8" fill="#ff7a1a" opacity="0.45"/><text x="40" y="184" font-size="13" text-anchor="middle" fill="#171717">Lantern 1</text><rect x="84" y="102" width="72" height="62" rx="8" fill="#ff7a1a" opacity="0.5800000000000001"/><text x="120" y="184" font-size="13" text-anchor="middle" fill="#171717">Lantern 2</text><rect x="164" y="74" width="72" height="90" rx="8" fill="#ff7a1a" opacity="0.71"/><text x="200" y="184" font-size="13" text-anchor="middle" fill="#171717">Lantern 3</text><rect x="244" y="46" width="72" height="118" rx="8" fill="#ff7a1a" opacity="0.8400000000000001"/><text x="280" y="184" font-size="13" text-anchor="middle" fill="#171717">Lantern 4</text><rect x="324" y="18" width="72" height="146" rx="8" fill="#ff7a1a" opacity="0.97"/><text x="360" y="184" font-size="13" text-anchor="middle" fill="#171717">Lantern 5</text></svg><figcaption>Each lantern sounds a little higher than the one before.</figcaption></figure><h3>Try it</h3><ol><li>Take one short, soft sound.</li><li>Play it at five rising pitches.</li><li>Connect them to a combo and start again from the lowest when the combo ends.</li></ol></section>
+<section class="card"><h2>Keep sounds from piling up</h2><p>If the same effect starts many times in an instant, it turns into noise. <span class="notranslate">Lampo</span> will not repeat a sound within 45 milliseconds. We also vary the pitch of the small tick slightly, so it does not sound like a machine.</p></section>
+<section class="card"><h2>Music that does not tire</h2><p>Our music is a calm one-minute loop. It fades in over four seconds after loading, sits below the effects and gets quieter while an ad plays. Listen to your own loop for twenty minutes while doing something else. If you notice where it starts again, work on the join.</p></section>
+<section class="card"><h2>You can make sounds with code</h2><p>We did not use recordings. A small script builds every <span class="notranslate">Lampo</span> sound from simple waves and saves them as files. The benefit is control: to make all effects softer, we change the script and run it again. For realistic sounds, such as footsteps or rain, recordings with a clear licence are the better choice.</p></section>
+<section class="card"><h2>Mistakes to avoid</h2><ul><li><b>One switch for everything.</b> Many people want effects without music, so offer two.</li><li><b>Information only in sound.</b> Many people play muted. Pair each sound with something visible.</li><li><b>Judging on headphones only.</b> Phone speakers lose low notes.</li><li><b>Unclear licences.</b> Keep a note of where each file came from.</li></ul></section>
+<section class="card"><h2>Read next</h2><ul class="tiles"><li><a href="/guides/difficulty-curve.html">How to build a difficulty curve players accept</a></li><li><a href="/guides/tutorial.html">Game tutorials that teach by doing</a></li><li><a href="/guides/touch-controls.html">Touch controls that feel right</a></li></ul></section>
+<section class="card accent"><h2>Working on something similar?</h2><p>Tell us where you are stuck. We reply within 1–2 working days.</p><p><a class="cta" style="background:var(--ink)" href="/start-project.html?type=game#request">Write to us</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/ideas/generator.html">Idea generator</a><a href="/guides/">Guides</a><a href="/start-project.html">Start a project</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a><a href="/delete-data.html">Delete your data</a><a href="/contact.html">Contact</a></div>
+  <p class="langs-note">🌐 Available in every language — this site is translated automatically into the language of your phone, tablet, computer or TV. You can also pick a language in the menu.</p>
+  <p>© 2026 Ova Corporation. All rights reserved.</p>
+</footer>
+<script src="/assets/site.js?v=202612261759" defer></script>
+</body>
+</html>

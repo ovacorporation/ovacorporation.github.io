@@ -288,3 +288,16 @@ a,button,select,summary,input[type=checkbox],input[type=radio]{touch-action:mani
 @media (max-width:980px){.grid.svc8{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.grid.svc8{grid-template-columns:1fr}}
 .grid.svc8 .svc:last-child{grid-column:auto}
+
+/* Guides */
+.sketch{margin:16px 0 18px;max-width:440px!important}.sketch svg{width:100%;height:auto;display:block}.sketch figcaption,.shot figcaption{color:var(--muted);font-size:.88rem;margin-top:8px}
+.card ol.flow{list-style:none;padding:0;margin:0}.card .flow li{background:var(--soft);border-radius:12px;padding:11px 14px;margin:0 0 22px;position:relative;font-weight:600}.flow li:not(:last-child)::after{content:"↓";position:absolute;left:18px;bottom:-23px;color:#c2510b}.card .flow li:last-child{margin-bottom:0}
+.shot{margin:16px 0 18px;max-width:260px!important}.shot.wide{max-width:640px!important}.shot img{width:100%;height:auto;border-radius:16px;border:1px solid #dcdcd8}
+.tbl{overflow-x:auto;margin:0 0 14px}.tbl table{border-collapse:collapse;width:100%}.tbl th,.tbl td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid #dcdcd8;overflow-wrap:break-word}
+.codeb{background:#0e0f14;color:#d6deeb;border-radius:12px;padding:14px 16px;overflow-x:auto;font-size:.86rem;line-height:1.6;margin:0 0 14px}
+@media(max-width:480px){.tbl thead{display:none}.tbl tr{display:block;padding:10px 0;border-bottom:1px solid #dcdcd8}.tbl td{display:block;border:0;padding:2px 0}.tbl td::before{content:attr(data-h) ": ";font-weight:700}}
+.deep{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:12px;max-width:none!important}
+.deep article{background:var(--soft);border-radius:16px;padding:18px 20px}.deep h3{margin:0 0 6px}.deep p{margin:0 0 10px}
+.ours{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px;max-width:none!important}
+.ours a{text-decoration:none;color:var(--ink)}.ours img{width:100%;height:auto;border-radius:14px;margin-bottom:8px}.ours b,.ours span{display:block}.ours span{color:var(--muted);font-size:.92rem}
+.card[id]{scroll-margin-top:90px}

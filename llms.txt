@@ -13,6 +13,28 @@
 - [Custom & desktop software](https://ovacorporation.com/services/custom-software.html): Software made for exactly how you work: internal tools, desktop apps, integrations and the maintenance to keep them running.
 - [Start a project](https://ovacorporation.com/start-project.html): request form for games, apps, websites and design
 
+## Guides
+- [How to build a difficulty curve players accept](https://ovacorporation.com/guides/difficulty-curve.html): Set reaction time, add dangers one at a time and check that every level can be won. Worked examples from a runner and a block puzzle.
+- [Game tutorials that teach by doing](https://ovacorporation.com/guides/tutorial.html): Plan a short interactive tutorial: one action per step, no danger, a skip button. With the real steps from Hopaboo 3D and Lampo.
+- [Touch controls that feel right](https://ovacorporation.com/guides/touch-controls.html): Input memory, late jumps, lifted pieces and taps versus drags: practical touch control settings for mobile games, with real values.
+- [Rewarded ads without annoying your players](https://ovacorporation.com/guides/rewarded-ads.html): Where to offer rewarded video ads, how to limit them and what to do when no ad loads. Rules taken from three published games.
+- [Making a mobile game run smoothly on cheap phones](https://ovacorporation.com/guides/phone-performance.html): How we found and fixed low frame rates, growing memory and a frozen launch on a mid-range Android phone. Steps you can repeat.
+- [Daily missions that fit every player](https://ovacorporation.com/guides/daily-missions.html): Design missions that adapt to each player: targets from recent rounds, rising rewards and a calm reset. With the real Hopaboo 3D tables.
+- [Leaderboards and friend races for small games](https://ovacorporation.com/guides/leaderboards.html): What to show on a leaderboard, how to handle player names and how two phones can race on the same random track.
+- [Cloud saves: keeping progress without losing it](https://ovacorporation.com/guides/cloud-saves.html): How to sync a mobile game save safely: local first, conflict questions, guest mode and a reinstall test. Lessons from Hopaboo 3D and Lampo.
+- [A Google Play page that explains your game](https://ovacorporation.com/guides/store-page.html): Write the title, short description and screenshots of a mobile game so a stranger understands it in seconds, then translate it safely.
+- [Sound design for small mobile games](https://ovacorporation.com/guides/sound.html): Plan sound effects and music for a mobile game: which actions need sound, rising combos, volume balance and settings. Example: Lampo.
+- [Google sign-in on Android: why it fails after launch](https://ovacorporation.com/guides/google-sign-in.html): Sign-in works on your phone but not for store users? Check the certificate, the consent screen and guest mode, in this order.
+- [App reminders people do not switch off](https://ovacorporation.com/guides/reminders.html): Rules for respectful notifications: when to ask, which hour to choose and what to write. Based on the reminder system in Hopaboo.
+- [Preparing an app for many languages](https://ovacorporation.com/guides/translation.html): Organise texts, build a language picker, avoid cut-off buttons and check translations. Practical notes from an app with 31 languages.
+- [In-app purchases: the cases tutorials skip](https://ovacorporation.com/guides/purchases.html): Pending payments, items already owned, lost connections and prices: how to make Android in-app purchases reliable, step by step.
+- [Testing an app on Google Play before launch](https://ovacorporation.com/guides/test-tracks.html): Internal, closed and production tracks explained, with a release routine and the preparation that saves you from rejected uploads.
+- [When your app crashes on a phone you do not own](https://ovacorporation.com/guides/crash-fixing.html): A method for rare crashes: read the report, look for the pattern, add a start-up guard and a safe mode. With a real graphics driver case.
+- [Refreshing old browser tabs after you update a website](https://ovacorporation.com/guides/auto-update.html): Visitors with an open tab see your old site. A tiny version file and a few lines of script fix it without disturbing anyone who is typing.
+- [Testing a website from watch size to TV size](https://ovacorporation.com/guides/every-screen.html): A repeatable way to test responsive pages at widths from 240 to 3840 pixels: find sideways scrolling, fix it and keep it fixed.
+- [A contact form for a website without a server](https://ovacorporation.com/guides/contact-form.html): Choose a form service, stop robots without puzzles, pre-fill the topic and test delivery. The setup used on this website.
+- [Getting a new website into search engines](https://ovacorporation.com/guides/getting-indexed.html): What to do in the first week: domain check, sitemap, Search Console, Bing and IndexNow. And why more pages are not the answer.
+
 ## Ideas
 - [Idea generator](https://ovacorporation.com/ideas/generator.html): free generator of game, app and website ideas
 - [All idea topics](https://ovacorporation.com/ideas/)

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612261759">
+<title>When your app crashes on a phone you do not own | Ova</title>
+<meta name="description" content="A method for rare crashes: read the report, look for the pattern, add a start-up guard and a safe mode. With a real graphics driver case.">
+<link rel="canonical" href="https://ovacorporation.com/guides/crash-fixing.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="When your app crashes on a phone you do not own | Ova">
+<meta property="og:description" content="A method for rare crashes: read the report, look for the pattern, add a start-up guard and a safe mode. With a real graphics driver case.">
+<meta property="og:url" content="https://ovacorporation.com/guides/crash-fixing.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="/styles.css?v=202612261759">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"When your app crashes on a phone you do not own","description":"A method for rare crashes: read the report, look for the pattern, add a start-up guard and a safe mode. With a real graphics driver case.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ovacorporation.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://ovacorporation.com/guides/"},{"@type":"ListItem","position":3,"name":"When your app crashes on a phone you do not own","item":"https://ovacorporation.com/guides/crash-fixing.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/" aria-label="Ova Corporation home">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/#process">Process</a><a class="navcta" href="/contact.html">Contact</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › <span>When your app crashes on a phone you do not own</span></nav>
+<header class="doc-head"><p class="kicker">App guides</p><h1>When your app crashes on a phone you do not own</h1><p class="meta">One crash report, one phone model, and nobody nearby who owns it. This is how we handled exactly that.</p></header>
+<main class="page"><section class="card"><h2>The case</h2><p>After an update of <span class="notranslate">Hopaboo 3D</span>, a report arrived from a new flagship phone. The game closed during loading, inside the phone’s own graphics driver. The phone we test on worked.</p><p>Three facts in the report were enough to begin:</p><ol><li><b>The version:</b> it happened only with the newest release, so something we had just changed was involved.</li><li><b>The place:</b> the graphics driver was preparing a shader, a small program that colours the picture.</li><li><b>The device:</b> a graphics chip much newer than ours.</li></ol><p>We had just introduced a lighter shader for weak phones. A powerful phone does not need it. So strong chips of that family went back to the previous one, which had caused no such report.</p></section>
+<section class="card"><h2>A guard for the next surprise</h2><p>We could not test every phone, so we taught the game to notice its own failed starts.</p><figure class="sketch"><ol class="flow"><li>Start: write a small marker file</li><li>Load the app</li><li>Menu is stable: delete the marker</li><li>Marker still there next time?</li><li>Start in a safer mode</li></ol><figcaption>If the app never reached the menu, the next start is more careful.</figcaption></figure><p>The first safer mode uses the older shader. If this fails too, the next one also switches off edge smoothing. The choice stays saved on that phone.</p><p>The same idea works outside games. A notes app can open without the last document if that document made it crash. A map app can start without its saved filters.</p></section>
+<section class="card"><h2>Reading a report without panic</h2><ul><li><b>Look at the newest version first.</b> Old crashes may be solved already.</li><li><b>Compare affected users, not only counts.</b> One person can crash fifty times.</li><li><b>Search for what they share:</b> model, Android version, language, free memory.</li><li><b>Separate a crash from a freeze.</b> “Not responding” usually means too much work in one step, often at start.</li></ul></section>
+<section class="card"><h2>Before writing the fix</h2><ol><li>State your guess in one sentence.</li><li>Say which fact would prove it wrong.</li><li>Make the smallest change that tests the guess.</li><li>Write down what you did. In three months you will ask yourself why that line is there.</li></ol></section>
+<section class="card"><h2>Mistakes to avoid</h2><ul><li><b>Rewriting half the app</b> because of a single report.</li><li><b>Calling it fixed too early.</b> Without that phone, you know it only when new versions stay quiet.</li><li><b>Hiding errors.</b> Catching everything and saying nothing turns a crash into lost data.</li><li><b>Leaving personal data in logs.</b></li></ul></section>
+<section class="card"><h2>Read next</h2><ul class="tiles"><li><a href="/guides/google-sign-in.html">Google sign-in on Android: why it fails after launch</a></li><li><a href="/guides/reminders.html">App reminders people do not switch off</a></li><li><a href="/guides/translation.html">Preparing an app for many languages</a></li></ul></section>
+<section class="card accent"><h2>Working on something similar?</h2><p>Tell us where you are stuck. We reply within 1–2 working days.</p><p><a class="cta" style="background:var(--ink)" href="/start-project.html?type=app#request">Write to us</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/">Home</a><a href="/#services">Services</a><a href="/ideas/">Ideas</a><a href="/ideas/generator.html">Idea generator</a><a href="/guides/">Guides</a><a href="/start-project.html">Start a project</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a><a href="/delete-data.html">Delete your data</a><a href="/contact.html">Contact</a></div>
+  <p class="langs-note">🌐 Available in every language — this site is translated automatically into the language of your phone, tablet, computer or TV. You can also pick a language in the menu.</p>
+  <p>© 2026 Ova Corporation. All rights reserved.</p>
+</footer>
+<script src="/assets/site.js?v=202612261759" defer></script>
+</body>
+</html>
