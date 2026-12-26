@@ -332,3 +332,8 @@ a,button,select,summary,input[type=checkbox],input[type=radio]{touch-action:mani
 }
 .logo,.code,.codeb{direction:ltr;text-align:left}
 a.mail{display:inline-block;max-width:100%}
+/* Code samples fit their box: the text gets smaller or wraps, never a scrollbar */
+.code{container-type:inline-size}
+.code pre{white-space:pre-wrap;overflow-wrap:anywhere;overflow:hidden;font-size:clamp(.7rem,calc((100cqw - 44px)/32),.92rem)}
+.codeb{white-space:pre-wrap;overflow-wrap:anywhere;overflow:hidden}
+@media(min-width:761px){.lang-slot{min-width:124px;min-height:44px}.lang-btn{width:100%}}

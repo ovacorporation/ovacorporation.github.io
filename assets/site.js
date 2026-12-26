@@ -33,7 +33,7 @@
   // Real pages exist in these languages; everything else is translated automatically by Google Translate.
   var REAL = ['en', 'ro', 'es', 'de', 'fr', 'pt'];
   var RTL = ' ar iw fa ur ps sd ug ckb yi dv ';
-  var TR = {"ro":["/","/services/ai-automation.html","/services/custom-software.html","/services/ecommerce.html","/services/game-development.html","/services/mobile-apps.html","/services/seo-promotion.html","/services/ui-ux-graphics.html","/services/web-backend.html","/process/idea.html","/process/prototype.html","/process/build.html","/process/launch.html","/contact.html","/guides/","/guides/phone-performance.html","/guides/google-sign-in.html","/guides/difficulty-curve.html","/guides/tutorial.html","/guides/touch-controls.html","/guides/rewarded-ads.html","/guides/daily-missions.html","/guides/leaderboards.html","/guides/cloud-saves.html","/guides/store-page.html","/guides/sound.html","/guides/reminders.html","/guides/translation.html","/guides/purchases.html","/guides/test-tracks.html","/guides/crash-fixing.html","/guides/auto-update.html","/guides/every-screen.html","/guides/contact-form.html","/guides/getting-indexed.html"]}; // filled by the build: addresses of the real pages per language
+  var TR = {"ro":["/","/services/ai-automation.html","/services/custom-software.html","/services/ecommerce.html","/services/game-development.html","/services/mobile-apps.html","/services/seo-promotion.html","/services/ui-ux-graphics.html","/services/web-backend.html","/process/idea.html","/process/prototype.html","/process/build.html","/process/launch.html","/contact.html","/guides/","/start-project.html","/privacy.html","/terms.html","/delete-data.html","/guides/phone-performance.html","/guides/google-sign-in.html","/guides/difficulty-curve.html","/guides/tutorial.html","/guides/touch-controls.html","/guides/rewarded-ads.html","/guides/daily-missions.html","/guides/leaderboards.html","/guides/cloud-saves.html","/guides/store-page.html","/guides/sound.html","/guides/reminders.html","/guides/translation.html","/guides/purchases.html","/guides/test-tracks.html","/guides/crash-fixing.html","/guides/auto-update.html","/guides/every-screen.html","/guides/contact-form.html","/guides/getting-indexed.html"]}; // filled by the build: addresses of the real pages per language
   var CODES = {}; ('en af sq am ar hy as ay az bm eu be bn bho bs bg ca ceb ny zh-CN zh-TW co hr cs da dv doi nl eo et ee tl fi fr fy gl ka de el gn gu ht ha haw iw hi hmn hu is ig ilo id ga it ja jw kn kk km rw gom ko kri ku ckb ky lo la lv ln lt lg lb mk mai mg ms ml mt mi mr mni-Mtei lus mn my ne no or om ps fa pl pt pa qu ro ru sm sa gd nso sr st sn sd si sk sl so es su sw sv tg ta tt te th ti ts tr tk ak uk ur ug uz vi cy xh yi yo zu').split(' ').forEach(function (c) { CODES[c.toLowerCase()] = c; });
   var PAGE = document.documentElement.lang || 'en';
   var UI = {
@@ -85,6 +85,54 @@
   var shown = auto || PAGE;                            // language the visitor sees now
   var T = UI[shown] || UI[PAGE] || UI.en;
   setCookieLang(auto);
+  // The browser's own translator (Chrome, Edge) must not translate a page that exists in the visitor's language
+  if (PAGE === 'en' && ((wanted !== 'en' && realUrl(wanted)) || (device && device !== 'en' && realUrl(device)))) {
+    document.documentElement.setAttribute('translate', 'no');
+    var nt = document.createElement('meta'); nt.name = 'google'; nt.content = 'notranslate'; document.head.appendChild(nt);
+  }
+  // Names stay as they are in every language, with a space on each side where the translation dropped it
+  var NAMES = /Hopaboo 3D: Bunny Runner|Hopaboo: Bunny Runner|Lampo: Cozy Block Puzzle|Hopaboo 3D|Hopaboo|Lampo|Ova Corporation/g;
+  function protectNames() {
+    var walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), found = [], n;
+    while ((n = walk.nextNode())) {
+      NAMES.lastIndex = 0;
+      if (NAMES.test(n.data) && !n.parentElement.closest('.notranslate,[translate=no],script,style,svg,option,textarea,title')) found.push(n);
+    }
+    found.forEach(function (t) {
+      var frag = document.createDocumentFragment(), at = 0;
+      t.data.replace(NAMES, function (m, i) {
+        frag.appendChild(document.createTextNode(t.data.slice(at, i)));
+        var e = document.createElement('span'); e.className = 'notranslate'; e.setAttribute('translate', 'no'); e.textContent = m;
+        frag.appendChild(e); at = i + m.length;
+      });
+      frag.appendChild(document.createTextNode(t.data.slice(at))); t.parentNode.replaceChild(frag, t);
+    });
+  }
+  function beside(e, dir) { // character next to the name, inside the same block
+    var block = e.closest('p,li,h1,h2,h3,h4,td,th,summary,figcaption,small,a.tile,div'), n = e;
+    while (n && n !== block) {
+      var s = dir < 0 ? n.previousSibling : n.nextSibling;
+      if (!s) { n = n.parentNode; continue; }
+      n = s; if (/^(BR|IMG|SVG|B|SPAN|A)$/i.test(n.nodeName) && getComputedStyle(n).display === 'block') return '';
+      var t = n.textContent; if (t) return dir < 0 ? t.slice(-1) : t.charAt(0);
+    }
+    return '';
+  }
+  function spaceNames() {
+    document.querySelectorAll('span.notranslate,a.mail.notranslate').forEach(function (e) {
+      if (e.children.length || e.closest('.nav,.fab,.lang-panel,.lang-hint')) return;
+      var name = e.textContent.trim(), a = /[\p{L}\p{N}.,;:!?)\]”»%]/u.test(beside(e, -1)) ? ' ' : '', b = /[\p{L}\p{N}(\[“„«–—]/u.test(beside(e, 1)) ? ' ' : '';
+      if (e.textContent !== a + name + b) e.textContent = a + name + b;
+    });
+  }
+  function watchNames() {
+    if (PAGE !== 'en' || !window.MutationObserver) return;
+    var timer = 0;
+    new MutationObserver(function () {
+      if (timer || !/translated-/.test(document.documentElement.className)) return;
+      timer = setTimeout(function () { timer = 0; spaceNames(); }, 60);
+    }).observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
 
   function loadTranslator() {
     if (window.__ovaGT) return; window.__ovaGT = true;
@@ -109,7 +157,7 @@
   }
   // Small message, never a redirect
   function buildHint() {
-    var want = chosen || device, url = want && want !== shown && REAL.indexOf(want) >= 0 && realUrl(want);
+    var want = wanted, url = want && want !== shown && REAL.indexOf(want) >= 0 && realUrl(want);
     if (!url || store('ova-hint-off') === want) return;
     var d = document.createElement('div'); d.className = 'lang-hint notranslate'; d.lang = want; d.setAttribute('translate', 'no');
     var a = document.createElement('a'); a.href = url; a.hreflang = want; a.textContent = UI[want].see;
@@ -120,6 +168,7 @@
     var nav = document.querySelector('.nav'); if (nav) nav.insertAdjacentElement('afterend', d);
   }
 
+  // The panel opens only when a person presses the button (mouse, finger or keyboard)
   function buildPicker() {
     var slot = document.querySelector('.lang-slot'); if (!slot) return;
     slot.classList.add('notranslate'); slot.setAttribute('translate', 'no');
@@ -235,7 +284,8 @@
       if (window.visualViewport) { visualViewport.removeEventListener('resize', fit); visualViewport.removeEventListener('scroll', fit); }
       input.value = ''; btn.focus();
     }
-    btn.addEventListener('click', function () { if (panel && !panel.hidden) close(); else open(); });
+    window.addEventListener('pagehide', function () { if (panel) { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); document.documentElement.classList.remove('lang-open'); } });
+    btn.addEventListener('click', function (e) { if (!e.isTrusted) return; if (panel && !panel.hidden) close(); else open(); });
   }
 
   /* ---------- 3. Navigation, floating contact, back to top ---------- */
@@ -267,7 +317,7 @@
         '<div class="fab-panel" id="fab-panel" role="dialog" aria-label="' + W.fabAria + '">' +
           '<p>' + W.help + '</p>' +
           '<a href="' + real('/contact.html') + '#form"><span aria-hidden="true">📝</span><span>' + W.send + '<small>' + W.sendS + '</small></span></a>' +
-          '<a href="/start-project.html#request"><span aria-hidden="true">🚀</span><span>' + W.start + '<small>' + W.startS + '</small></span></a>' +
+          '<a href="' + real('/start-project.html') + '#request"><span aria-hidden="true">🚀</span><span>' + W.start + '<small>' + W.startS + '</small></span></a>' +
           '<a class="notranslate-wrap" href="mailto:ova.corporation1@gmail.com"><span aria-hidden="true">✉️</span><span>' + W.mail + '<small class="notranslate" translate="no">ova.corporation1@gmail.com</small></span></a>' +
           '<a href="/ideas/generator.html"><span aria-hidden="true">💡</span><span>' + W.idea + '<small>' + W.ideaS + '</small></span></a>' +
         '</div>' +
@@ -294,7 +344,9 @@
     buildUI();
     buildPicker();
     buildHint();
+    watchNames();
     if (auto) {
+      protectNames();
       document.documentElement.setAttribute('data-translated', auto);
       if (RTL.indexOf(' ' + auto + ' ') >= 0) document.documentElement.dir = 'rtl';
       loadTranslator();
