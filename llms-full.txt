@@ -7,6 +7,9 @@
 - Hopaboo 3D: Bunny Runner (Android, Google Play: https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d)
 - Lampo: Cozy Block Puzzle (Android, Google Play: https://play.google.com/store/apps/details?id=com.ovacorporation.lampo)
 
+## Coming soon
+- Kittoodle: Cat Puzzle (Android, in testing, not yet public on Google Play): relaxing puzzle with very long cats, 330 levels, a daily challenge, 31 languages, no timer. https://ovacorporation.com/#kittoodle
+
 ## Services
 ### Game development
 URL: https://ovacorporation.com/services/game-development.html

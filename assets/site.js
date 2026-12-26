@@ -91,7 +91,7 @@
     var nt = document.createElement('meta'); nt.name = 'google'; nt.content = 'notranslate'; document.head.appendChild(nt);
   }
   // Names stay as they are in every language, with a space on each side where the translation dropped it
-  var NAMES = /Hopaboo 3D: Bunny Runner|Hopaboo: Bunny Runner|Lampo: Cozy Block Puzzle|Hopaboo 3D|Hopaboo|Lampo|Ova Corporation/g;
+  var NAMES = /Hopaboo 3D: Bunny Runner|Hopaboo: Bunny Runner|Lampo: Cozy Block Puzzle|Kittoodle: Cat Puzzle|Kittoodle|Hopaboo 3D|Hopaboo|Lampo|Ova Corporation/g;
   function protectNames() {
     var walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), found = [], n;
     while ((n = walk.nextNode())) {

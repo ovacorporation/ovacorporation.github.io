@@ -346,3 +346,15 @@ a.mail{display:inline-block;max-width:100%}
 @media(max-width:760px){.cform input,.cform select,.cform textarea{font-size:16px}.checks label{min-height:44px}.faq summary{padding:9px 0}}
 /* Buttons inside cards keep their own text colour */
 .page .card a.cta:not(.ghost),.page .card.dark a.cta:not(.ghost){color:var(--accent-ink)}
+/* Kittoodle on the home page */
+.kt{background:var(--card);border-radius:var(--radius);overflow:hidden}
+.kt-top{width:100%;height:auto;aspect-ratio:1024/500;object-fit:cover}
+.kt-body{display:grid;grid-template-columns:1.25fr 1fr;gap:12px 40px;padding:26px 28px 6px}
+.kt h3{margin:0;font-size:1.5rem}.kt p{margin:10px 0 0}.kt .kt-sub{margin-top:2px;color:var(--muted);font-weight:600}
+.kt ul{margin:0;padding-inline-start:20px}.kt li{margin:0 0 9px}
+.kt .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.kt .tags span{font-size:.8rem;font-weight:600;background:var(--soft);border-radius:999px;padding:5px 12px}
+.kt-shots{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;padding:20px 28px 0}.kt-shots img{width:100%;height:auto;border-radius:14px}
+.kt .kt-foot{margin:0;padding:18px 28px 24px;font-weight:600}
+@media(max-width:900px){.kt-body{grid-template-columns:1fr}.kt-shots{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.kt-body{padding:20px 18px 4px}.kt-shots{gap:8px;padding:16px 18px 0}.kt-shots img{border-radius:10px}.kt .kt-foot{padding:14px 18px 20px}}
+@media(max-width:300px){.kt-shots{grid-template-columns:repeat(2,1fr)}}
