@@ -331,3 +331,4 @@ a,button,select,summary,input[type=checkbox],input[type=radio]{touch-action:mani
   .lang-open,.lang-open body{overflow:hidden}
 }
 .logo,.code,.codeb{direction:ltr;text-align:left}
+a.mail{display:inline-block;max-width:100%}
