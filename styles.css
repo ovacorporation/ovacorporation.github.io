@@ -337,3 +337,8 @@ a.mail{display:inline-block;max-width:100%}
 .code pre{white-space:pre-wrap;overflow-wrap:anywhere;overflow:hidden;font-size:clamp(.7rem,calc((100cqw - 44px)/32),.92rem)}
 .codeb{white-space:pre-wrap;overflow-wrap:anywhere;overflow:hidden}
 @media(min-width:761px){.lang-slot{min-width:124px;min-height:44px}.lang-btn{width:100%}}
+/* Interactive tools on the game pages */
+.lab{background:var(--soft);border-radius:18px;padding:18px 20px;margin:16px 0 20px;max-width:640px}.lab h3{margin:0 0 10px}
+.lab .ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:10px 22px}.lab label{display:block;font-size:.95rem}.lab label span{display:block}
+.lab input[type=range]{width:100%;height:44px;margin:0;accent-color:#c2510b;cursor:pointer}.lab .res{margin:12px 0;font-size:1.05rem}.lab svg{width:100%;height:auto;display:block;background:#fff;border-radius:12px}.lab .small{font-size:.86rem;color:var(--muted);margin:8px 0 0}
+.lab canvas{display:block;width:100%;max-width:320px;height:auto;margin:0 auto;border-radius:14px;cursor:pointer;touch-action:manipulation}.lab canvas:focus-visible{outline:3px solid #c2510b;outline-offset:3px}
