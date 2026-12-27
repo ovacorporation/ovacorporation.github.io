@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta name="site-version" content="202612270003">
+<meta name="site-version" content="202612271150">
 <title>Endless runner games: design guide and 6 ideas | Ova</title>
 <meta name="description" content="How to design an endless runner: fair tracks, speed curves, forgiving jumps and phone performance, with real numbers from our two Hopaboo games and 6 ideas.">
 <link rel="canonical" href="https://ovacorporation.com/ideas/endless-runner-games.html">
@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap">
-<link rel="stylesheet" href="/styles.css?v=202612270003">
+<link rel="stylesheet" href="/styles.css?v=202612271150">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Endless runner games: how to design one that feels fair","description":"How to design an endless runner: fair tracks, speed curves, forgiving jumps and phone performance, with real numbers from our two Hopaboo games and 6 ideas.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-18","dateModified":"2026-12-26"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Should my first runner be 2D or 3D?","acceptedAnswer":{"@type":"Answer","text":"Start with 2D if you want to test an idea quickly: one button, one plane, fewer models. Choose 3D when changing lanes is the heart of the game. We made both, and 3D added a whole layer of work on models, camera and frame rate."}},{"@type":"Question","name":"Do I need a server?","acceptedAnswer":{"@type":"Answer","text":"Not for the core game. A runner can work fully offline. You need an online service only for leaderboards, friend races or saves shared between devices, and it is easier to add those once the run itself is fun."}},{"@type":"Question","name":"How do two friends race on the same track?","acceptedAnswer":{"@type":"Answer","text":"Give both phones the same random seed, so they generate the same obstacles. Keep a separate random generator for visual effects, otherwise a spark on one phone changes the track. Hopaboo 3D does this and shows the other racers as ghost bunnies."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ovacorporation.com/"},{"@type":"ListItem","position":2,"name":"Ideas","item":"https://ovacorporation.com/ideas/"},{"@type":"ListItem","position":3,"name":"Game ideas","item":"https://ovacorporation.com/ideas/#games"},{"@type":"ListItem","position":4,"name":"Endless runner games","item":"https://ovacorporation.com/ideas/endless-runner-games.html"}]}</script>
@@ -97,8 +97,8 @@
   </section>
   <section class="card" id="stages">
     <h2>Stages of the project</h2>
-    <ol><li><b>Grey boxes (1–3 weeks).</b> One character, one obstacle, one speed curve, no art. Continue only if people restart by themselves.</li><li><b>Fair track.</b> Row checks, difficulty layers and coin lines. Let a script play or generate thousands of rows and look for blocked ones.</li><li><b>First complete version (1–3 months in total).</b> Art, sound, tutorial, saved progress and a small shop.</li><li><b>Closed test.</b> Real phones, real strangers. Watch where they lose, not only what they say.</li><li><b>Online features (3–6 months or more in total).</b> Leaderboards, friend races, cloud saves, languages.</li></ol>
-    <p>These are planning ranges, not promises. The number of features changes them more than anything else.</p>
+    <ol><li><b>Grey boxes (less than 7 days).</b> One character, one obstacle, one speed curve, no art. Continue only if people restart by themselves.</li><li><b>Fair track.</b> Row checks, difficulty layers and coin lines. Let a script play or generate thousands of rows and look for blocked ones.</li><li><b>First complete version (at most 14 days in total).</b> Art, sound, tutorial, saved progress and a small shop.</li><li><b>Closed test.</b> Real phones, real strangers. Watch where they lose, not only what they say.</li><li><b>Online features (after the first version).</b> Leaderboards, friend races, cloud saves, languages.</li></ol>
+    <p>These are planning ranges, not promises. The amount of work and later changes can make them longer.</p>
   </section>
   <section class="card" id="mistakes">
     <h2>Mistakes to avoid</h2>
@@ -127,7 +127,7 @@
   </section>
   <section class="card accent">
     <h2>Have your own runner in mind?</h2>
-    <p>Describe the character and the one rule that makes it different. We reply within 1–2 working days.</p>
+    <p>Describe the character and the one rule that makes it different. We reply within 1–2 working days. Prices start under €100.</p>
     <p><a class="cta" style="background:var(--ink)" href="/start-project.html?type=game#request">Tell us about your runner</a></p>
   </section>
 </main>
@@ -137,6 +137,6 @@
   <p class="langs-note">🌐 Available in every language — this site is translated automatically into the language of your phone, tablet, computer or TV. You can also pick a language in the menu.</p>
   <p>© 2026 Ova Corporation. All rights reserved.</p>
 </footer>
-<script src="/assets/site.js?v=202612270003" defer></script>
+<script src="/assets/site.js?v=202612271150" defer></script>
 </body>
 </html>

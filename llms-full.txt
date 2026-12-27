@@ -50,8 +50,8 @@ Software made for exactly how you work: internal tools, desktop apps, integratio
 - Launch & grow: Store release, analytics and continuous updates keep the product growing after launch day. (https://ovacorporation.com/process/launch.html)
 
 ## FAQ
-- Cost: a small prototype can start under €1,000; after a request Ova Corporation sends a clear estimate.
-- Time: prototypes 1–3 weeks, a first release usually 1–3 months.
+- Cost: prices start under €100; the final price depends on the amount of work and on later changes. Ova Corporation sends a clear estimate before starting.
+- Time: a prototype takes less than 7 days and the first public version at most 14 days, depending on the amount of work and on later changes.
 - Ownership: the client owns the code and assets once the project is paid.
 - Clients: worldwide, remote, in English and Romanian.
 
