@@ -358,3 +358,7 @@ a.mail{display:inline-block;max-width:100%}
 @media(max-width:900px){.kt-body{grid-template-columns:1fr}.kt-shots{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:560px){.kt-body{padding:20px 18px 4px}.kt-shots{gap:8px;padding:16px 18px 0}.kt-shots img{border-radius:10px}.kt .kt-foot{padding:14px 18px 20px}}
 @media(max-width:300px){.kt-shots{grid-template-columns:repeat(2,1fr)}}
+.lang-btn[aria-busy=true]{opacity:.6}
+a,button,summary,label,.lp-row{touch-action:manipulation}
+/* older browsers: no logical positions, min() or clip-path */
+@supports not (inset-inline-end:0){.lang-panel{right:0;height:70vh}.lang-panel .lp-clear{right:1px}@media(max-width:760px){.lang-panel{left:0;right:0;height:100vh}}}

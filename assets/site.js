@@ -1,9 +1,12 @@
 /* Ova Corporation – shared site script
    1) Auto-update: every open tab reloads itself when a new site version is published.
    2) Automatic translation into the visitor's device language (phone, tablet, computer, TV, headset…),
-      with a language picker in the menu. Translation is done by Google Translate. */
+      with a language picker in the menu. Translation is done by Google Translate.
+   3) Speed: a service worker keeps pages on the device and the next pages are prepared in advance. */
 (function () {
   'use strict';
+  // Older browsers
+  if (window.NodeList && !NodeList.prototype.forEach) NodeList.prototype.forEach = Array.prototype.forEach;
 
   /* ---------- 1. Auto-update ---------- */
   var meta = document.querySelector('meta[name="site-version"]');
@@ -14,7 +17,7 @@
     return false;
   }
   function checkVersion() {
-    if (!V || !window.fetch) return;
+    if (!V || !window.fetch || document.hidden || document.prerendering) return;
     fetch('/version.json?t=' + Date.now(), { cache: 'no-store' })
       .then(function (r) { return r.json(); })
       .then(function (j) {
@@ -25,6 +28,7 @@
       }).catch(function () {});
   }
   checkVersion();
+  document.addEventListener('prerenderingchange', checkVersion);
   document.addEventListener('visibilitychange', function () { if (!document.hidden) checkVersion(); });
   window.addEventListener('focus', checkVersion);
   setInterval(checkVersion, 30000);
@@ -32,9 +36,9 @@
   /* ---------- 2. Languages ---------- */
   // Real pages exist in these languages; everything else is translated automatically by Google Translate.
   var REAL = ['en', 'ro', 'es', 'de', 'fr', 'pt'];
-  var RTL = ' ar iw fa ur ps sd ug ckb yi dv ';
+  var RTL = ' ar iw fa fa-AF ur ps sd ug ckb yi dv bal pa-Arab ms-Arab bm-Nkoo ';
   var TR = {"ro":["/","/services/ai-automation.html","/services/custom-software.html","/services/ecommerce.html","/services/game-development.html","/services/mobile-apps.html","/services/seo-promotion.html","/services/ui-ux-graphics.html","/services/web-backend.html","/process/idea.html","/process/prototype.html","/process/build.html","/process/launch.html","/contact.html","/guides/","/start-project.html","/privacy.html","/terms.html","/delete-data.html","/ideas/block-puzzle-games.html","/ideas/platformer-games.html","/ideas/match-3-games.html","/ideas/racing-games.html","/ideas/idle-clicker-games.html","/ideas/tower-defense-games.html","/ideas/word-games.html","/ideas/hyper-casual-games.html","/ideas/party-multiplayer-games.html","/ideas/endless-runner-games.html","/guides/phone-performance.html","/guides/google-sign-in.html","/guides/difficulty-curve.html","/guides/tutorial.html","/guides/touch-controls.html","/guides/rewarded-ads.html","/guides/daily-missions.html","/guides/leaderboards.html","/guides/cloud-saves.html","/guides/store-page.html","/guides/sound.html","/guides/reminders.html","/guides/translation.html","/guides/purchases.html","/guides/test-tracks.html","/guides/crash-fixing.html","/guides/auto-update.html","/guides/every-screen.html","/guides/contact-form.html","/guides/getting-indexed.html"]}; // filled by the build: addresses of the real pages per language
-  var CODES = {}; ('en af sq am ar hy as ay az bm eu be bn bho bs bg ca ceb ny zh-CN zh-TW co hr cs da dv doi nl eo et ee tl fi fr fy gl ka de el gn gu ht ha haw iw hi hmn hu is ig ilo id ga it ja jw kn kk km rw gom ko kri ku ckb ky lo la lv ln lt lg lb mk mai mg ms ml mt mi mr mni-Mtei lus mn my ne no or om ps fa pl pt pa qu ro ru sm sa gd nso sr st sn sd si sk sl so es su sw sv tg ta tt te th ti ts tr tk ak uk ur ug uz vi cy xh yi yo zu').split(' ').forEach(function (c) { CODES[c.toLowerCase()] = c; });
+  var CODES = {}; ('en af sq am ar hy as ay az bm eu be bn bho bs bg ca ceb ny zh-CN zh-TW co hr cs da dv doi nl eo et ee tl fi fr fy gl ka de el gn gu ht ha haw iw hi hmn hu is ig ilo id ga it ja jw kn kk km rw gom ko kri ku ckb ky lo la lv ln lt lg lb mk mai mg ms ml mt mi mr mni-Mtei lus mn my ne no or om ps fa pl pt pa qu ro ru sm sa gd nso sr st sn sd si sk sl so es su sw sv tg ta tt te th ti ts tr tk ak uk ur ug uz vi cy xh yi yo zu ab ace ach aa alz av awa ban bal bci ba btx bts bbc bem bew bik br bua yue ch ce chk cv crh crh-Latn fa-AF din dov dyu dz fo fj fon fr-CA fur ff gaa cnh hil hrx iba iu-Latn iu jam kac kl kr pam kha cgg kg ktu trp kv ltg lij li lmo luo mad mak ms-Arab mam gv mh mwr mfe chm min nhe ndc-ZW nr new bm-Nkoo nus oc os pag pap pt-PT pa-Arab kek rom rn se sg sat-Latn sat crs shn scn szl sus ss ty ber-Latn ber tet bo tiv tpi to lua tn tcy tum tyv udm ve vec war wo sah yua zap').split(' ').forEach(function (c) { CODES[c.toLowerCase()] = c; });
   var PAGE = document.documentElement.lang || 'en';
   var UI = {
     en: { see: 'View this page in English', close: 'Close', title: 'Choose a language', find: 'Search for a language', ph: 'Type a language…', clear: 'Clear search', none: 'No language found', device: 'Your device', recent: 'Recently chosen', main: 'Main languages', all: 'All languages', count: 'languages found', btn: 'Language' },
@@ -52,7 +56,7 @@
     if (t.indexOf('zh') === 0) return (/hant|tw|hk|mo/.test(t)) ? 'zh-TW' : 'zh-CN';
     if (t.indexOf('mni') === 0) return 'mni-Mtei';
     var base = t.split(/[-_]/)[0];
-    var alias = { he: 'iw', jv: 'jw', nb: 'no', nn: 'no', fil: 'tl', ji: 'yi', 'in': 'id', iw: 'iw', mo: 'ro', ber: null };
+    var alias = { he: 'iw', jv: 'jw', nb: 'no', nn: 'no', fil: 'tl', ji: 'yi', 'in': 'id', iw: 'iw', mo: 'ro', kok: 'gom', prs: 'fa-AF', tw: 'ak', nqo: 'bm-Nkoo' };
     if (alias.hasOwnProperty(base)) base = alias[base];
     if (!base) return null;
     return CODES[base] || null;
@@ -86,13 +90,21 @@
   var T = UI[shown] || UI[PAGE] || UI.en;
   setCookieLang(auto);
   // The browser's own translator (Chrome, Edge) must not translate a page that exists in the visitor's language
-  if (PAGE === 'en' && ((wanted !== 'en' && realUrl(wanted)) || (device && device !== 'en' && realUrl(device)))) {
+  // (never while our own translation is on: Google Translate obeys the same mark)
+  var guard = null;
+  if (PAGE === 'en' && !auto && ((wanted !== 'en' && realUrl(wanted)) || (device && device !== 'en' && realUrl(device)))) {
     document.documentElement.setAttribute('translate', 'no');
-    var nt = document.createElement('meta'); nt.name = 'google'; nt.content = 'notranslate'; document.head.appendChild(nt);
+    guard = document.createElement('meta'); guard.name = 'google'; guard.content = 'notranslate'; document.head.appendChild(guard);
+  }
+  function unguard() {
+    if (!guard) return;
+    guard.parentNode.removeChild(guard); guard = null; document.documentElement.removeAttribute('translate');
   }
   // Names stay as they are in every language, with a space on each side where the translation dropped it
   var NAMES = /Hopaboo 3D: Bunny Runner|Hopaboo: Bunny Runner|Lampo: Cozy Block Puzzle|Kittoodle: Cat Puzzle|Kittoodle|Hopaboo 3D|Hopaboo|Lampo|Ova Corporation/g;
+  var namesSafe = false;
   function protectNames() {
+    if (namesSafe) return; namesSafe = true;
     var walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), found = [], n;
     while ((n = walk.nextNode())) {
       NAMES.lastIndex = 0;
@@ -123,10 +135,13 @@
     }
     return '';
   }
+  var BEFORE, AFTER;
+  try { BEFORE = new RegExp('[\\p{L}\\p{N}.,;:!?)\\]”»%]', 'u'); AFTER = new RegExp('[\\p{L}\\p{N}(\\[“„«–—]', 'u'); }
+  catch (e) { BEFORE = /[^\s(\[“„«]/; AFTER = /[^\s.,;:!?)\]”»%]/; }
   function spaceNames() {
     document.querySelectorAll('span.notranslate,a.mail.notranslate').forEach(function (e) {
       if (e.children.length || e.closest('.nav,.fab,.lang-panel,.lang-hint')) return;
-      var name = e.textContent.trim(), a = /[\p{L}\p{N}.,;:!?)\]”»%]/u.test(beside(e, -1)) ? ' ' : '', b = /[\p{L}\p{N}(\[“„«–—]/u.test(beside(e, 1)) ? ' ' : '';
+      var name = e.textContent.trim(), a = BEFORE.test(beside(e, -1)) ? ' ' : '', b = AFTER.test(beside(e, 1)) ? ' ' : '';
       if (e.textContent !== a + name + b) e.textContent = a + name + b;
     });
   }
@@ -144,21 +159,53 @@
     var holder = document.createElement('div'); holder.id = 'google_translate_element'; holder.style.display = 'none';
     document.body.appendChild(holder);
     window.ovaTranslateInit = function () {
+      setCookieLang(auto);
       try { new google.translate.TranslateElement({ pageLanguage: 'en', autoDisplay: false }, 'google_translate_element'); } catch (e) {}
     };
-    var s = document.createElement('script');
-    s.src = 'https://translate.google.com/translate_a/element.js?cb=ovaTranslateInit';
-    s.async = true; document.body.appendChild(s);
+    var tries = 0;
+    (function add() {
+      var s = document.createElement('script');
+      s.src = 'https://' + (tries % 2 ? 'translate.googleapis.com' : 'translate.google.com') + '/translate_a/element.js?cb=ovaTranslateInit';
+      s.async = true; s.onerror = function () { s.parentNode.removeChild(s); if (++tries < 10) setTimeout(add, 250 * tries * tries); };
+      document.body.appendChild(s);
+    })();
+  }
+  // Is the page now shown in the language the visitor picked?
+  function translated(code) { return /translated-/.test(document.documentElement.className) && document.documentElement.lang === code; }
+  var turn = 0, onShown = null;
+  // Translate the open page at once, without loading it again
+  function switchTo(code) {
+    var mine = ++turn, root = document.documentElement, fired = 0, began = Date.now(), hint = document.querySelector('.lang-hint');
+    auto = shown = wanted = code; T = UI[code] || UI.en;
+    setCookieLang(code); unguard(); protectNames();
+    root.setAttribute('data-translated', code); root.dir = RTL.indexOf(' ' + code + ' ') >= 0 ? 'rtl' : 'ltr';
+    if (hint) hint.parentNode.removeChild(hint);
+    if (onShown) onShown(true);
+    loadTranslator();
+    (function push() {
+      if (mine !== turn) return;
+      if (translated(code)) { if (onShown) onShown(false); return; }
+      var c = document.querySelector('.goog-te-combo'), now = Date.now();
+      if (c && c.options.length > 1 && now - fired > 2500) {
+        fired = now; c.value = code;
+        var ev; try { ev = new Event('change', { bubbles: true }); } catch (e) { ev = document.createEvent('HTMLEvents'); ev.initEvent('change', true, true); }
+        c.dispatchEvent(ev);
+      }
+      if (now - began < 45000) setTimeout(push, 60); else if (onShown) onShown(false);
+    })();
   }
   function remember(code) {
     store('ova-lang', code);
+    var row = window.OvaLangs && OvaLangs.by[code]; store('ova-lang-name', code + '|' + (row ? row.native : ''));  // name for the button on the next pages
     var r = (store('ova-lang-recent') || '').split(',').filter(function (c) { return c && c !== code; });
     store('ova-lang-recent', [code].concat(r).slice(0, 4).join(','));
   }
   function choose(code) {
     remember(code);
     var url = realUrl(code) || (PAGE !== 'en' ? realUrl('en') : null);
-    if (url && url !== location.pathname) location.href = url; else location.reload();
+    if (url && url !== location.pathname) location.href = url;
+    else if (PAGE === 'en' && code !== 'en' && !realUrl(code) && !TR[code] && !TR[auto]) switchTo(code);
+    else location.reload();
   }
   // Small message, never a redirect
   function buildHint() {
@@ -180,6 +227,7 @@
     var OWN = { en: 'English', ro: 'Română', es: 'Español', de: 'Deutsch', fr: 'Français', pt: 'Português' };
     function ownName(c) {
       if (OWN[c]) return OWN[c];
+      var kept = (store('ova-lang-name') || '').split('|'); if (kept[0] === c && kept[1]) return kept[1];
       try { var t = { iw: 'he', jw: 'jv', tl: 'fil', 'zh-CN': 'zh-Hans', 'zh-TW': 'zh-Hant' }[c] || c; return new Intl.DisplayNames([t], { type: 'language', fallback: 'none' }).of(t) || c; } catch (e) { return c; }
     }
     var btn = document.createElement('button'), panel = null, input, list, status, empty, clear, opts = [], active = -1, L = null;
@@ -187,6 +235,11 @@
     btn.innerHTML = '<span aria-hidden="true">🌐</span><span class="lb-n"></span><span class="lb-v" aria-hidden="true">▾</span>';
     var nm = ownName(shown); btn.querySelector(".lb-n").textContent = nm; btn.setAttribute('aria-label', T.btn + ': ' + nm);
     slot.appendChild(btn);
+    onShown = function (busy) {
+      var n = ownName(shown); btn.querySelector('.lb-n').textContent = n; btn.setAttribute('aria-label', T.btn + ': ' + n);
+      btn.setAttribute('aria-busy', busy ? 'true' : 'false');
+      if (busy && panel) { close(); slot.removeChild(panel); panel = null; ready = false; L = null; }
+    };
 
     function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
     function build() {
@@ -276,7 +329,10 @@
       fit(); if (window.visualViewport) { visualViewport.addEventListener('resize', fit); visualViewport.addEventListener('scroll', fit); }
       document.addEventListener('pointerdown', outside);
       if (window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches) input.focus(); else panel.querySelector('.lp-shut').focus();
+      if (PAGE === 'en') { unguard(); loadTranslator(); }  // ready before a language is picked
+      else warm([realUrl('en')]);
       if (L) { render(); return; }
+      if (window.OvaLangs) { L = window.OvaLangs; L.init(shown, prefs[0]); render(); setTimeout(index, 30); return; }
       var s = document.createElement('script'); s.src = '/assets/langs.js?v=' + V;
       s.onload = function () { L = window.OvaLangs; L.init(shown, prefs[0]); render(); setTimeout(index, 30); };
       s.onerror = function () { s.remove(); close(); };
@@ -344,12 +400,47 @@
     }
   }
 
+  /* ---------- 4. Speed ---------- */
+  // Pages are kept on the device by /sw.js, so a click opens them from there, also on a very slow connection.
+  var net = navigator.connection || {}, SW = 'serviceWorker' in navigator && location.protocol === 'https:' || 'serviceWorker' in navigator && /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  function warm(urls) {
+    if (!SW) return;
+    navigator.serviceWorker.ready.then(function (r) { if (r.active) r.active.postMessage({ warm: urls.filter(Boolean) }); }).catch(function () {});
+  }
+  function pageOf(a) { // address worth preparing, or null
+    if (!a || !a.href || a.host !== location.host || a.search || a.target === '_blank' || /nofollow/.test(a.rel)) return null;
+    return /(\/|\.html)$/.test(a.pathname) && a.pathname !== location.pathname ? a.pathname : null;
+  }
+  function speed() {
+    if (SW) navigator.serviceWorker.register('/sw.js').catch(function () {});
+    // Chrome, Edge, Opera, Samsung: the page under the finger or mouse is drawn before the click ends
+    try {
+      if (HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) {
+        var r = document.createElement('script'); r.type = 'speculationrules';
+        r.textContent = JSON.stringify({ prerender: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/*\\?*' } }, { not: { selector_matches: '[rel~=nofollow]' } }, { not: { selector_matches: '[target=_blank]' } }] }, eagerness: 'moderate' }] });
+        document.head.appendChild(r);
+      }
+    } catch (e) {}
+    ['mouseover', 'touchstart', 'focusin'].forEach(function (n) {
+      document.addEventListener(n, function (e) { var a = e.target.closest && e.target.closest('a'), p = pageOf(a); if (p) warm([p]); }, { passive: true });
+    });
+    if (net.saveData) return;
+    function links() {
+      var seen = {}, out = [];
+      document.querySelectorAll('.nav a,.fab a,main a,a').forEach(function (a) { var p = pageOf(a); if (p && !seen[p]) { seen[p] = 1; out.push(p); } });
+      warm(out.slice(0, /2g/.test(net.effectiveType || '') ? 12 : 40));
+    }
+    function later() { setTimeout(links, 1200); }
+    if (document.readyState === 'complete') later(); else window.addEventListener('load', later);
+  }
+
   function start() {
     fixLinks();
     buildUI();
     buildPicker();
     buildHint();
     watchNames();
+    speed();
     if (auto) {
       protectNames();
       document.documentElement.setAttribute('data-translated', auto);
