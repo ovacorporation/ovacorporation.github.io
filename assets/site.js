@@ -265,8 +265,8 @@
     function row(l) {
       var o = el('div', 'lp-row'); o.id = 'lang-o' + opts.length; o.setAttribute('role', 'option'); o.setAttribute('data-code', l.code);
       o.setAttribute('aria-selected', l.code === shown ? 'true' : 'false');
-      var a = el('span', 'a', l.native); a.lang = l.code; a.dir = l.rtl ? 'rtl' : 'ltr'; o.appendChild(a);
-      if (l.label.toLowerCase() !== l.native.toLowerCase()) o.appendChild(el('span', 'b', l.label));
+      o.appendChild(el('span', 'a', l.label));
+      if (l.label.toLowerCase() !== l.native.toLowerCase()) { var b = el('span', 'b', l.native); b.lang = l.code; b.dir = l.rtl ? 'rtl' : 'ltr'; o.appendChild(b); }
       opts.push(o); return o;
     }
     function group(title, items) {
@@ -285,8 +285,8 @@
       list.textContent = ''; opts = []; active = -1; clear.hidden = !input.value;
       if (!q) {
         var seen = {}, take = function (codes) { return codes.filter(function (c) { return c && L.by[c] && !seen[c] && (seen[c] = 1); }).map(function (c) { return L.by[c]; }); };
-        group(T.device, take([device])); group(T.recent, take((store('ova-lang-recent') || '').split(','))); group(T.main, take(L.main));
-        group(T.all, L.all.filter(function (l) { return !seen[l.code]; }).sort(function (a, b) { return a.label.localeCompare(b.label, PAGE); }));
+        group(T.device, take([device]));
+        group(T.all, take(['en']).concat(L.all.filter(function (l) { return !seen[l.code]; }).sort(function (a, b) { return a.label.localeCompare(b.label, UI[shown] ? shown : 'en'); })));
         status.textContent = '';
       } else {
         L.search(q).forEach(function (l) { list.appendChild(row(l)); });
