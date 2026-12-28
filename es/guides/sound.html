@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612282217">
+<title>Diseño de sonido para juegos móviles pequeños | Ova</title>
+<meta name="description" content="Planifica los efectos y la música de un juego móvil: qué acciones necesitan sonido, combos ascendentes, equilibrio de volumen y ajustes. Ejemplo: Lampo.">
+<link rel="canonical" href="https://ovacorporation.com/es/guides/sound.html">
+<!-- hreflang -->
+<link rel="alternate" hreflang="en" href="https://ovacorporation.com/guides/sound.html">
+<link rel="alternate" hreflang="ro" href="https://ovacorporation.com/ro/guides/sound.html">
+<link rel="alternate" hreflang="es" href="https://ovacorporation.com/es/guides/sound.html">
+<link rel="alternate" hreflang="de" href="https://ovacorporation.com/de/guides/sound.html">
+<link rel="alternate" hreflang="fr" href="https://ovacorporation.com/fr/guides/sound.html">
+<link rel="alternate" hreflang="pt" href="https://ovacorporation.com/pt/guides/sound.html">
+<link rel="alternate" hreflang="x-default" href="https://ovacorporation.com/guides/sound.html">
+<!-- /hreflang -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="Diseño de sonido para juegos móviles pequeños | Ova">
+<meta property="og:description" content="Planifica los efectos y la música de un juego móvil: qué acciones necesitan sonido, combos ascendentes, equilibrio de volumen y ajustes. Ejemplo: Lampo.">
+<meta property="og:url" content="https://ovacorporation.com/es/guides/sound.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin></noscript>
+<link rel="stylesheet" href="/styles.css?v=202612282217">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Diseño de sonido para juegos móviles pequeños","description":"Planifica los efectos y la música de un juego móvil: qué acciones necesitan sonido, combos ascendentes, equilibrio de volumen y ajustes. Ejemplo: Lampo.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"es"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://ovacorporation.com/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://ovacorporation.com/es/guides/"},{"@type":"ListItem","position":3,"name":"Diseño de sonido para juegos móviles pequeños","item":"https://ovacorporation.com/es/guides/sound.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/es/" aria-label="Página de inicio de Ova Corporation">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/es/">Inicio</a><a href="/es/#services">Servicios</a><a href="/es/ideas/">Ideas</a><a href="/es/#process">Proceso</a><a class="navcta" href="/es/contact.html">Contacto</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Ruta de navegación"><a href="/es/">Inicio</a> › <a href="/es/guides/">Guías</a> › <span>Diseño de sonido para juegos móviles pequeños</span></nav>
+<header class="doc-head"><p class="kicker">Guías de juegos</p><h1>Diseño de sonido para juegos móviles pequeños</h1><p class="meta"><span class="notranslate">Lampo</span> fue mudo hasta la versión 1.7. Añadir sonido cambió las sensaciones del mismo puzle.</p></header>
+<main class="page"><section class="card"><h2>Enumera las acciones antes de buscar sonidos</h2><p>Recorre una ronda y anota cada momento en que el juego responde al jugador. En <span class="notranslate">Lampo</span>, la lista llegó a 19 efectos; entre ellos, coger, colocar, no permitido, eliminar una, dos o tres líneas, encender un farol, abrir un cofre y nuevo récord.</p><p>Después, marca cada uno como frecuente, ocasional o raro. Los sonidos frecuentes deben ser cortos y discretos. Los raros pueden celebrar.</p><div class="tbl"><table><thead><tr><th>Tipo</th><th>Ejemplo en <span class="notranslate">Lampo</span></th><th>Carácter</th></tr></thead><tbody><tr><td data-h="Tipo">Frecuente</td><td data-h="Ejemplo en Lampo">La pieza encaja sobre una casilla</td><td data-h="Carácter">Un tic diminuto y muy discreto</td></tr><tr><td data-h="Tipo">Ocasional</td><td data-h="Ejemplo en Lampo">Línea eliminada</td><td data-h="Carácter">Brillante y claro</td></tr><tr><td data-h="Tipo">Raro</td><td data-h="Ejemplo en Lampo">Nuevo pueblo</td><td data-h="Carácter">Más largo y musical</td></tr></tbody></table></div></section>
+<section class="card"><h2>Haz que el progreso se oiga</h2><p>Cuando se encienden varios faroles seguidos, cada uno toca una nota más alta de una escala de cinco notas (pentatónica). Las notas de esta escala suenan bien juntas en casi cualquier orden, así que el jugador nunca puede crear una melodía equivocada.</p><figure class="sketch"><svg viewBox="0 0 400 190" role="img" aria-label="Notas ascendentes"><rect x="4" y="130" width="72" height="34" rx="8" fill="#ff7a1a" opacity="0.45"/><text x="40" y="184" font-size="13" text-anchor="middle" fill="#171717">Farol 1</text><rect x="84" y="102" width="72" height="62" rx="8" fill="#ff7a1a" opacity="0.5800000000000001"/><text x="120" y="184" font-size="13" text-anchor="middle" fill="#171717">Farol 2</text><rect x="164" y="74" width="72" height="90" rx="8" fill="#ff7a1a" opacity="0.71"/><text x="200" y="184" font-size="13" text-anchor="middle" fill="#171717">Farol 3</text><rect x="244" y="46" width="72" height="118" rx="8" fill="#ff7a1a" opacity="0.8400000000000001"/><text x="280" y="184" font-size="13" text-anchor="middle" fill="#171717">Farol 4</text><rect x="324" y="18" width="72" height="146" rx="8" fill="#ff7a1a" opacity="0.97"/><text x="360" y="184" font-size="13" text-anchor="middle" fill="#171717">Farol 5</text></svg><figcaption>Cada farol suena un poco más agudo que el anterior.</figcaption></figure><h3>Pruébalo</h3><ol><li>Toma un sonido corto y suave.</li><li>Reprodúcelo en cinco tonos ascendentes.</li><li>Asócialos a un combo y vuelve al más grave cuando el combo termine.</li></ol></section>
+<section class="card"><h2>Evita que los sonidos se amontonen</h2><p>Si el mismo efecto empieza muchas veces en un instante, se convierte en ruido. <span class="notranslate">Lampo</span> no repite un sonido en menos de 45 milisegundos. También variamos ligeramente el tono del pequeño tic, para que no parezca una máquina.</p></section>
+<section class="card"><h2>Música que no cansa</h2><p>Nuestra música es un bucle tranquilo de un minuto. Entra poco a poco durante cuatro segundos tras la carga, queda por debajo de los efectos y baja mientras se reproduce un anuncio. Escucha tu propio bucle durante veinte minutos mientras haces otra cosa. Si notas dónde vuelve a empezar, trabaja la unión.</p></section>
+<section class="card"><h2>Puedes crear sonidos con código</h2><p>No usamos grabaciones. Un pequeño script construye cada sonido de <span class="notranslate">Lampo</span> a partir de ondas simples y lo guarda como archivo. La ventaja es el control: para suavizar todos los efectos, cambiamos el script y lo volvemos a ejecutar. Para sonidos realistas, como pasos o lluvia, son mejores las grabaciones con una licencia clara.</p></section>
+<section class="card"><h2>Errores que conviene evitar</h2><ul><li><b>Un solo interruptor para todo.</b> Mucha gente quiere efectos sin música, así que ofrece dos.</li><li><b>Información solo en el sonido.</b> Mucha gente juega en silencio. Acompaña cada sonido con algo visible.</li><li><b>Juzgar solo con auriculares.</b> Los altavoces del teléfono pierden las notas graves.</li><li><b>Licencias poco claras.</b> Anota de dónde salió cada archivo.</li></ul></section>
+<section class="card"><h2>Sigue leyendo</h2><ul class="tiles"><li><a href="/es/guides/difficulty-curve.html">Cómo crear una curva de dificultad que los jugadores acepten</a></li><li><a href="/es/guides/tutorial.html">Tutoriales de juegos que enseñan con la práctica</a></li><li><a href="/es/guides/touch-controls.html">Controles táctiles que responden bien</a></li></ul></section>
+<section class="card accent"><h2>¿Trabajas en algo parecido?</h2><p>Cuéntanos dónde te has atascado. Respondemos en 1–2 días laborables.</p><p><a class="cta" style="background:var(--ink)" href="/es/start-project.html?type=game#request">Escríbenos</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/es/">Inicio</a><a href="/es/#services">Servicios</a><a href="/es/ideas/">Ideas</a><a href="/es/ideas/generator.html">Generador de ideas</a><a href="/es/guides/">Guías</a><a href="/es/start-project.html">Empieza un proyecto</a><a href="/es/privacy.html">Política de privacidad</a><a href="/es/terms.html">Términos de uso</a><a href="/es/delete-data.html">Elimina tus datos</a><a href="/es/contact.html">Contacto</a></div>
+  <p class="langs-note">🌐 Disponible en todos los idiomas: estás viendo la versión en español. En el menú encontrarás los demás idiomas; algunos se traducen automáticamente.</p>
+  <p>© 2026 Ova Corporation. Todos los derechos reservados.</p>
+</footer>
+<script>window.OVA_UI={"menu":"☰ Menú","shut":"✕ Cerrar","fab":"Contáctanos","fabAria":"Contáctanos","help":"¿Cómo podemos ayudarte?","send":"Envía un mensaje","sendS":"Formulario corto, respuesta en 1–2 días","start":"Empieza un proyecto","startS":"Juego, app, web o diseño","mail":"Envíanos un correo","idea":"Consigue una idea","ideaS":"Generador de ideas gratuito","top":"Volver arriba"}</script>
+<script src="/assets/site.js?v=202612282217" defer></script>
+</body>
+</html>

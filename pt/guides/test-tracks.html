@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612282217">
+<title>Testar uma aplicação no Google Play antes de lançar | Ova</title>
+<meta name="description" content="Os canais interno, fechado e de produção explicados, com uma rotina de lançamento e a preparação que te poupa a envios rejeitados.">
+<link rel="canonical" href="https://ovacorporation.com/pt/guides/test-tracks.html">
+<!-- hreflang -->
+<link rel="alternate" hreflang="en" href="https://ovacorporation.com/guides/test-tracks.html">
+<link rel="alternate" hreflang="ro" href="https://ovacorporation.com/ro/guides/test-tracks.html">
+<link rel="alternate" hreflang="es" href="https://ovacorporation.com/es/guides/test-tracks.html">
+<link rel="alternate" hreflang="de" href="https://ovacorporation.com/de/guides/test-tracks.html">
+<link rel="alternate" hreflang="fr" href="https://ovacorporation.com/fr/guides/test-tracks.html">
+<link rel="alternate" hreflang="pt" href="https://ovacorporation.com/pt/guides/test-tracks.html">
+<link rel="alternate" hreflang="x-default" href="https://ovacorporation.com/guides/test-tracks.html">
+<!-- /hreflang -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="Testar uma aplicação no Google Play antes de lançar | Ova">
+<meta property="og:description" content="Os canais interno, fechado e de produção explicados, com uma rotina de lançamento e a preparação que te poupa a envios rejeitados.">
+<meta property="og:url" content="https://ovacorporation.com/pt/guides/test-tracks.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin></noscript>
+<link rel="stylesheet" href="/styles.css?v=202612282217">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Testar uma aplicação no Google Play antes do lançamento","description":"Os canais interno, fechado e de produção explicados, com uma rotina de lançamento e a preparação que te poupa a envios rejeitados.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"pt"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://ovacorporation.com/pt/"},{"@type":"ListItem","position":2,"name":"Guias","item":"https://ovacorporation.com/pt/guides/"},{"@type":"ListItem","position":3,"name":"Testar uma aplicação no Google Play antes do lançamento","item":"https://ovacorporation.com/pt/guides/test-tracks.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/pt/" aria-label="Página inicial da Ova Corporation">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/pt/">Início</a><a href="/pt/#services">Serviços</a><a href="/pt/ideas/">Ideias</a><a href="/pt/#process">Processo</a><a class="navcta" href="/pt/contact.html">Contacto</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Caminho de navegação"><a href="/pt/">Início</a> › <a href="/pt/guides/">Guias</a> › <span>Testar uma aplicação no Google Play antes do lançamento</span></nav>
+<header class="doc-head"><p class="kicker">Guias de aplicações</p><h1>Testar uma aplicação no Google Play antes do lançamento</h1><p class="meta">A loja oferece vários canais de teste. Usados por ordem, apanham problemas que nunca aparecem no teu próprio telemóvel.</p></header>
+<main class="page"><section class="card"><h2>Para que serve cada canal</h2><div class="tbl"><table><thead><tr><th>Canal</th><th>Quem</th><th>Usa-o para</th></tr></thead><tbody><tr><td data-h="Canal">Interno</td><td data-h="Quem">Uma lista curta de pessoas que conheces</td><td data-h="Usa-o para">Verificar cada versão como uma instalação real da loja</td></tr><tr><td data-h="Canal">Fechado</td><td data-h="Quem">Um grupo maior de convidados</td><td data-h="Usa-o para">Telemóveis diferentes, primeiras opiniões</td></tr><tr><td data-h="Canal">Produção</td><td data-h="Quem">Toda a gente</td><td data-h="Usa-o para">O lançamento público</td></tr></tbody></table></div><p>O Google pede a muitas contas pessoais novas de programador que façam um teste fechado antes de poderem publicar: à data em que escrevemos, pelo menos 12 testadores durante 14 dias seguidos. As regras mudam, por isso lê o texto atual na Play Console e conta com estas semanas desde o início.</p></section>
+<section class="card"><h2>Porque importa instalar a partir da loja</h2><p>Uma aplicação copiada do teu computador é assinada de forma diferente de uma instalada a partir da loja. O início de sessão, as compras e os anúncios também se podem comportar de outra maneira. O problema de início de sessão que tivemos no <span class="notranslate">Lampo</span> era exatamente este: a versão instalada a partir da loja.</p></section>
+<section class="card"><h2>A nossa rotina de lançamento</h2><figure class="sketch"><ol class="flow"><li>Aumenta o número da versão</li><li>Gera e verifica o ficheiro</li><li>Teste interno num telemóvel real</li><li>Promove o mesmo ficheiro</li><li>Envia para análise</li><li>Acompanha os relatórios</li></ol><figcaption>O ficheiro que foi testado é o ficheiro que é publicado.</figcaption></figure><ol><li><b>Aumenta sempre o código da versão.</b> A loja recusa um número que já viu, mesmo de um rascunho que eliminaste.</li><li><b>Guarda o ficheiro anterior.</b> Podes precisar de comparar.</li><li><b>Escreve notas que orientem os testadores.</b> “Compra um chapéu, fecha o jogo e abre-o outra vez” traz melhores respostas do que “correção de erros”.</li><li><b>Promove, não voltes a gerar.</b> Uma nova compilação é uma aplicação nova, por testar.</li></ol></section>
+<section class="card"><h2>Prepara os formulários cedo</h2><p>Os envios são muitas vezes travados por respostas em falta e não por erros. Reúne isto antes da última noite:</p><ul><li>uma política de privacidade num endereço público;</li><li>uma página que explique como eliminar dados;</li><li>respostas sobre anúncios, o ID de publicidade e os dados recolhidos;</li><li>o questionário de classificação de conteúdo;</li><li>um ícone, uma imagem de destaque larga e capturas de ecrã reais.</li></ul></section>
+<section class="card"><h2>Obter opiniões úteis</h2><p>Faz três perguntas: onde paraste, o que esperavas, que telemóvel tens? “Gostas?” dá respostas educadas. Presta atenção a quem desistiu ao fim de um dia, porque sabe algo que os entusiastas não sabem.</p></section>
+<section class="card"><h2>Erros a evitar</h2><ul><li><b>Guardar a chave de assinatura num só lugar.</b> Faz uma cópia de segurança protegida.</li><li><b>Mudar dez coisas numa só versão.</b> Quando algo se estragar, não vais saber porquê.</li><li><b>Lançar mesmo antes das férias.</b> Está presente para os primeiros relatórios.</li></ul></section>
+<section class="card"><h2>Lê a seguir</h2><ul class="tiles"><li><a href="/pt/guides/crash-fixing.html">Quando a tua aplicação falha num telemóvel que não tens</a></li><li><a href="/pt/guides/google-sign-in.html">Início de sessão com o Google no Android: porque falha depois do lançamento</a></li><li><a href="/pt/guides/reminders.html">Lembretes que as pessoas não desligam</a></li></ul></section>
+<section class="card accent"><h2>Estás a trabalhar em algo parecido?</h2><p>Diz-nos onde ficaste preso. Respondemos em 1–2 dias úteis.</p><p><a class="cta" style="background:var(--ink)" href="/pt/start-project.html?type=app#request">Escreve-nos</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/pt/">Início</a><a href="/pt/#services">Serviços</a><a href="/pt/ideas/">Ideias</a><a href="/pt/ideas/generator.html">Gerador de ideias</a><a href="/pt/guides/">Guias</a><a href="/pt/start-project.html">Começar um projeto</a><a href="/pt/privacy.html">Política de Privacidade</a><a href="/pt/terms.html">Termos de Utilização</a><a href="/pt/delete-data.html">Eliminar os teus dados</a><a href="/pt/contact.html">Contacto</a></div>
+  <p class="langs-note">🌐 Disponível em todas as línguas: estás a ver a versão em português. No menu encontras as outras línguas, algumas delas traduzidas automaticamente.</p>
+  <p>© 2026 Ova Corporation. Todos os direitos reservados.</p>
+</footer>
+<script>window.OVA_UI={"menu":"☰ Menu","shut":"✕ Fechar","fab":"Contacta-nos","fabAria":"Contacta-nos","help":"Como podemos ajudar?","send":"Enviar uma mensagem","sendS":"Formulário curto, resposta em 1–2 dias","start":"Começar um projeto","startS":"Jogo, aplicação, site ou design","mail":"Envia-nos um email","idea":"Obter uma ideia","ideaS":"Gerador de ideias gratuito","top":"Voltar ao topo"}</script>
+<script src="/assets/site.js?v=202612282217" defer></script>
+</body>
+</html>

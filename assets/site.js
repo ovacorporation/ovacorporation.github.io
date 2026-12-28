@@ -37,7 +37,7 @@
   // Real pages exist in these languages; everything else is translated automatically by Google Translate.
   var REAL = ['en', 'ro', 'es', 'de', 'fr', 'pt'];
   var RTL = ' ar iw fa fa-AF ur ps sd ug ckb yi dv bal pa-Arab ms-Arab bm-Nkoo ';
-  var TR = {"ro":1}; // filled by the build: addresses of the real pages per language, 1 = every page
+  var TR = {"ro":1,"es":1,"de":1,"fr":1,"pt":1}; // filled by the build: addresses of the real pages per language, 1 = every page
   var CODES = {}; ('en af sq am ar hy as ay az bm eu be bn bho bs bg ca ceb ny zh-CN zh-TW co hr cs da dv doi nl eo et ee tl fi fr fy gl ka de el gn gu ht ha haw iw hi hmn hu is ig ilo id ga it ja jw kn kk km rw gom ko kri ku ckb ky lo la lv ln lt lg lb mk mai mg ms ml mt mi mr mni-Mtei lus mn my ne no or om ps fa pl pt pa qu ro ru sm sa gd nso sr st sn sd si sk sl so es su sw sv tg ta tt te th ti ts tr tk ak uk ur ug uz vi cy xh yi yo zu ab ace ach aa alz av awa ban bal bci ba btx bts bbc bem bew bik br bua yue ch ce chk cv crh crh-Latn fa-AF din dov dyu dz fo fj fon fr-CA fur ff gaa cnh hil hrx iba iu-Latn iu jam kac kl kr pam kha cgg kg ktu trp kv ltg lij li lmo luo mad mak ms-Arab mam gv mh mwr mfe chm min nhe ndc-ZW nr new bm-Nkoo nus oc os pag pap pt-PT pa-Arab kek rom rn se sg sat-Latn sat crs shn scn szl sus ss ty ber-Latn ber tet bo tiv tpi to lua tn tcy tum tyv udm ve vec war wo sah yua zap').split(' ').forEach(function (c) { CODES[c.toLowerCase()] = c; });
   var PAGE = document.documentElement.lang || 'en';
   var UI = {

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612282217">
+<title>Como fazer um jogo correr bem em telemóveis baratos | Ova</title>
+<meta name="description" content="Como encontrámos e corrigimos poucas imagens por segundo, memória a crescer e um arranque bloqueado num Android de gama média. Passos repetíveis.">
+<link rel="canonical" href="https://ovacorporation.com/pt/guides/phone-performance.html">
+<!-- hreflang -->
+<link rel="alternate" hreflang="en" href="https://ovacorporation.com/guides/phone-performance.html">
+<link rel="alternate" hreflang="ro" href="https://ovacorporation.com/ro/guides/phone-performance.html">
+<link rel="alternate" hreflang="es" href="https://ovacorporation.com/es/guides/phone-performance.html">
+<link rel="alternate" hreflang="de" href="https://ovacorporation.com/de/guides/phone-performance.html">
+<link rel="alternate" hreflang="fr" href="https://ovacorporation.com/fr/guides/phone-performance.html">
+<link rel="alternate" hreflang="pt" href="https://ovacorporation.com/pt/guides/phone-performance.html">
+<link rel="alternate" hreflang="x-default" href="https://ovacorporation.com/guides/phone-performance.html">
+<!-- /hreflang -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="Como fazer um jogo correr bem em telemóveis baratos | Ova">
+<meta property="og:description" content="Como encontrámos e corrigimos poucas imagens por segundo, memória a crescer e um arranque bloqueado num Android de gama média. Passos repetíveis.">
+<meta property="og:url" content="https://ovacorporation.com/pt/guides/phone-performance.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin></noscript>
+<link rel="stylesheet" href="/styles.css?v=202612282217">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Como fazer um jogo correr bem em telemóveis baratos","description":"Como encontrámos e corrigimos poucas imagens por segundo, memória a crescer e um arranque bloqueado num Android de gama média. Passos repetíveis.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"pt"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://ovacorporation.com/pt/"},{"@type":"ListItem","position":2,"name":"Guias","item":"https://ovacorporation.com/pt/guides/"},{"@type":"ListItem","position":3,"name":"Como fazer um jogo correr bem em telemóveis baratos","item":"https://ovacorporation.com/pt/guides/phone-performance.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/pt/" aria-label="Página inicial da Ova Corporation">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/pt/">Início</a><a href="/pt/#services">Serviços</a><a href="/pt/ideas/">Ideias</a><a href="/pt/#process">Processo</a><a class="navcta" href="/pt/contact.html">Contacto</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Caminho de navegação"><a href="/pt/">Início</a> › <a href="/pt/guides/">Guias</a> › <span>Como fazer um jogo correr bem em telemóveis baratos</span></nav>
+<header class="doc-head"><p class="kicker">Guias de jogos</p><h1>Como fazer um jogo correr bem em telemóveis baratos</h1><p class="meta">O nosso computador dizia que estava tudo bem. O telemóvel discordava.</p></header>
+<main class="page"><section class="card"><h2>O que medimos</h2><figure class="sketch"><svg viewBox="0 0 400 182" role="img" aria-label="Hopaboo 3D antes=19, Hopaboo 3D depois=38, Lampo antes=18, Lampo depois=60"><text x="0" y="15" font-size="14" fill="#171717">Hopaboo 3D antes</text><rect x="0" y="21" width="110.83333333333333" height="16" rx="4" fill="#b9b9b4"/><text x="118.83333333333333" y="34" font-size="14" font-weight="700" fill="#171717">19</text><text x="0" y="59" font-size="14" fill="#171717">Hopaboo 3D depois</text><rect x="0" y="65" width="221.66666666666666" height="16" rx="4" fill="#ff7a1a"/><text x="229.66666666666666" y="78" font-size="14" font-weight="700" fill="#171717">38</text><text x="0" y="103" font-size="14" fill="#171717">Lampo antes</text><rect x="0" y="109" width="105" height="16" rx="4" fill="#b9b9b4"/><text x="113" y="122" font-size="14" font-weight="700" fill="#171717">18</text><text x="0" y="147" font-size="14" fill="#171717">Lampo depois</text><rect x="0" y="153" width="350" height="16" rx="4" fill="#ff7a1a"/><text x="358" y="166" font-size="14" font-weight="700" fill="#171717">60</text></svg><figcaption>Imagens por segundo no mesmo telemóvel Android mais antigo, de gama média. Os valores são aproximados.</figcaption></figure><p>São dois jogos muito diferentes com dois problemas diferentes, e é por isso que se mede antes de corrigir.</p></section>
+<section class="card"><h2>Caso 1: demasiado para desenhar</h2><p>O <span class="notranslate">Hopaboo 3D</span> desenhava cerca de um milhão de triângulos por imagem, e uns 600 000 eram legumes ao lado da pista. Simplificámos os modelos das plantas, deixámos de as desenhar para lá de cerca de 75 metros e encurtámos o terreno. Ninguém sentiu a falta de uma couve.</p><p><b>Lição:</b> conta os triângulos por grupo. O grupo culpado é muitas vezes a decoração.</p></section>
+<section class="card"><h2>Caso 2: desenhar outra vez a mesma coisa</h2><p>O <span class="notranslate">Lampo</span> é um puzzle plano, por isso não esperávamos problemas. No entanto, o tabuleiro, a aldeia e o menu redesenhavam cada forma arredondada em cada imagem, mesmo quando nada se mexia. Agora as formas paradas são pintadas uma vez numa imagem, e só as partes que se movem, como luzes e pirilampos, são desenhadas em tempo real.</p><p><b>Lição:</b> pergunta a cada elemento: “mudou desde a última imagem?”</p></section>
+<section class="card"><h2>Caso 3: memória que só cresce</h2><p>Por vezes, o jogo 3D fechava-se sozinho. Ligámos e desligámos definições com o jogo a correr e observámos a memória. Com um tipo de suavização de contornos (MSAA), crescia cerca de 16 MB por segundo naquele telemóvel, até no menu. Com um método mais leve (FXAA), manteve-se estável.</p><p><b>Lição:</b> quando não consegues explicar um problema, muda uma definição de cada vez e escreve os números.</p></section>
+<section class="card"><h2>Caso 4: um arranque bloqueado</h2><p>O mundo era construído num só passo que demorava mais de cinco segundos, e o Android avisava que a aplicação não respondia. Agora o ecrã de carregamento aparece primeiro e o mundo é construído por partes atrás dele.</p></section>
+<section class="card"><h2>Uma rotina para copiar</h2><figure class="sketch"><ol class="flow"><li>Joga dez minutos num telemóvel barato</li><li>Regista as imagens por segundo e a memória</li><li>Desliga um elemento</li><li>Mede outra vez</li><li>Corrige primeiro o que custa mais</li></ol><figcaption>Repete até o telemóvel se manter fresco e estável.</figcaption></figure></section>
+<section class="card"><h2>Deixa o jogo ajustar-se sozinho</h2><p>O <span class="notranslate">Hopaboo 3D</span> tem vários níveis de qualidade. Quando as imagens por segundo caem, desce um nível, e memoriza o que resultou nesse telemóvel. Um menu de definições cheio de termos gráficos ajuda poucos jogadores.</p></section>
+<section class="card"><h2>Erros a evitar</h2><ul><li><b>Otimizar por palpite.</b> Mede primeiro, ou podes acabar a polir algo que quase não custa nada.</li><li><b>Testar durante um minuto.</b> Os problemas de calor e de memória precisam de tempo.</li><li><b>Ter na secretária só o telemóvel mais recente.</b></li></ul></section>
+<section class="card"><h2>Lê a seguir</h2><ul class="tiles"><li><a href="/pt/guides/daily-missions.html">Missões diárias à medida de cada jogador</a></li><li><a href="/pt/guides/leaderboards.html">Classificações e corridas entre amigos em jogos pequenos</a></li><li><a href="/pt/guides/cloud-saves.html">Jogos guardados na nuvem: manter o progresso sem o perder</a></li></ul></section>
+<section class="card accent"><h2>Estás a trabalhar em algo parecido?</h2><p>Diz-nos onde ficaste preso. Respondemos em 1–2 dias úteis.</p><p><a class="cta" style="background:var(--ink)" href="/pt/start-project.html?type=game#request">Escreve-nos</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/pt/">Início</a><a href="/pt/#services">Serviços</a><a href="/pt/ideas/">Ideias</a><a href="/pt/ideas/generator.html">Gerador de ideias</a><a href="/pt/guides/">Guias</a><a href="/pt/start-project.html">Começar um projeto</a><a href="/pt/privacy.html">Política de Privacidade</a><a href="/pt/terms.html">Termos de Utilização</a><a href="/pt/delete-data.html">Eliminar os teus dados</a><a href="/pt/contact.html">Contacto</a></div>
+  <p class="langs-note">🌐 Disponível em todas as línguas: estás a ver a versão em português. No menu encontras as outras línguas, algumas delas traduzidas automaticamente.</p>
+  <p>© 2026 Ova Corporation. Todos os direitos reservados.</p>
+</footer>
+<script>window.OVA_UI={"menu":"☰ Menu","shut":"✕ Fechar","fab":"Contacta-nos","fabAria":"Contacta-nos","help":"Como podemos ajudar?","send":"Enviar uma mensagem","sendS":"Formulário curto, resposta em 1–2 dias","start":"Começar um projeto","startS":"Jogo, aplicação, site ou design","mail":"Envia-nos um email","idea":"Obter uma ideia","ideaS":"Gerador de ideias gratuito","top":"Voltar ao topo"}</script>
+<script src="/assets/site.js?v=202612282217" defer></script>
+</body>
+</html>

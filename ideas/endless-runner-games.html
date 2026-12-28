@@ -4,14 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta name="site-version" content="202612282205">
+<meta name="site-version" content="202612282217">
 <title>Endless runner games: design guide and 6 ideas | Ova</title>
 <meta name="description" content="How to design an endless runner: fair tracks, speed curves, forgiving jumps and phone performance, with real numbers from our two Hopaboo games and 6 ideas.">
 <link rel="canonical" href="https://ovacorporation.com/ideas/endless-runner-games.html">
-<!-- limba --><script>(function(){try{var c=localStorage.getItem('ova-lang'),n=navigator,l=c||((n.languages&&n.languages[0])||n.language||'').toLowerCase().split('-')[0];if(' ro '.indexOf(' '+l+' ')>=0)location.replace('/'+l+location.pathname.replace(/index\.html$/,'')+location.search+location.hash)}catch(e){}})()</script><!-- /limba -->
+<!-- limba --><script>(function(){try{var c=localStorage.getItem('ova-lang'),n=navigator,l=c||((n.languages&&n.languages[0])||n.language||'').toLowerCase().split('-')[0];if(' ro es de fr pt '.indexOf(' '+l+' ')>=0)location.replace('/'+l+location.pathname.replace(/index\.html$/,'')+location.search+location.hash)}catch(e){}})()</script><!-- /limba -->
 <!-- hreflang -->
 <link rel="alternate" hreflang="en" href="https://ovacorporation.com/ideas/endless-runner-games.html">
 <link rel="alternate" hreflang="ro" href="https://ovacorporation.com/ro/ideas/endless-runner-games.html">
+<link rel="alternate" hreflang="es" href="https://ovacorporation.com/es/ideas/endless-runner-games.html">
+<link rel="alternate" hreflang="de" href="https://ovacorporation.com/de/ideas/endless-runner-games.html">
+<link rel="alternate" hreflang="fr" href="https://ovacorporation.com/fr/ideas/endless-runner-games.html">
+<link rel="alternate" hreflang="pt" href="https://ovacorporation.com/pt/ideas/endless-runner-games.html">
 <link rel="alternate" hreflang="x-default" href="https://ovacorporation.com/ideas/endless-runner-games.html">
 <!-- /hreflang -->
 <meta property="og:type" content="website">
@@ -32,7 +36,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin></noscript>
-<link rel="stylesheet" href="/styles.css?v=202612282205">
+<link rel="stylesheet" href="/styles.css?v=202612282217">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Endless runner games: how to design one that feels fair","description":"How to design an endless runner: fair tracks, speed curves, forgiving jumps and phone performance, with real numbers from our two Hopaboo games and 6 ideas.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-18","dateModified":"2026-12-26"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Should my first runner be 2D or 3D?","acceptedAnswer":{"@type":"Answer","text":"Start with 2D if you want to test an idea quickly: one button, one plane, fewer models. Choose 3D when changing lanes is the heart of the game. We made both, and 3D added a whole layer of work on models, camera and frame rate."}},{"@type":"Question","name":"Do I need a server?","acceptedAnswer":{"@type":"Answer","text":"Not for the core game. A runner can work fully offline. You need an online service only for leaderboards, friend races or saves shared between devices, and it is easier to add those once the run itself is fun."}},{"@type":"Question","name":"How do two friends race on the same track?","acceptedAnswer":{"@type":"Answer","text":"Give both phones the same random seed, so they generate the same obstacles. Keep a separate random generator for visual effects, otherwise a spark on one phone changes the track. Hopaboo 3D does this and shows the other racers as ghost bunnies."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ovacorporation.com/"},{"@type":"ListItem","position":2,"name":"Ideas","item":"https://ovacorporation.com/ideas/"},{"@type":"ListItem","position":3,"name":"Game ideas","item":"https://ovacorporation.com/ideas/#games"},{"@type":"ListItem","position":4,"name":"Endless runner games","item":"https://ovacorporation.com/ideas/endless-runner-games.html"}]}</script>
@@ -138,6 +142,6 @@
   <p class="langs-note">🌐 Available in every language — this site is translated automatically into the language of your phone, tablet, computer or TV. You can also pick a language in the menu.</p>
   <p>© 2026 Ova Corporation. All rights reserved.</p>
 </footer>
-<script src="/assets/site.js?v=202612282205" defer></script>
+<script src="/assets/site.js?v=202612282217" defer></script>
 </body>
 </html>

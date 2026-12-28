@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612282217">
+<title>Cloud-Speicherstände: Fortschritt sicher bewahren | Ova</title>
+<meta name="description" content="Spielstände sicher synchronisieren: zuerst lokal, Fragen bei Konflikten, Gastmodus und ein Test mit Neuinstallation. Lehren aus Hopaboo 3D und Lampo.">
+<link rel="canonical" href="https://ovacorporation.com/de/guides/cloud-saves.html">
+<!-- hreflang -->
+<link rel="alternate" hreflang="en" href="https://ovacorporation.com/guides/cloud-saves.html">
+<link rel="alternate" hreflang="ro" href="https://ovacorporation.com/ro/guides/cloud-saves.html">
+<link rel="alternate" hreflang="es" href="https://ovacorporation.com/es/guides/cloud-saves.html">
+<link rel="alternate" hreflang="de" href="https://ovacorporation.com/de/guides/cloud-saves.html">
+<link rel="alternate" hreflang="fr" href="https://ovacorporation.com/fr/guides/cloud-saves.html">
+<link rel="alternate" hreflang="pt" href="https://ovacorporation.com/pt/guides/cloud-saves.html">
+<link rel="alternate" hreflang="x-default" href="https://ovacorporation.com/guides/cloud-saves.html">
+<!-- /hreflang -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="Cloud-Speicherstände: Fortschritt sicher bewahren | Ova">
+<meta property="og:description" content="Spielstände sicher synchronisieren: zuerst lokal, Fragen bei Konflikten, Gastmodus und ein Test mit Neuinstallation. Lehren aus Hopaboo 3D und Lampo.">
+<meta property="og:url" content="https://ovacorporation.com/de/guides/cloud-saves.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin></noscript>
+<link rel="stylesheet" href="/styles.css?v=202612282217">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Cloud-Speicherstände: Fortschritt sichern, ohne ihn zu verlieren","description":"Spielstände sicher synchronisieren: zuerst lokal, Fragen bei Konflikten, Gastmodus und ein Test mit Neuinstallation. Lehren aus Hopaboo 3D und Lampo.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"de"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://ovacorporation.com/de/"},{"@type":"ListItem","position":2,"name":"Ratgeber","item":"https://ovacorporation.com/de/guides/"},{"@type":"ListItem","position":3,"name":"Cloud-Speicherstände: Fortschritt sichern, ohne ihn zu verlieren","item":"https://ovacorporation.com/de/guides/cloud-saves.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/de/" aria-label="Startseite von Ova Corporation">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/de/">Startseite</a><a href="/de/#services">Leistungen</a><a href="/de/ideas/">Ideen</a><a href="/de/#process">Ablauf</a><a class="navcta" href="/de/contact.html">Kontakt</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Brotkrümelnavigation"><a href="/de/">Startseite</a> › <a href="/de/guides/">Ratgeber</a> › <span>Cloud-Speicherstände: Fortschritt sichern, ohne ihn zu verlieren</span></nav>
+<header class="doc-head"><p class="kicker">Ratgeber zu Spielen</p><h1>Cloud-Speicherstände: Fortschritt sichern, ohne ihn zu verlieren</h1><p class="meta">Einen Spielstand zu verlieren tut mehr weh als jeder Bug. Die meisten Verluste entstehen aus guter Absicht: durch eine Synchronisierung, die zu eifrig war.</p></header>
+<main class="page"><section class="card"><h2>Speichere zuerst auf dem Handy</h2><p>Der lokale Spielstand ist der echte, die Cloud ist eine Kopie. In unseren Spielen wird jede Änderung sofort aufs Handy geschrieben. Der Upload wartet etwa 12 Sekunden, sodass aus zehn schnellen Änderungen ein Upload wird. Er läuft auch, wenn der Spieler die App verlässt.</p><figure class="sketch"><ol class="flow"><li>Etwas ändert sich</li><li>Aufs Handy schreiben</li><li>Ein paar Sekunden warten</li><li>Hochladen, falls angemeldet</li><li>Offline? Später versuchen</li></ol><figcaption>Das Spiel wartet nie auf das Internet.</figcaption></figure></section>
+<section class="card"><h2>Frag nach, wenn sich zwei Spielstände widersprechen</h2><p>Jemand spielt auf einem Tablet ohne Internet und danach auf einem Handy. Welcher Spielstand stimmt? Der neueste ist vielleicht der ärmste, und der reichste ist vielleicht alt. Unsere Spiele zeigen beide mit einfachen Angaben wie Rekord und Münzen, und der Spieler wählt einen aus.</p><h3>Was du neben dem Spielstand speichern solltest</h3><ol><li>Einen Zähler, der mit jeder Änderung wächst.</li><li>Eine kleine Zusammenfassung für den Auswahlbildschirm.</li><li>Ob dieses Handy schon mit diesem Konto verbunden war.</li></ol><p>Hat sich seit der letzten Synchronisierung nur eine Seite geändert, ist keine Frage nötig.</p></section>
+<section class="card"><h2>Lass die Leute wählen, und meine es ernst</h2><figure class="shot"><img decoding="async" src="/img/guides/lampo-menu.jpg" alt="Hauptmenü von Lampo mit dem ersten Dorf und der Taste „Spielen“" width="540" height="960" loading="lazy"><figcaption><span class="notranslate">Lampo</span> funktioniert als Gast vollständig. Das Konto ist eine Möglichkeit, keine Schranke.</figcaption></figure><p>Unsere erste Version stellte den Fortschritt nach einer Neuinstallation automatisch wieder her. Das klang hilfreich, nahm aber allen die Wahl, die neu anfangen wollten, und übersprang außerdem das Tutorial. Jetzt fragt das Spiel: Konto verbinden oder ohne spielen. Ein Gast bleibt Gast, bis er sich anders entscheidet.</p></section>
+<section class="card"><h2>Lass Geräteeinstellungen draußen</h2><p>Ton, Sprache und Grafikqualität gehören zum Gerät, nicht zum Spieler. Eine Qualitätsstufe, die zu einem starken Tablet passt, kann ein altes Handy zum Ruckeln bringen.</p></section>
+<section class="card"><h2>Teste diese fünf Fälle</h2><ol><li>Neues Handy, bestehendes Konto.</li><li>Neu installieren, dann als Gast spielen.</li><li>Zwei Geräte, beide offline verändert.</li><li>Abmelden, dann weiterspielen.</li><li>Die App eine Sekunde nach einem Gewinn schließen.</li></ol></section>
+<section class="card"><h2>Fehler, die du vermeiden solltest</h2><ul><li><b>Einen leeren Spielstand hochladen.</b> Direkt nach der Installation ist der lokale Fortschritt null. Schau in die Cloud, bevor du etwas sendest.</li><li><b>Mitten in einer Runde synchronisieren.</b> Warte auf das Menü.</li><li><b>Eine fehlgeschlagene Anmeldung zur Sackgasse machen.</b> Lass als Gast weiterspielen und biete die Verbindung später in den Einstellungen an.</li></ul></section>
+<section class="card"><h2>Lies als Nächstes</h2><ul class="tiles"><li><a href="/de/guides/store-page.html">Eine Google-Play-Seite, die dein Spiel erklärt</a></li><li><a href="/de/guides/sound.html">Sounddesign für kleine Handyspiele</a></li><li><a href="/de/guides/difficulty-curve.html">So entsteht eine Schwierigkeitskurve, die Spieler annehmen</a></li></ul></section>
+<section class="card accent"><h2>Arbeitest du an etwas Ähnlichem?</h2><p>Erzähl uns, wo du feststeckst. Wir antworten innerhalb von 1–2 Werktagen.</p><p><a class="cta" style="background:var(--ink)" href="/de/start-project.html?type=game#request">Schreib uns</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/de/">Startseite</a><a href="/de/#services">Leistungen</a><a href="/de/ideas/">Ideen</a><a href="/de/ideas/generator.html">Ideengenerator</a><a href="/de/guides/">Ratgeber</a><a href="/de/start-project.html">Projekt starten</a><a href="/de/privacy.html">Datenschutzerklärung</a><a href="/de/terms.html">Nutzungsbedingungen</a><a href="/de/delete-data.html">Deine Daten löschen</a><a href="/de/contact.html">Kontakt</a></div>
+  <p class="langs-note">🌐 Du liest gerade die deutsche Version. Weitere Sprachen findest du im Menü; einige davon sind automatisch übersetzt.</p>
+  <p>© 2026 Ova Corporation. Alle Rechte vorbehalten.</p>
+</footer>
+<script>window.OVA_UI={"menu":"☰ Menü","shut":"✕ Schließen","fab":"Kontakt","fabAria":"Kontakt","help":"Wie können wir helfen?","send":"Nachricht senden","sendS":"Kurzes Formular, Antwort in 1–2 Tagen","start":"Projekt starten","startS":"Spiel, App, Website oder Design","mail":"Schreib uns eine E-Mail","idea":"Idee holen","ideaS":"Kostenloser Ideengenerator","top":"Nach oben"}</script>
+<script src="/assets/site.js?v=202612282217" defer></script>
+</body>
+</html>

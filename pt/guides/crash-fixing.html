@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612282217">
+<title>Quando a aplicação falha num telemóvel que não tens | Ova</title>
+<meta name="description" content="Um método para falhas raras: lê o relatório, procura o padrão, junta uma proteção no arranque e um modo seguro. Com um caso real de driver gráfico.">
+<link rel="canonical" href="https://ovacorporation.com/pt/guides/crash-fixing.html">
+<!-- hreflang -->
+<link rel="alternate" hreflang="en" href="https://ovacorporation.com/guides/crash-fixing.html">
+<link rel="alternate" hreflang="ro" href="https://ovacorporation.com/ro/guides/crash-fixing.html">
+<link rel="alternate" hreflang="es" href="https://ovacorporation.com/es/guides/crash-fixing.html">
+<link rel="alternate" hreflang="de" href="https://ovacorporation.com/de/guides/crash-fixing.html">
+<link rel="alternate" hreflang="fr" href="https://ovacorporation.com/fr/guides/crash-fixing.html">
+<link rel="alternate" hreflang="pt" href="https://ovacorporation.com/pt/guides/crash-fixing.html">
+<link rel="alternate" hreflang="x-default" href="https://ovacorporation.com/guides/crash-fixing.html">
+<!-- /hreflang -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="Quando a aplicação falha num telemóvel que não tens | Ova">
+<meta property="og:description" content="Um método para falhas raras: lê o relatório, procura o padrão, junta uma proteção no arranque e um modo seguro. Com um caso real de driver gráfico.">
+<meta property="og:url" content="https://ovacorporation.com/pt/guides/crash-fixing.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin></noscript>
+<link rel="stylesheet" href="/styles.css?v=202612282217">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Quando a tua aplicação falha num telemóvel que não tens","description":"Um método para falhas raras: lê o relatório, procura o padrão, junta uma proteção no arranque e um modo seguro. Com um caso real de driver gráfico.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"pt"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://ovacorporation.com/pt/"},{"@type":"ListItem","position":2,"name":"Guias","item":"https://ovacorporation.com/pt/guides/"},{"@type":"ListItem","position":3,"name":"Quando a tua aplicação falha num telemóvel que não tens","item":"https://ovacorporation.com/pt/guides/crash-fixing.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/pt/" aria-label="Página inicial da Ova Corporation">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/pt/">Início</a><a href="/pt/#services">Serviços</a><a href="/pt/ideas/">Ideias</a><a href="/pt/#process">Processo</a><a class="navcta" href="/pt/contact.html">Contacto</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Caminho de navegação"><a href="/pt/">Início</a> › <a href="/pt/guides/">Guias</a> › <span>Quando a tua aplicação falha num telemóvel que não tens</span></nav>
+<header class="doc-head"><p class="kicker">Guias de aplicações</p><h1>Quando a tua aplicação falha num telemóvel que não tens</h1><p class="meta">Um relatório de falha, um modelo de telemóvel e ninguém por perto que o tenha. Foi assim que tratámos exatamente disso.</p></header>
+<main class="page"><section class="card"><h2>O caso</h2><p>Depois de uma atualização do <span class="notranslate">Hopaboo 3D</span>, chegou um relatório de um telemóvel novo, topo de gama. O jogo fechava durante o carregamento, dentro do próprio driver gráfico do telemóvel. No telemóvel em que testamos, funcionava.</p><p>Três factos do relatório chegaram para começar:</p><ol><li><b>A versão:</b> só acontecia com a mais recente, por isso estava envolvido algo que tínhamos acabado de mudar.</li><li><b>O lugar:</b> o driver gráfico estava a preparar um shader, um pequeno programa que dá cor à imagem.</li><li><b>O dispositivo:</b> um chip gráfico muito mais recente do que o nosso.</li></ol><p>Tínhamos acabado de introduzir um shader mais leve para telemóveis fracos. Um telemóvel potente não precisa dele. Por isso, os chips fortes dessa família voltaram ao anterior, que não tinha causado nenhum relatório destes.</p></section>
+<section class="card"><h2>Uma proteção para a próxima surpresa</h2><p>Não podíamos testar todos os telemóveis, por isso ensinámos o jogo a notar os seus próprios arranques falhados.</p><figure class="sketch"><ol class="flow"><li>Início: escreve um pequeno ficheiro marcador</li><li>Carrega a aplicação</li><li>Menu estável: apaga o marcador</li><li>O marcador ainda lá está da próxima vez?</li><li>Arranca num modo mais seguro</li></ol><figcaption>Se a aplicação nunca chegou ao menu, o arranque seguinte é mais cauteloso.</figcaption></figure><p>O primeiro modo seguro usa o shader mais antigo. Se este também falhar, o seguinte desliga ainda a suavização de contornos. A escolha fica guardada nesse telemóvel.</p><p>A mesma ideia funciona fora dos jogos. Uma aplicação de notas pode abrir sem o último documento, se foi esse documento que a fez falhar. Uma aplicação de mapas pode arrancar sem os filtros guardados.</p></section>
+<section class="card"><h2>Ler um relatório sem pânico</h2><ul><li><b>Olha primeiro para a versão mais recente.</b> As falhas antigas podem já estar resolvidas.</li><li><b>Compara os utilizadores afetados, não só os totais.</b> Uma pessoa pode ter cinquenta falhas.</li><li><b>Procura o que têm em comum:</b> modelo, versão do Android, língua, memória livre.</li><li><b>Separa uma falha de um bloqueio.</b> “Não responde” costuma significar demasiado trabalho num só passo, muitas vezes no arranque.</li></ul></section>
+<section class="card"><h2>Antes de escreveres a correção</h2><ol><li>Escreve a tua suposição numa frase.</li><li>Diz que facto provaria que está errada.</li><li>Faz a alteração mais pequena que teste a suposição.</li><li>Anota o que fizeste. Daqui a três meses vais perguntar-te porque está ali aquela linha.</li></ol></section>
+<section class="card"><h2>Erros a evitar</h2><ul><li><b>Reescrever metade da aplicação</b> por causa de um único relatório.</li><li><b>Dar por resolvido cedo de mais.</b> Sem aquele telemóvel, só tens a certeza quando as novas versões continuam sem queixas.</li><li><b>Esconder erros.</b> Apanhar tudo e não dizer nada transforma uma falha em dados perdidos.</li><li><b>Deixar dados pessoais nos registos.</b></li></ul></section>
+<section class="card"><h2>Lê a seguir</h2><ul class="tiles"><li><a href="/pt/guides/google-sign-in.html">Início de sessão com o Google no Android: porque falha depois do lançamento</a></li><li><a href="/pt/guides/reminders.html">Lembretes que as pessoas não desligam</a></li><li><a href="/pt/guides/translation.html">Preparar uma aplicação para muitas línguas</a></li></ul></section>
+<section class="card accent"><h2>Estás a trabalhar em algo parecido?</h2><p>Diz-nos onde ficaste preso. Respondemos em 1–2 dias úteis.</p><p><a class="cta" style="background:var(--ink)" href="/pt/start-project.html?type=app#request">Escreve-nos</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/pt/">Início</a><a href="/pt/#services">Serviços</a><a href="/pt/ideas/">Ideias</a><a href="/pt/ideas/generator.html">Gerador de ideias</a><a href="/pt/guides/">Guias</a><a href="/pt/start-project.html">Começar um projeto</a><a href="/pt/privacy.html">Política de Privacidade</a><a href="/pt/terms.html">Termos de Utilização</a><a href="/pt/delete-data.html">Eliminar os teus dados</a><a href="/pt/contact.html">Contacto</a></div>
+  <p class="langs-note">🌐 Disponível em todas as línguas: estás a ver a versão em português. No menu encontras as outras línguas, algumas delas traduzidas automaticamente.</p>
+  <p>© 2026 Ova Corporation. Todos os direitos reservados.</p>
+</footer>
+<script>window.OVA_UI={"menu":"☰ Menu","shut":"✕ Fechar","fab":"Contacta-nos","fabAria":"Contacta-nos","help":"Como podemos ajudar?","send":"Enviar uma mensagem","sendS":"Formulário curto, resposta em 1–2 dias","start":"Começar um projeto","startS":"Jogo, aplicação, site ou design","mail":"Envia-nos um email","idea":"Obter uma ideia","ideaS":"Gerador de ideias gratuito","top":"Voltar ao topo"}</script>
+<script src="/assets/site.js?v=202612282217" defer></script>
+</body>
+</html>

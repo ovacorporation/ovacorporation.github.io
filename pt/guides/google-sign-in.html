@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="site-version" content="202612282217">
+<title>Login com o Google no Android: porque falha na loja | Ova</title>
+<meta name="description" content="O início de sessão funciona no teu telemóvel, mas não para quem vem da loja? Verifica o certificado, o ecrã de consentimento e o modo convidado.">
+<link rel="canonical" href="https://ovacorporation.com/pt/guides/google-sign-in.html">
+<!-- hreflang -->
+<link rel="alternate" hreflang="en" href="https://ovacorporation.com/guides/google-sign-in.html">
+<link rel="alternate" hreflang="ro" href="https://ovacorporation.com/ro/guides/google-sign-in.html">
+<link rel="alternate" hreflang="es" href="https://ovacorporation.com/es/guides/google-sign-in.html">
+<link rel="alternate" hreflang="de" href="https://ovacorporation.com/de/guides/google-sign-in.html">
+<link rel="alternate" hreflang="fr" href="https://ovacorporation.com/fr/guides/google-sign-in.html">
+<link rel="alternate" hreflang="pt" href="https://ovacorporation.com/pt/guides/google-sign-in.html">
+<link rel="alternate" hreflang="x-default" href="https://ovacorporation.com/guides/google-sign-in.html">
+<!-- /hreflang -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ova Corporation">
+<meta property="og:title" content="Login com o Google no Android: porque falha na loja | Ova">
+<meta property="og:description" content="O início de sessão funciona no teu telemóvel, mas não para quem vem da loja? Verifica o certificado, o ecrã de consentimento e o modo convidado.">
+<meta property="og:url" content="https://ovacorporation.com/pt/guides/google-sign-in.html">
+<meta property="og:image" content="https://ovacorporation.com/img/hopaboo3d-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ova">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin></noscript>
+<link rel="stylesheet" href="/styles.css?v=202612282217">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Início de sessão com o Google no Android: porque falha depois do lançamento","description":"O início de sessão funciona no teu telemóvel, mas não para quem vem da loja? Verifica o certificado, o ecrã de consentimento e o modo convidado.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"pt"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://ovacorporation.com/pt/"},{"@type":"ListItem","position":2,"name":"Guias","item":"https://ovacorporation.com/pt/guides/"},{"@type":"ListItem","position":3,"name":"Início de sessão com o Google no Android: porque falha depois do lançamento","item":"https://ovacorporation.com/pt/guides/google-sign-in.html"}]}</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand notranslate" href="/pt/" aria-label="Página inicial da Ova Corporation">
+    <svg viewBox="0 0 300 100" class="logo" role="img" aria-label="Ova Corporation"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb341"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs>
+      <path d="M42 8C59 8 70 34 70 56C70 78 57 92 42 92C27 92 14 78 14 56C14 34 25 8 42 8Z" fill="url(#lg)"/>
+      <path d="M33 37 L58 54 L33 71Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
+      <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
+  </a>
+  <div class="links"><a href="/pt/">Início</a><a href="/pt/#services">Serviços</a><a href="/pt/ideas/">Ideias</a><a href="/pt/#process">Processo</a><a class="navcta" href="/pt/contact.html">Contacto</a><span class="lang-slot"></span></div>
+</nav>
+<nav class="crumbs" aria-label="Caminho de navegação"><a href="/pt/">Início</a> › <a href="/pt/guides/">Guias</a> › <span>Início de sessão com o Google no Android: porque falha depois do lançamento</span></nav>
+<header class="doc-head"><p class="kicker">Guias de aplicações</p><h1>Início de sessão com o Google no Android: porque falha depois do lançamento</h1><p class="meta">Funcionava durante o desenvolvimento e depois falhou para quem instalou a partir da loja. Já passámos por isso, e a culpa não era do código.</p></header>
+<main class="page"><section class="card"><h2>Causa 1: o certificado errado</h2><p>O Google verifica quem assinou a aplicação. Com a Assinatura de apps do Google Play, envias a aplicação com uma chave, e o Google Play assina a versão instalada com outra. A impressão digital nas tuas definições do Google Cloud tem de pertencer à chave que assinou a aplicação <b>instalada</b>.</p><p>No <span class="notranslate">Lampo</span>, tinha sido copiada para as definições a impressão digital errada. O início de sessão falhava com um vago erro de programador. Comparámo-la com o certificado da aplicação instalada a partir da loja, corrigimos o valor e não foi preciso publicar uma nova versão.</p><figure class="sketch"><ol class="flow"><li>A tua chave de envio</li><li>O Google Play volta a assinar</li><li>Aplicação no telemóvel do utilizador</li><li>É esta impressão digital que vai para as definições</li></ol><figcaption>Regista o certificado do fim da cadeia.</figcaption></figure><h3>Como verificar</h3><ol><li>Abre a página de assinatura da tua aplicação na Play Console.</li><li>Copia o SHA-1 da chave de assinatura da aplicação, não o da chave de envio.</li><li>Compara-o com o cliente Android no Google Cloud, carácter a carácter.</li><li>Dá algum tempo para a alteração ter efeito e depois testa com a versão da loja.</li></ol><p>Se também testas versões a partir do teu computador, cria um segundo cliente para essa chave.</p></section>
+<section class="card"><h2>Causa 2: o ecrã de consentimento ainda está em testes</h2><p>Um novo ecrã de consentimento começa em “Testes”. Nesse estado, só podem iniciar sessão as contas da tua lista de testes, e é por isso que te parece estar tudo bem. Preenche o nome da aplicação, a página inicial, a política de privacidade e os termos, e passa-o para produção antes do lançamento.</p></section>
+<section class="card"><h2>Não tranques a porta</h2><p>Mesmo com definições perfeitas, o início de sessão pode falhar: sem ligação, serviços do Google Play antigos, uma conta escolar com restrições. Uma aplicação que só mostra um botão de início de sessão é inútil nesse momento.</p><figure class="shot"><img decoding="async" src="/img/guides/lampo-menu.jpg" alt="Menu principal do Lampo, que também funciona sem conta" width="540" height="960" loading="lazy"><figcaption>O <span class="notranslate">Lampo</span> joga-se por completo sem conta.</figcaption></figure><ul><li>Oferece “continuar como convidado” com a mesma visibilidade.</li><li>Explica numa frase o que a conta acrescenta, como o progresso num telemóvel novo.</li><li>Coloca as opções de ligar a conta e de terminar a sessão nas Definições.</li><li>Trata um início de sessão falhado ou cancelado como “agora não”, não como um erro.</li></ul></section>
+<section class="card"><h2>Testa antes de publicares</h2><ol><li>Instala a partir de um teste interno na loja, não do teu computador.</li><li>Usa uma conta que não esteja em nenhuma lista de programadores.</li><li>Inicia sessão, termina a sessão, inicia sessão com outra conta.</li><li>Remove a aplicação, volta a instalá-la e vê o que regressa.</li></ol></section>
+<section class="card"><h2>Erros a evitar</h2><ul><li><b>Mudar o código antes de verificar as definições.</b></li><li><b>Pedir mais dados do que usas.</b> As permissões a mais assustam as pessoas e podem levar a uma análise mais demorada.</li><li><b>Pôr chaves secretas dentro da aplicação.</b> Tudo o que está no ficheiro da aplicação pode ser lido por outros.</li></ul></section>
+<section class="card"><h2>Lê a seguir</h2><ul class="tiles"><li><a href="/pt/guides/reminders.html">Lembretes que as pessoas não desligam</a></li><li><a href="/pt/guides/translation.html">Preparar uma aplicação para muitas línguas</a></li><li><a href="/pt/guides/purchases.html">Compras na aplicação: os casos que os tutoriais saltam</a></li></ul></section>
+<section class="card accent"><h2>Estás a trabalhar em algo parecido?</h2><p>Diz-nos onde ficaste preso. Respondemos em 1–2 dias úteis.</p><p><a class="cta" style="background:var(--ink)" href="/pt/start-project.html?type=app#request">Escreve-nos</a></p></section></main>
+<footer class="foot">
+  <div class="fb notranslate">Ova Corporation</div>
+  <div class="fl"><a href="/pt/">Início</a><a href="/pt/#services">Serviços</a><a href="/pt/ideas/">Ideias</a><a href="/pt/ideas/generator.html">Gerador de ideias</a><a href="/pt/guides/">Guias</a><a href="/pt/start-project.html">Começar um projeto</a><a href="/pt/privacy.html">Política de Privacidade</a><a href="/pt/terms.html">Termos de Utilização</a><a href="/pt/delete-data.html">Eliminar os teus dados</a><a href="/pt/contact.html">Contacto</a></div>
+  <p class="langs-note">🌐 Disponível em todas as línguas: estás a ver a versão em português. No menu encontras as outras línguas, algumas delas traduzidas automaticamente.</p>
+  <p>© 2026 Ova Corporation. Todos os direitos reservados.</p>
+</footer>
+<script>window.OVA_UI={"menu":"☰ Menu","shut":"✕ Fechar","fab":"Contacta-nos","fabAria":"Contacta-nos","help":"Como podemos ajudar?","send":"Enviar uma mensagem","sendS":"Formulário curto, resposta em 1–2 dias","start":"Começar um projeto","startS":"Jogo, aplicação, site ou design","mail":"Envia-nos um email","idea":"Obter uma ideia","ideaS":"Gerador de ideias gratuito","top":"Voltar ao topo"}</script>
+<script src="/assets/site.js?v=202612282217" defer></script>
+</body>
+</html>
