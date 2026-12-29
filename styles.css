@@ -393,3 +393,9 @@ a.more{display:inline-block;margin-top:10px;padding:6px 0;font-weight:700;font-s
 @media(min-width:761px) and (max-width:1080px){.links{gap:0}.links a{padding:8px 9px;font-size:.88rem}.logo{height:40px}}
 .stats>*:nth-child(2) span{opacity:1}
 @media(min-width:761px) and (max-width:830px){.links a{padding:8px 6px;font-size:.82rem}.links .navcta{padding:8px 10px}.nav{padding-left:12px;padding-right:12px;gap:6px}.lang-btn{padding:7px 9px;font-size:.88rem}}
+.cform button[aria-disabled=true]{opacity:.65;cursor:progress}
+.form-ok{background:var(--soft);border-radius:16px;padding:28px 24px;outline:none}
+.form-ok h3{margin:0 0 8px;font-size:1.35rem}
+.form-ok p{margin:0}
+.form-err{margin:0;padding:12px 14px;border-radius:12px;border:1px solid #c0392b;background:#fdecea;color:#7a1c12;overflow-wrap:anywhere}
+.form-err a{color:inherit;font-weight:700}

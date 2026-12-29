@@ -350,7 +350,7 @@
   }
 
   /* ---------- 3. Navigation, floating contact, back to top ---------- */
-  var W = window.OVA_UI || { menu: '☰ Menu', shut: '✕ Close', fab: 'Contact us', fabAria: 'Contact us', help: 'How can we help?', send: 'Send a message', sendS: 'Short form, reply in 1–2 days', start: 'Start a project', startS: 'Game, app, website or design', mail: 'Email us', idea: 'Get an idea', ideaS: 'Free idea generator', top: 'Back to top' };
+  var W = window.OVA_UI || { menu: '☰ Menu', shut: '✕ Close', fab: 'Contact us', fabAria: 'Contact us', help: 'How can we help?', send: 'Send a message', sendS: 'Short form, reply in 1–2 days', start: 'Start a project', startS: 'Game, app, website or design', mail: 'Email us', idea: 'Get an idea', ideaS: 'Free idea generator', top: 'Back to top', sending: 'Sending…', sent: 'Message sent ✓', sentS: 'Thank you! We’ll reply by email, usually within 1–2 working days.', fail: 'Your message was not sent. Your text is still here: try again in a minute, or write to us at' };
   // Links lead to the real page in the visitor's language, when there is one
   function real(path) { var l = PAGE !== 'en' ? PAGE : wanted; return TR[l] && (TR[l] === 1 || TR[l].indexOf(path) >= 0) ? '/' + l + path : path; }
   function fixLinks() {
@@ -400,6 +400,35 @@
     }
   }
 
+  // Forms are sent without leaving the page: the visitor sees the result at once and never loses the text
+  function forms() {
+    if (!window.fetch || !window.FormData) return; // very old browsers send the form the classic way
+    document.querySelectorAll('.cform').forEach(function (f) {
+      var btn = f.querySelector('[type=submit]'), label, busy = false, note;
+      f.addEventListener('submit', function (e) {
+        e.preventDefault(); if (busy) return;
+        var data = new FormData(f), ctl = window.AbortController ? new AbortController() : null;
+        data.append('_page', location.pathname);
+        busy = true; label = btn.textContent; btn.textContent = W.sending; btn.setAttribute('aria-disabled', 'true'); f.setAttribute('aria-busy', 'true');
+        if (note) { note.remove(); note = null; }
+        var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 20000);
+        fetch(f.action, { method: 'POST', body: data, headers: { Accept: 'application/json' }, signal: ctl ? ctl.signal : undefined })
+          .then(function (r) { return r.json(); })
+          .then(function (j) { if (!j.ok) throw new Error(j.code); })
+          .then(function () {
+            var done = document.createElement('div'); done.className = 'form-ok'; done.tabIndex = -1; done.setAttribute('role', 'status');
+            var h = document.createElement('h3'), p = document.createElement('p'); h.textContent = W.sent; p.textContent = W.sentS; done.appendChild(h); done.appendChild(p);
+            f.replaceWith(done); done.focus({ preventScroll: true }); done.scrollIntoView({ block: 'center' });
+          }, function () {
+            note = document.createElement('p'); note.className = 'form-err'; note.setAttribute('role', 'alert');
+            var a = document.createElement('a'); a.className = 'notranslate'; a.setAttribute('translate', 'no'); a.textContent = 'contact@ovacorporation.com'; a.href = 'mailto:' + a.textContent;
+            note.appendChild(document.createTextNode(W.fail + ' ')); note.appendChild(a); btn.parentNode.insertBefore(note, btn);
+          })
+          .then(function () { clearTimeout(timer); busy = false; btn.textContent = label; btn.removeAttribute('aria-disabled'); f.removeAttribute('aria-busy'); });
+      });
+    });
+  }
+
   /* ---------- 4. Speed ---------- */
   // Pages are kept on the device by /sw.js, so a click opens them from there, also on a very slow connection.
   var net = navigator.connection || {}, SW = 'serviceWorker' in navigator && location.protocol === 'https:' || 'serviceWorker' in navigator && /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
@@ -437,6 +466,7 @@
   function start() {
     fixLinks();
     buildUI();
+    forms();
     buildPicker();
     buildHint();
     watchNames();
