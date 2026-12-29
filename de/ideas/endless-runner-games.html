@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta name="site-version" content="202612282226">
+<meta name="site-version" content="202612291856">
 <title>Endless-Runner-Spiele: Design-Ratgeber und 6 Ideen | Ova</title>
 <meta name="description" content="So entwirfst du einen Endless Runner: faire Strecken, Tempokurven, gnädige Sprünge und Leistung, mit echten Zahlen aus Hopaboo und 6 Ideen.">
 <link rel="canonical" href="https://ovacorporation.com/de/ideas/endless-runner-games.html">
@@ -35,7 +35,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin></noscript>
-<link rel="stylesheet" href="/styles.css?v=202612282226">
+<link rel="stylesheet" href="/styles.css?v=202612291856">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Endless-Runner-Spiele: So entsteht einer, der sich fair anfühlt","description":"So entwirfst du einen Endless Runner: faire Strecken, Tempokurven, gnädige Sprünge und Leistung, mit echten Zahlen aus Hopaboo und 6 Ideen.","author":{"@type":"Organization","name":"Ova Corporation"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"Ova Corporation","url":"https://ovacorporation.com","logo":"https://ovacorporation.com/favicon.svg","email":"ova.corporation1@gmail.com","description":"Full-service software development studio: mobile apps, websites and web apps, online stores, backends and APIs, AI and automation, custom and desktop software, games, UI/UX and graphics, SEO and app promotion.","areaServed":"Worldwide","knowsAbout":["Mobile app development","Android apps","iOS apps","Web development","E-commerce","Backend development","APIs","Artificial intelligence","Automation","Desktop software","Game development","Godot Engine","UI/UX design","Search engine optimization","App store optimization","Digital marketing"],"sameAs":["https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo","https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo3d","https://play.google.com/store/apps/details?id=com.ovacorporation.lampo","https://github.com/ovacorporation"]},"datePublished":"2026-12-18","dateModified":"2026-12-26","inLanguage":"de"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Sollte mein erster Runner 2D oder 3D sein?","acceptedAnswer":{"@type":"Answer","text":"Fang mit 2D an, wenn du eine Idee schnell testen willst: eine Taste, eine Ebene, weniger Modelle. Nimm 3D, wenn der Spurwechsel das Herz des Spiels ist. Wir haben beides gemacht, und 3D brachte eine ganze Schicht zusätzlicher Arbeit an Modellen, Kamera und Bildrate."}},{"@type":"Question","name":"Brauche ich einen Server?","acceptedAnswer":{"@type":"Answer","text":"Nicht für das Grundspiel. Ein Runner kann komplett offline funktionieren. Einen Onlinedienst brauchst du nur für Bestenlisten, Rennen gegen Freunde oder Speicherstände auf mehreren Geräten, und den ergänzt du leichter, wenn der Lauf selbst schon Spaß macht."}},{"@type":"Question","name":"Wie fahren zwei Freunde ein Rennen auf derselben Strecke?","acceptedAnswer":{"@type":"Answer","text":"Gib beiden Handys denselben Zufallswert (Seed), dann erzeugen sie dieselben Hindernisse. Nimm für visuelle Effekte einen eigenen Zufallsgenerator, sonst verändert ein Funke auf dem einen Handy die Strecke. Hopaboo 3D macht das so und zeigt die anderen Läufer als Geisterhasen."}}],"inLanguage":"de"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://ovacorporation.com/de/"},{"@type":"ListItem","position":2,"name":"Ideen","item":"https://ovacorporation.com/de/ideas/"},{"@type":"ListItem","position":3,"name":"Spielideen","item":"https://ovacorporation.com/de/ideas/#games"},{"@type":"ListItem","position":4,"name":"Endless-Runner-Spiele","item":"https://ovacorporation.com/de/ideas/endless-runner-games.html"}]}</script>
@@ -49,7 +49,7 @@
       <text x="88" y="60" font-family="Poppins,sans-serif" font-size="50" font-weight="800" letter-spacing="2" fill="currentColor">OVA</text>
       <text x="90" y="86" font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" letter-spacing="8.2" fill="#ff7a1a">CORPORATION</text></svg>
   </a>
-  <div class="links"><a href="/de/">Startseite</a><a href="/de/#services">Leistungen</a><a href="/de/ideas/">Ideen</a><a href="/de/#process">Ablauf</a><a class="navcta" href="/de/contact.html">Kontakt</a><span class="lang-slot"></span></div>
+  <div class="links"><a href="/de/">Startseite</a><a href="/de/#services">Leistungen</a><a href="/de/ideas/">Ideen</a><a href="/de/#process">Ablauf</a><a href="/de/about.html">Über uns</a><a class="navcta" href="/de/contact.html">Kontakt</a><span class="lang-slot"></span></div>
 </nav>
 <nav class="crumbs" aria-label="Brotkrümelnavigation"><a href="/de/">Startseite</a> › <a href="/de/ideas/">Ideen</a> › <a href="/de/ideas/#games">Spielideen</a> › <span>Endless-Runner-Spiele</span></nav>
 <header class="doc-head"><p class="kicker">Spielideen</p><h1>Endless-Runner-Spiele: So entsteht einer, der sich fair anfühlt</h1><p class="meta">Ein Runner hat nur eine Aufgabe: Der Spieler soll sagen „Das war meine Schuld, noch eine Runde“. Dieser Ratgeber erklärt den Weg dorthin, mit Einstellungen aus unseren beiden eigenen Runnern, <span class="notranslate">Hopaboo</span> (2D) und <span class="notranslate">Hopaboo 3D</span>.</p></header>
@@ -137,11 +137,11 @@
 </main>
 <footer class="foot">
   <div class="fb notranslate">Ova Corporation</div>
-  <div class="fl"><a href="/de/">Startseite</a><a href="/de/#services">Leistungen</a><a href="/de/ideas/">Ideen</a><a href="/de/ideas/generator.html">Ideengenerator</a><a href="/de/guides/">Ratgeber</a><a href="/de/start-project.html">Projekt starten</a><a href="/de/privacy.html">Datenschutzerklärung</a><a href="/de/terms.html">Nutzungsbedingungen</a><a href="/de/delete-data.html">Deine Daten löschen</a><a href="/de/contact.html">Kontakt</a></div>
-  <p class="langs-note">🌐 Du liest gerade die deutsche Version. Weitere Sprachen findest du im Menü; einige davon sind automatisch übersetzt.</p>
+  <div class="fl"><a href="/de/">Startseite</a><a href="/de/#services">Leistungen</a><a href="/de/ideas/">Ideen</a><a href="/de/ideas/generator.html">Ideengenerator</a><a href="/de/guides/">Ratgeber</a><a href="/de/about.html">Über uns</a><a href="/de/start-project.html">Projekt starten</a><a href="/de/privacy.html">Datenschutzerklärung</a><a href="/de/terms.html">Nutzungsbedingungen</a><a href="/de/delete-data.html">Deine Daten löschen</a><a href="/de/contact.html">Kontakt</a></div>
+  <p class="langs-note">Du liest gerade die deutsche Version. Weitere Sprachen findest du im Menü; einige davon sind automatisch übersetzt.</p>
   <p>© 2026 Ova Corporation. Alle Rechte vorbehalten.</p>
 </footer>
 <script>window.OVA_UI={"menu":"☰ Menü","shut":"✕ Schließen","fab":"Kontakt","fabAria":"Kontakt","help":"Wie können wir helfen?","send":"Nachricht senden","sendS":"Kurzes Formular, Antwort in 1–2 Tagen","start":"Projekt starten","startS":"Spiel, App, Website oder Design","mail":"Schreib uns eine E-Mail","idea":"Idee holen","ideaS":"Kostenloser Ideengenerator","top":"Nach oben"}</script>
-<script src="/assets/site.js?v=202612282226" defer></script>
+<script src="/assets/site.js?v=202612291856" defer></script>
 </body>
 </html>

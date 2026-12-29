@@ -1,6 +1,6 @@
 # Ova Corporation — full site content
 
-> Ova Corporation is a full-service software development studio. It designs, builds, launches and promotes mobile apps (Android and iOS), websites and web apps, online stores, backends and APIs, AI features and automations, custom and desktop software, and games, plus UI/UX, graphics, SEO and app store optimization, for clients worldwide. Website: https://ovacorporation.com/ . Contact: ova.corporation1@gmail.com or https://ovacorporation.com/contact.html . Start a project: https://ovacorporation.com/start-project.html . The site is available in every language (automatic translation).
+> Ova Corporation is a full-service software development studio. It designs, builds, launches and promotes mobile apps (Android and iOS), websites and web apps, online stores, backends and APIs, AI features and automations, custom and desktop software, and games, plus UI/UX, graphics, SEO and app store optimization, worldwide. Website: https://ovacorporation.com/ . Contact: ova.corporation1@gmail.com or https://ovacorporation.com/contact.html . Start a project: https://ovacorporation.com/start-project.html . The site is available in every language (automatic translation).
 
 ## Our own products (live on Google Play)
 - Hopaboo: Bunny Runner (Android, Google Play: https://play.google.com/store/apps/details?id=com.ovacorporation.hopaboo)

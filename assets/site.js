@@ -232,7 +232,7 @@
     }
     var btn = document.createElement('button'), panel = null, input, list, status, empty, clear, opts = [], active = -1, L = null;
     btn.type = 'button'; btn.className = 'lang-btn'; btn.setAttribute('aria-haspopup', 'dialog'); btn.setAttribute('aria-expanded', 'false');
-    btn.innerHTML = '<span aria-hidden="true">🌐</span><span class="lb-n"></span><span class="lb-v" aria-hidden="true">▾</span>';
+    btn.innerHTML = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 2.6 4.2 5.7 4.2 9s-1.2 6.4-4.2 9c-3-2.6-4.2-5.7-4.2-9S9 5.6 12 3z"/></svg><span class="lb-n"></span><span class="lb-v" aria-hidden="true">▾</span>';
     var nm = ownName(shown); btn.querySelector(".lb-n").textContent = nm; btn.setAttribute('aria-label', T.btn + ': ' + nm);
     slot.appendChild(btn);
     onShown = function (busy) {
@@ -377,12 +377,12 @@
       fab.innerHTML =
         '<div class="fab-panel" id="fab-panel" role="dialog" aria-label="' + W.fabAria + '">' +
           '<p>' + W.help + '</p>' +
-          '<a href="' + real('/contact.html') + '#form"><span aria-hidden="true">📝</span><span>' + W.send + '<small>' + W.sendS + '</small></span></a>' +
-          '<a href="' + real('/start-project.html') + '#request"><span aria-hidden="true">🚀</span><span>' + W.start + '<small>' + W.startS + '</small></span></a>' +
-          '<a class="notranslate-wrap" href="mailto:ova.corporation1@gmail.com"><span aria-hidden="true">✉️</span><span>' + W.mail + '<small class="notranslate" translate="no">ova.corporation1@gmail.com</small></span></a>' +
-          '<a href="/ideas/generator.html"><span aria-hidden="true">💡</span><span>' + W.idea + '<small>' + W.ideaS + '</small></span></a>' +
+          '<a href="' + real('/contact.html') + '#form"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 2.8h8.5L19 7.3v13.9H6z"/><path d="M9.3 11h6.4M9.3 14.3h6.4M9.3 17.6h3.6"/><path class="d" d="M14.2 3v4.6h4.6z"/></svg><span>' + W.send + '<small>' + W.sendS + '</small></span></a>' +
+          '<a href="' + real('/start-project.html') + '#request"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 15c-.4-5.2 2.6-10 10.5-11.5C19 11.5 14.2 14.6 9 15z"/><path d="M9.6 10.2L5.8 11l-2 2.7 4.2.5M13.8 14.4L13 18.2l-2.7 2-.5-4.2"/><circle class="d" cx="14.3" cy="8.7" r="1.5"/><path d="M6.8 17.2L4 20"/></svg><span>' + W.start + '<small>' + W.startS + '</small></span></a>' +
+          '<a class="notranslate-wrap" href="mailto:ova.corporation1@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.8" y="5" width="18.4" height="14" rx="2.6"/><path d="M3.5 7l8.5 6.2L20.5 7"/></svg><span>' + W.mail + '<small class="notranslate" translate="no">ova.corporation1@gmail.com</small></span></a>' +
+          '<a href="/ideas/generator.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.7 16.3C6.9 15 5.7 13 5.7 10.5a6.3 6.3 0 1 1 12.6 0c0 2.5-1.2 4.5-3 5.8v1.9H8.7z"/><path d="M9.7 21.2h4.6"/><circle class="d" cx="12" cy="10.5" r="1.5"/></svg><span>' + W.idea + '<small>' + W.ideaS + '</small></span></a>' +
         '</div>' +
-        '<button type="button" class="fab-btn" aria-expanded="false" aria-controls="fab-panel"><span aria-hidden="true">💬</span><span class="t">' + W.fab + '</span></button>';
+        '<button type="button" class="fab-btn" aria-expanded="false" aria-controls="fab-panel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.5 4.2h13a2.7 2.7 0 0 1 2.7 2.7v7a2.7 2.7 0 0 1-2.7 2.7H11l-4.6 3.7v-3.7h-.9a2.7 2.7 0 0 1-2.7-2.7v-7a2.7 2.7 0 0 1 2.7-2.7z"/><circle class="d" cx="8.2" cy="10.4" r="1.150"/><circle class="d" cx="12" cy="10.4" r="1.150"/><circle class="d" cx="15.8" cy="10.4" r="1.150"/></svg><span class="t">' + W.fab + '</span></button>';
       document.body.appendChild(fab);
       var fb = fab.querySelector('.fab-btn');
       fb.addEventListener('click', function (e) {
