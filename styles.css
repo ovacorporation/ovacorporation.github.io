@@ -399,3 +399,18 @@ a.more{display:inline-block;margin-top:10px;padding:6px 0;font-weight:700;font-s
 .form-ok p{margin:0}
 .form-err{margin:0;padding:12px 14px;border-radius:12px;border:1px solid #c0392b;background:#fdecea;color:#7a1c12;overflow-wrap:anywhere}
 .form-err a{color:inherit;font-weight:700}
+.kt-mini{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;text-decoration:none;color:inherit;transition:transform .2s}
+.kt-mini:hover{transform:translateY(-3px)}
+.kt-mini img{width:100%;height:100%;aspect-ratio:1024/500;object-fit:cover}
+.kt-mini>div{padding:22px 28px}
+.kt-mini .more{display:inline-block;margin-top:12px;font-weight:700;color:var(--accent-text)}
+@media(max-width:760px){.kt-mini{grid-template-columns:1fr}.kt-mini>div{padding:18px 20px 22px}}
+/* prima pagina pe telefon: serviciile si ideile sunt randuri scurte, detaliile sunt pe pagina lor */
+@media(max-width:620px){#services .grid,#ideas .grid{gap:8px}
+#services .svc,#ideas .svc{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:14px;min-height:0;padding:12px 16px}
+#services .svc .ic,#ideas .svc .ic{width:44px;height:44px}
+#services .svc h3,#ideas .svc h3{margin:0;font-size:1.05rem}
+#services .svc p,#services .svc .more,#ideas .svc p,#ideas .svc .more{display:none}
+#services .svc::after,#ideas .svc::after{content:"→";font-weight:700;color:var(--accent-text)}
+#services .svc:first-child::after,#ideas .svc:first-child::after{color:var(--accent)}
+#process .steps{gap:8px}#process .steps a{padding:16px 18px}#process .steps h3{margin:2px 0 4px}#process .steps .more{display:none}}

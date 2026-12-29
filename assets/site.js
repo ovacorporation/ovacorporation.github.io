@@ -382,7 +382,7 @@
           '<a class="notranslate-wrap" href="mailto:contact@ovacorporation.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.8" y="5" width="18.4" height="14" rx="2.6"/><path d="M3.5 7l8.5 6.2L20.5 7"/></svg><span>' + W.mail + '<small class="notranslate" translate="no">contact@ovacorporation.com</small></span></a>' +
           '<a href="/ideas/generator.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.7 16.3C6.9 15 5.7 13 5.7 10.5a6.3 6.3 0 1 1 12.6 0c0 2.5-1.2 4.5-3 5.8v1.9H8.7z"/><path d="M9.7 21.2h4.6"/><circle class="d" cx="12" cy="10.5" r="1.5"/></svg><span>' + W.idea + '<small>' + W.ideaS + '</small></span></a>' +
         '</div>' +
-        '<button type="button" class="fab-btn" aria-expanded="false" aria-controls="fab-panel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.5 4.2h13a2.7 2.7 0 0 1 2.7 2.7v7a2.7 2.7 0 0 1-2.7 2.7H11l-4.6 3.7v-3.7h-.9a2.7 2.7 0 0 1-2.7-2.7v-7a2.7 2.7 0 0 1 2.7-2.7z"/><circle class="d" cx="8.2" cy="10.4" r="1.150"/><circle class="d" cx="12" cy="10.4" r="1.150"/><circle class="d" cx="15.8" cy="10.4" r="1.150"/></svg><span class="t">' + W.fab + '</span></button>';
+        '<button type="button" class="fab-btn" aria-label="' + W.fabAria + '" aria-expanded="false" aria-controls="fab-panel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.5 4.2h13a2.7 2.7 0 0 1 2.7 2.7v7a2.7 2.7 0 0 1-2.7 2.7H11l-4.6 3.7v-3.7h-.9a2.7 2.7 0 0 1-2.7-2.7v-7a2.7 2.7 0 0 1 2.7-2.7z"/><circle class="d" cx="8.2" cy="10.4" r="1.150"/><circle class="d" cx="12" cy="10.4" r="1.150"/><circle class="d" cx="15.8" cy="10.4" r="1.150"/></svg><span class="t">' + W.fab + '</span></button>';
       document.body.appendChild(fab);
       var fb = fab.querySelector('.fab-btn');
       fb.addEventListener('click', function (e) {
@@ -420,6 +420,7 @@
             var h = document.createElement('h3'), p = document.createElement('p'); h.textContent = W.sent; p.textContent = W.sentS; done.appendChild(h); done.appendChild(p);
             f.replaceWith(done); done.focus({ preventScroll: true }); done.scrollIntoView({ block: 'center' });
           }, function () {
+            count('fail');
             note = document.createElement('p'); note.className = 'form-err'; note.setAttribute('role', 'alert');
             var a = document.createElement('a'); a.className = 'notranslate'; a.setAttribute('translate', 'no'); a.textContent = 'contact@ovacorporation.com'; a.href = 'mailto:' + a.textContent;
             note.appendChild(document.createTextNode(W.fail + ' ')); note.appendChild(a); btn.parentNode.insertBefore(note, btn);
@@ -427,6 +428,24 @@
           .then(function () { clearTimeout(timer); busy = false; btn.textContent = label; btn.removeAttribute('aria-disabled'); f.removeAttribute('aria-busy'); });
       });
     });
+  }
+
+  // Totals only (how many times a contact button was pressed): no cookies, no visitor data
+  function count(what) {
+    if (!/(^|\.)ovacorporation\.com$/.test(location.hostname) || !navigator.sendBeacon) return;
+    try { navigator.sendBeacon('https://forms.ovacorporation.com/count', what); } catch (e) {}
+  }
+  function counting() {
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href],#copy,.fab-btn'); if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (a.id === 'copy') count('copy');
+      else if (a.className === 'fab-btn') { if (a.getAttribute('aria-expanded') === 'false') count('bubble'); }
+      else if (/^mailto:/.test(h)) count('mail');
+      else if (a.closest('#prices')) count('offer');
+      else if (/\/(contact|start-project)\.html/.test(h)) count('contact');
+      else if (/play\.google\.com/.test(h)) count('play');
+    }, true); // before the other handlers
   }
 
   /* ---------- 4. Speed ---------- */
@@ -467,6 +486,7 @@
     fixLinks();
     buildUI();
     forms();
+    counting();
     buildPicker();
     buildHint();
     watchNames();

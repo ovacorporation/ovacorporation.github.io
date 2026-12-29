@@ -1,7 +1,7 @@
 /* Ova Corporation – keeps pages and files on the device, so clicks open at once on any connection.
    Built by build.js: every new site version gets a new cache and the old one is deleted. */
 'use strict';
-var V = '202612292032', CACHE = 'ova-' + V, FONTS = 'ova-fonts-1';
+var V = '202612292053', CACHE = 'ova-' + V, FONTS = 'ova-fonts-1';
 var FIRST = ['/', '/styles.css?v=' + V, '/assets/site.js?v=' + V, '/assets/langs.js?v=' + V, '/favicon.svg'];
 
 function good(r) { return r && r.ok && !r.redirected && r.type === 'basic'; }
