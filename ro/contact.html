@@ -2,7 +2,7 @@
 <html lang="ro">
 <head>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta name="site-version" content="202612291856">
+<meta name="site-version" content="202612291951">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact – Ova Corporation</title>
@@ -35,7 +35,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin></noscript>
-<link rel="stylesheet" href="/styles.css?v=202612291856">
+<link rel="stylesheet" href="/styles.css?v=202612291951">
 </head>
 <body>
 <nav class="nav">
@@ -104,9 +104,9 @@
   <aside id="email" class="panel dark">
     <h2>Scrie din aplicația ta de email</h2>
     <p>Trimite mesajul la:</p>
-    <p class="addr notranslate" id="addr">ova.corporation1@gmail.com</p>
+    <p class="addr notranslate" id="addr">contact@ovacorporation.com</p>
     <div class="ctas">
-      <a class="cta" id="mailto" href="mailto:ova.corporation1@gmail.com">Deschide aplicația de email</a>
+      <a class="cta" id="mailto" href="mailto:contact@ovacorporation.com">Deschide aplicația de email</a>
       <button class="cta ghost" type="button" id="copy">Copiază adresa</button>
     </div>
     <p class="small">Sfat: pentru ștergerea datelor, scrie la subiect „Cerere de ștergere a datelor” și adaugă porecla ta și numele jocului.</p>
@@ -130,19 +130,19 @@
     var t=topic.value, isGame=(t==='games'||t==='delete');
     gw.hidden=!isGame; nw.hidden=(t!=='delete');
     subj.value=(labels[t]||'Mesaj')+' – ovacorporation.com';
-    mailto.href='mailto:ova.corporation1@gmail.com'+(t?'?subject='+encodeURIComponent(labels[t]):'');
+    mailto.href='mailto:contact@ovacorporation.com'+(t?'?subject='+encodeURIComponent(labels[t]):'');
   }
   topic.addEventListener('change',update);
   var q=new URLSearchParams(location.search).get('topic');
   if(q && labels[q]){ topic.value=q; update(); }
   document.getElementById('copy').addEventListener('click',function(){
-    var b=this, a='ova.corporation1@gmail.com';
+    var b=this, a='contact@ovacorporation.com';
     (navigator.clipboard?navigator.clipboard.writeText(a):Promise.reject()).then(function(){b.textContent='Copiat ✓';},function(){b.textContent=a;});
     setTimeout(function(){b.textContent='Copiază adresa';},2500);
   });
 })();
 </script>
 <script>window.OVA_UI={"menu":"☰ Meniu","shut":"✕ Închide","fab":"Contact","fabAria":"Contactează-ne","help":"Cu ce te putem ajuta?","send":"Trimite un mesaj","sendS":"Formular scurt, răspuns în 1–2 zile lucrătoare","start":"Începe un proiect","startS":"Joc, aplicație, site sau design","mail":"Scrie-ne pe email","idea":"Găsește o idee","ideaS":"Generator de idei gratuit","top":"Înapoi sus"}</script>
-<script src="/assets/site.js?v=202612291856" defer></script>
+<script src="/assets/site.js?v=202612291951" defer></script>
 </body>
 </html>

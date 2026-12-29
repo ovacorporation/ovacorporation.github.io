@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta name="site-version" content="202612291856">
+<meta name="site-version" content="202612291951">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contacto – Ova Corporation</title>
@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@700;800&display=swap" crossorigin></noscript>
-<link rel="stylesheet" href="/styles.css?v=202612291856">
+<link rel="stylesheet" href="/styles.css?v=202612291951">
 </head>
 <body>
 <nav class="nav">
@@ -103,9 +103,9 @@
   <aside id="email" class="panel dark">
     <h2>Escribe desde tu aplicación de correo</h2>
     <p>Envía tu mensaje a:</p>
-    <p class="addr notranslate" id="addr">ova.corporation1@gmail.com</p>
+    <p class="addr notranslate" id="addr">contact@ovacorporation.com</p>
     <div class="ctas">
-      <a class="cta" id="mailto" href="mailto:ova.corporation1@gmail.com">Abrir mi aplicación de correo</a>
+      <a class="cta" id="mailto" href="mailto:contact@ovacorporation.com">Abrir mi aplicación de correo</a>
       <button class="cta ghost" type="button" id="copy">Copiar dirección</button>
     </div>
     <p class="small">Consejo: para eliminar tus datos, escribe «Solicitud de eliminación de datos» en el asunto e incluye tu apodo y el nombre del juego.</p>
@@ -129,19 +129,19 @@
     var t=topic.value, isGame=(t==='games'||t==='delete');
     gw.hidden=!isGame; nw.hidden=(t!=='delete');
     subj.value=(labels[t]||'Mensaje')+' – ovacorporation.com';
-    mailto.href='mailto:ova.corporation1@gmail.com'+(t?'?subject='+encodeURIComponent(labels[t]):'');
+    mailto.href='mailto:contact@ovacorporation.com'+(t?'?subject='+encodeURIComponent(labels[t]):'');
   }
   topic.addEventListener('change',update);
   var q=new URLSearchParams(location.search).get('topic');
   if(q && labels[q]){ topic.value=q; update(); }
   document.getElementById('copy').addEventListener('click',function(){
-    var b=this, a='ova.corporation1@gmail.com';
+    var b=this, a='contact@ovacorporation.com';
     (navigator.clipboard?navigator.clipboard.writeText(a):Promise.reject()).then(function(){b.textContent='Copiado ✓';},function(){b.textContent=a;});
     setTimeout(function(){b.textContent='Copiar dirección';},2500);
   });
 })();
 </script>
 <script>window.OVA_UI={"menu":"☰ Menú","shut":"✕ Cerrar","fab":"Contáctanos","fabAria":"Contáctanos","help":"¿Cómo podemos ayudarte?","send":"Envía un mensaje","sendS":"Formulario corto, respuesta en 1–2 días","start":"Empieza un proyecto","startS":"Juego, app, web o diseño","mail":"Envíanos un correo","idea":"Consigue una idea","ideaS":"Generador de ideas gratuito","top":"Volver arriba"}</script>
-<script src="/assets/site.js?v=202612291856" defer></script>
+<script src="/assets/site.js?v=202612291951" defer></script>
 </body>
 </html>
